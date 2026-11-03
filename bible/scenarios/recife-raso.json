@@ -1,0 +1,15 @@
+{
+  "id": "recife-raso",
+  "name": "Recife raso",
+  "description": "Fundo arenoso sob a água com corais em cones coloridos, rochas e bolhas. Céu e névoa azul-turquesa.",
+  "palette": { "ground": "#e8d9a8", "groundAlt": "#d6c48e", "rock": "#7a8a94", "coral1": "#ff6f61", "coral2": "#ffb347", "coral3": "#b86bff" },
+  "sky": { "top": "#0e6a8c", "horizon": "#5fd0d6" },
+  "fog": { "color": "#3fb7c4", "near": 4, "far": 34 },
+  "ground": { "size": 80, "seg": 30, "amp": 1.0, "flatRadius": 5, "seed": 31, "color": "$ground", "colorAlt": "$groundAlt" },
+  "scatter": [
+    { "kind": "coral", "count": 40, "ring": [3, 28], "scale": [0.6, 1.6], "seed": 15 },
+    { "kind": "rock", "count": 10, "ring": [3, 30], "scale": [0.5, 1.6], "seed": 16, "colors": ["$rock"] },
+    { "kind": "reed", "count": 40, "ring": [2, 24], "scale": [0.8, 1.6], "seed": 17 }
+  ],
+  "particles": { "kind": "bubbles", "count": 90, "area": [14, 8, 14] }
+}

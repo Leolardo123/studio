@@ -1,0 +1,499 @@
+{
+ "slug": "hackers-geladeiras",
+ "engine": "explainer",
+ "look": "neon-dados",
+ "topic": "Como hackers conseguiram estragar toneladas de comida na Europa sem tocar em um único supermercado?",
+ "lang": "pt-BR",
+ "length": "curto",
+ "format": "vertical",
+ "title": "Hackers estragaram comida em centenas de supermercados sem entrar em nenhum",
+ "hook": "Em outubro, hackers estragaram comida em centenas de supermercados da França. Sem entrar em nenhuma loja.",
+ "script": [
+  {
+   "beat": "gancho",
+   "text": "Em outubro, hackers estragaram comida em centenas de supermercados da França. Sem entrar em nenhuma loja."
+  },
+  {
+   "beat": "cenario",
+   "text": "O alvo não foi o caixa. Foi o computador que controla as geladeiras."
+  },
+  {
+   "beat": "virada",
+   "text": "Controladores da fabricante Danfoss estavam acessíveis pela internet. Os atacantes só mandaram um comando."
+  },
+  {
+   "beat": "dado",
+   "text": "Durante seis horas, na madrugada, as câmaras frias chegaram a cinquenta graus."
+  },
+  {
+   "beat": "contraste",
+   "text": "Cerca de cento e cinquenta lojas do Intermarché jogaram fora o estoque. Só uma delas perdeu cinquenta mil euros em congelados."
+  },
+  {
+   "beat": "expansao",
+   "text": "Semanas depois, o problema apareceu na Suécia, na Bélgica, em Luxemburgo e na Estônia."
+  },
+  {
+   "beat": "honestidade",
+   "text": "Ninguém assumiu a autoria. Ainda não se sabe quem está por trás."
+  },
+  {
+   "beat": "fecho",
+   "text": "A geladeira do seu mercado está conectada à internet? A de muita loja estava."
+  }
+ ],
+ "science": [
+  {
+   "claim": "Em 12 de outubro de 2026, o sistema de controle de refrigeração (Danfoss) de centenas de lojas francesas foi atacado; Les Mousquetaires (Intermarché) disse que cerca de 150 lojas tiveram a temperatura elevada a 50 °C por seis horas durante a noite e descartou os alimentos afetados.",
+   "source": "Cybernews, 'Hackers turn up supermarket fridges to 50°C, threatening millions in food losses' (out. 2026); Al Jazeera, 'Hundreds of supermarkets in France hit by unprecedented cyberattack' (13/10/2026)",
+   "note": "Contagens de lojas divergem entre fontes (150 a 300 Intermarché/Netto; ~80 a 100 Coopérative U). A fala usa 'cerca de 150' (valor da própria rede)."
+  },
+  {
+   "claim": "Um Intermarché em Haguenau perdeu todo o estoque de congelados, estimado em 50 mil euros.",
+   "source": "Cybernews / Grocery Gazette (13/10/2026)"
+  },
+  {
+   "claim": "Os sistemas comprometidos são administrados pela dinamarquesa Danfoss; consoles com controle remoto sem canal seguro adequado.",
+   "source": "BFMTV via Cybernews/BleepingComputer (out. 2026); NPR (3/11/2026)"
+  },
+  {
+   "claim": "Em 2 de novembro de 2026, mercados na Suécia, Bélgica, Luxemburgo e Estônia relataram problemas em freezers e geladeiras aparentemente causados por ciberataques; alguns descartaram comida.",
+   "source": "AP via The Times of Israel, 'Stores' freezer goods spoiled by apparent cyberattack in several European countries' (2/11/2026)"
+  },
+  {
+   "claim": "Nenhum grupo assumiu os ataques às redes de supermercados; não há total de perdas divulgado nem tonelagem confirmada.",
+   "source": "AP (2/11/2026); NPR (3/11/2026)",
+   "note": "O pedido fala em 'toneladas'; nenhuma fonte traz tonelagem, por isso o roteiro não afirma esse número."
+  }
+ ],
+ "assets": [
+  {
+   "id": "intermarche",
+   "file": "File:Intermarché de Privas - mai 2018.JPG"
+  },
+  {
+   "id": "carrefour",
+   "file": "File:Carrefour Express, Delta metro station, Brussels, June 2026.jpg"
+  },
+  {
+   "id": "delhaize",
+   "file": "File:Delhaize supermarket, De Oude Stad, Bokrijk, 2025.jpg"
+  },
+  {
+   "id": "freezer",
+   "file": "File:Meny supermarket Tønsberg Norway frysedisk for frukt og bær Eldorado skogsbær bjørnebær jordbær fruit berries supermarket chest freezer 2017-09-20.jpg"
+  },
+  {
+   "id": "termometro",
+   "file": "File:Rubbermaid R80DC Refrigerator Freezer Thermometer (40251799920).jpg"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "at": 0,
+   "note": "mapa França + gancho",
+   "layers": [
+    {
+     "kind": "map",
+     "projection": "globe",
+     "focus": {
+      "from": {
+       "lon": 2,
+       "lat": 46,
+       "zoom": 1.5
+      },
+      "to": {
+       "lon": 2.5,
+       "lat": 46.6,
+       "zoom": 5
+      }
+     },
+     "highlight": [
+      {
+       "names": [
+        "France"
+       ],
+       "color": "accent2",
+       "in": 0.3
+      }
+     ],
+     "labelText": {
+      "France": "FRANÇA"
+     }
+    },
+    {
+     "kind": "text",
+     "style": "kicker",
+     "text": "12 de outubro de 2026",
+     "y": 9,
+     "in": 0.2
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "Centenas de mercados.|*Zero* invasões.",
+     "y": 21,
+     "w": 88,
+     "size": 7.5,
+     "in": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "at": "Sem entrar em nenhuma loja",
+   "note": "foto loja + manchete",
+   "transition": "push",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "intermarche",
+     "frame": "torn",
+     "x": 50,
+     "y": 38,
+     "w": 84,
+     "kb": {
+      "from": {
+       "s": 1,
+       "x": 0,
+       "y": 0
+      },
+      "to": {
+       "s": 1.15,
+       "x": 0,
+       "y": 0
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "nenhuma loja|*invadida*",
+     "y": 66,
+     "w": 86,
+     "size": 6,
+     "in": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "at": "O alvo não foi o caixa",
+   "note": "manchete real (fonte)",
+   "transition": "zoom",
+   "layers": [
+    {
+     "kind": "text",
+     "style": "kicker",
+     "text": "o que foi noticiado",
+     "y": 12
+    },
+    {
+     "kind": "text",
+     "style": "quote",
+     "text": "Hackers turn up|supermarket fridges|to *50°C*",
+     "by": "Cybernews, out. 2026",
+     "y": 34,
+     "w": 86,
+     "size": 6,
+     "in": 0.2
+    },
+    {
+     "kind": "text",
+     "style": "quote",
+     "text": "Cyberattack shuts down|refrigerators at|*French supermarkets*",
+     "by": "BleepingComputer, out. 2026",
+     "y": 64,
+     "w": 86,
+     "size": 6,
+     "in": 1.4
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "at": "Controladores da fabricante",
+   "note": "Danfoss, rótulo + anotação",
+   "transition": "wipe",
+   "layers": [
+    {
+     "kind": "text",
+     "style": "kicker",
+     "text": "controladores de refrigeração",
+     "y": 14
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "*Danfoss*|online",
+     "y": 30,
+     "w": 86,
+     "size": 11,
+     "in": 0.2
+    },
+    {
+     "kind": "photo",
+     "src": "freezer",
+     "frame": "plain",
+     "x": 50,
+     "y": 60,
+     "w": 60,
+     "in": 0.8
+    },
+    {
+     "kind": "annot",
+     "shape": "circle",
+     "x": 50,
+     "y": 60,
+     "w": 58,
+     "h": 26,
+     "color": "accent2",
+     "in": 1.6
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "at": "Durante seis horas",
+   "note": "números 6 h e 50 °C",
+   "transition": "cut",
+   "layers": [
+    {
+     "kind": "stat",
+     "value": 50,
+     "from": 4,
+     "suffix": " °C",
+     "label": "temperatura nas câmaras frias",
+     "y": 30,
+     "size": 14
+    },
+    {
+     "kind": "stat",
+     "value": 6,
+     "from": 0,
+     "suffix": " horas",
+     "label": "durante a madrugada",
+     "y": 56,
+     "size": 8,
+     "in": 1.2,
+     "color": "accent2"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "at": "Cerca de cento e cinquenta",
+   "note": "foto termômetro + stat lojas",
+   "transition": "push",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "termometro",
+     "frame": "paper",
+     "x": 50,
+     "y": 30,
+     "w": 70,
+     "rot": -3
+    },
+    {
+     "kind": "stat",
+     "value": 150,
+     "from": 0,
+     "prefix": "~",
+     "label": "lojas Intermarché descartaram o estoque",
+     "y": 62,
+     "size": 12,
+     "in": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "at": "Só uma delas",
+   "note": "Haguenau, 50 mil euros",
+   "transition": "zoom",
+   "layers": [
+    {
+     "kind": "map",
+     "projection": "mercator",
+     "focus": {
+      "lon": 7.79,
+      "lat": 48.81,
+      "zoom": 14
+     },
+     "detail": "high",
+     "highlight": [
+      {
+       "names": [
+        "France"
+       ],
+       "color": "land",
+       "in": 0
+      }
+     ],
+     "pins": [
+      {
+       "lon": 7.79,
+       "lat": 48.81,
+       "label": "Haguenau",
+       "in": 0.4
+      }
+     ],
+     "labels": false
+    },
+    {
+     "kind": "stat",
+     "value": 50000,
+     "from": 0,
+     "prefix": "€ ",
+     "label": "em congelados perdidos numa só loja",
+     "y": 28,
+     "size": 11,
+     "in": 0.8
+    },
+    {
+     "kind": "text",
+     "style": "kicker",
+     "text": "fonte: Cybernews / Grocery Gazette",
+     "y": 70,
+     "in": 1.5
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "at": "Semanas depois",
+   "note": "mapa Europa: SE, BE, LU, EE",
+   "transition": "wipe",
+   "layers": [
+    {
+     "kind": "map",
+     "projection": "globe",
+     "focus": {
+      "from": {
+       "lon": 10,
+       "lat": 52,
+       "zoom": 4
+      },
+      "to": {
+       "lon": 14,
+       "lat": 55,
+       "zoom": 4.6
+      }
+     },
+     "highlight": [
+      {
+       "names": [
+        "Sweden",
+        "Belgium",
+        "Luxembourg",
+        "Estonia"
+       ],
+       "color": "accent2",
+       "in": 0.3
+      },
+      {
+       "names": [
+        "France"
+       ],
+       "color": "accent",
+       "in": 0
+      }
+     ],
+     "pins": [
+      {
+       "lon": 15,
+       "lat": 62,
+       "label": "Suécia",
+       "in": 0.5
+      },
+      {
+       "lon": 4.5,
+       "lat": 50.8,
+       "label": "Bélgica / Lux.",
+       "in": 0.9
+      },
+      {
+       "lon": 25,
+       "lat": 58.7,
+       "label": "Estônia",
+       "in": 1.7
+      }
+     ],
+     "labels": false
+    },
+    {
+     "kind": "text",
+     "style": "kicker",
+     "text": "2 de novembro de 2026",
+     "y": 10,
+     "in": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "at": "Ninguém assumiu",
+   "note": "manchete AP + sem autoria",
+   "transition": "fade",
+   "layers": [
+    {
+     "kind": "text",
+     "style": "kicker",
+     "text": "autoria",
+     "y": 14
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "*Ninguém*|assumiu",
+     "y": 34,
+     "w": 86,
+     "size": 11,
+     "in": 0.2
+    },
+    {
+     "kind": "text",
+     "style": "quote",
+     "text": "\"Freezer goods spoiled by|apparent cyberattack in several|European countries\"",
+     "by": "AP / The Times of Israel, 2/11/2026",
+     "y": 64,
+     "w": 86,
+     "size": 6,
+     "in": 1
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "at": "A geladeira do seu mercado",
+   "note": "fecho: foto + pergunta",
+   "transition": "push",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "delhaize",
+     "frame": "polaroid",
+     "caption": "Delhaize, Bélgica",
+     "x": 50,
+     "y": 34,
+     "w": 76,
+     "rot": 2
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "Sua geladeira|está *online*?",
+     "y": 66,
+     "w": 88,
+     "size": 6.5,
+     "in": 0.6
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "id": "pNInz6obpgDQGcFmaJgB"
+ }
+}

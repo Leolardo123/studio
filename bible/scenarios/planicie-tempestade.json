@@ -1,0 +1,125 @@
+{
+ "id": "planicie-tempestade",
+ "name": "Planície de tempestade",
+ "description": "Planície de grama aberta, quase plana, com poucas árvores e arbustos, céu cinza-azulado pesado e névoa. Palco dos tornados (estilo n64-tempestade).",
+ "palette": {
+  "ground": "#5e9a3c",
+  "groundAlt": "#4c8433",
+  "foliage": "#2f8a3a",
+  "foliage2": "#46a34a",
+  "trunk": "#7a5230",
+  "rock": "#8d8d96",
+  "flower": "#e8d24a"
+ },
+ "sky": {
+  "top": "#2c3646",
+  "horizon": "#8593a2",
+  "stars": 0
+ },
+ "fog": {
+  "color": "#7d8996",
+  "near": 30,
+  "far": 130
+ },
+ "ground": {
+  "size": 200,
+  "seg": 48,
+  "terrain": "fbm",
+  "amp": 0.7,
+  "flatRadius": 14,
+  "seed": 52,
+  "rim": 4,
+  "color": "$ground",
+  "colorAlt": "$groundAlt",
+  "colorAccent": "#8bc055",
+  "cliff": false,
+  "tex": "grass",
+  "texRep": 60
+ },
+ "scatter": [
+  {
+   "kind": "tree",
+   "count": 8,
+   "ring": [
+    16,
+    60
+   ],
+   "scale": [
+    1.0,
+    1.6
+   ],
+   "seed": 8,
+   "spacing": 2.2,
+   "slopeMax": 0.8
+  },
+  {
+   "kind": "bush",
+   "count": 14,
+   "ring": [
+    6,
+    50
+   ],
+   "scale": [
+    0.8,
+    1.3
+   ],
+   "seed": 6,
+   "spacing": 1.2
+  },
+  {
+   "kind": "rock",
+   "count": 4,
+   "ring": [
+    8,
+    45
+   ],
+   "scale": [
+    0.7,
+    1.3
+   ],
+   "seed": 12,
+   "spacing": 1.4
+  },
+  {
+   "kind": "flower",
+   "count": 30,
+   "ring": [
+    2,
+    24
+   ],
+   "scale": [
+    1.0,
+    1.5
+   ],
+   "seed": 5,
+   "cluster": {
+    "n": 5,
+    "spread": 3
+   },
+   "spacing": 0.8
+  },
+  {
+   "kind": "grass",
+   "count": 120,
+   "ring": [
+    1.5,
+    26
+   ],
+   "scale": [
+    0.6,
+    1.1
+   ],
+   "seed": 13,
+   "spacing": 0.6
+  }
+ ],
+ "particles": {
+  "kind": "dust",
+  "count": 50,
+  "area": [
+   22,
+   5,
+   22
+  ]
+ }
+}

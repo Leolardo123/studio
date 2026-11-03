@@ -1,0 +1,20 @@
+{
+  "_help": "Copie para <id>.json. material: 'flat' (flatShading, padrão low-poly) ou 'toon' (3 tons). palette sobrescreve tokens dos cenários/personagens ($token). grade ajusta HSL de TODAS as cores (sat/light somam) e multiplica por tint. Para trocar o estilo de um episódio basta mudar 'style' no episode.json (ou em um shot).",
+  "id": "meu-estilo",
+  "name": "Nome legível",
+  "description": "Descrição da luz, da paleta e do clima.",
+  "material": "flat",
+  "shadows": true,
+  "palette": {},
+  "sky": { "top": "#4aa3e8", "horizon": "#cdeeff", "sun": { "color": "#ffffff", "size": 6, "pos": [30, 60, -80] }, "stars": 0 },
+  "fog": { "color": "#d8f0ff", "near": 40, "far": 140 },
+  "light": {
+    "ambient": { "color": "#ffffff", "intensity": 0.6 },
+    "hemi": { "sky": "#ffffff", "ground": "#888888", "intensity": 0.5 },
+    "sun": { "color": "#ffffff", "intensity": 2.0, "pos": [8, 12, 6] }
+  },
+  "grade": { "sat": 0, "light": 0, "tint": "#ffffff" },
+  "post": { "vignette": 0.25, "grain": 0.03 },
+  "caption": { "font": "Arial Black, Impact, sans-serif", "color": "#ffffff", "active": "#ffd23f", "stroke": "#000000" },
+  "overlay": { "panel": "rgba(0,0,0,0.7)", "text": "#ffffff", "accent": "#ffd23f" }
+}

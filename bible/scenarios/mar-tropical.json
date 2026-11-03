@@ -1,0 +1,67 @@
+{
+ "id": "mar-tropical",
+ "name": "Mar tropical",
+ "description": "Oceano quente e turquesa, sem terra à vista, céu azul-esverdeado e nuvens distantes. Para ciclones tropicais (estilo n64).",
+ "palette": {
+  "ground": "#20455c",
+  "groundAlt": "#183a4e",
+  "rock": "#5b6870",
+  "foliage": "#4f7a5a",
+  "snow": "#f2f6f8",
+  "cloud": "#f2f6f8"
+ },
+ "sky": {
+  "top": "#2b8fe0",
+  "horizon": "#bfeaf5"
+ },
+ "fog": {
+  "color": "#a8dcee",
+  "near": 50,
+  "far": 190
+ },
+ "ground": {
+  "size": 160,
+  "seg": 40,
+  "amp": 0.2,
+  "flatRadius": 14,
+  "seed": 41,
+  "color": "#1a6f86",
+  "colorAlt": "#145d73"
+ },
+ "water": {
+  "y": 0.4,
+  "size": 240,
+  "color": "#1fb0c4",
+  "opacity": 0.9,
+  "waves": 0.07,
+  "flow": 1.0
+ },
+ "scatter": [
+  {
+   "kind": "cloud",
+   "count": 6,
+   "ring": [
+    35,
+    90
+   ],
+   "scale": [
+    3,
+    6
+   ],
+   "y": 20,
+   "seed": 51,
+   "colors": [
+    "$snow"
+   ]
+  }
+ ],
+ "particles": {
+  "kind": "spray",
+  "count": 24,
+  "area": [
+   14,
+   1.6,
+   14
+  ]
+ }
+}

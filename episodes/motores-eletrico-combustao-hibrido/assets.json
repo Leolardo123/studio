@@ -1,0 +1,72 @@
+{
+ "ice": {
+  "file": "ice.jpg",
+  "width": 1920,
+  "height": 2560,
+  "credit": "Mj-bird · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "author": "Mj-bird",
+  "title": "Internal combustion engine pistons of partial cross-sectional view.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Internal_combustion_engine_pistons_of_partial_cross-sectional_view.jpg"
+ },
+ "leaf": {
+  "file": "leaf.jpg",
+  "width": 1920,
+  "height": 1283,
+  "credit": "Alexander Migl · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "author": "Alexander Migl",
+  "title": "Nissan Leaf (ZE2) autoMOBIL Tübingen 2025 DSC 2751.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_(ZE2)_autoMOBIL_T%C3%BCbingen_2025_DSC_2751.jpg"
+ },
+ "modelt": {
+  "file": "modelt.jpg",
+  "width": 1920,
+  "height": 1277,
+  "credit": "Berthold Werner · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "author": "Berthold Werner",
+  "title": "Ford Model T BW 2018-07-15 13-17-32.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ford_Model_T_BW_2018-07-15_13-17-32.jpg"
+ },
+ "emotor": {
+  "file": "emotor.jpg",
+  "width": 1920,
+  "height": 1583,
+  "credit": "autor desconhecido · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "author": "autor desconhecido",
+  "title": "TMW 50906 Schnittmodell einer Drehstrommaschine (Asynchronmaschine).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:TMW_50906_Schnittmodell_einer_Drehstrommaschine_(Asynchronmaschine).jpg"
+ },
+ "tesla": {
+  "file": "tesla.jpg",
+  "width": 1920,
+  "height": 1440,
+  "credit": "Dllu · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "author": "Dllu",
+  "title": "2021 Tesla Model S P2 Long Range front right view.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2021_Tesla_Model_S_P2_Long_Range_front_right_view.jpg"
+ },
+ "hss": {
+  "file": "hss.jpg",
+  "width": 1600,
+  "height": 1069,
+  "credit": "Hatsukari715 · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "author": "Hatsukari715",
+  "title": "Toyota 1NZ-FXE Engine 01.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_1NZ-FXE_Engine_01.JPG"
+ },
+ "prius": {
+  "file": "prius.jpg",
+  "width": 1920,
+  "height": 1281,
+  "credit": "Alexander-93 · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "author": "Alexander-93",
+  "title": "Toyota Prius (XW60) Plug-in Hybrid 1X7A1864.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_(XW60)_Plug-in_Hybrid_1X7A1864.jpg"
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "slug": "alertas-estoque-alimentos",
+ "engine": "explainer",
+ "voice": {
+  "id": "pNInz6obpgDQGcFmaJgB"
+ },
+ "look": "neon-dados",
+ "topic": "Alertas mundiais para estocar alimento",
+ "lang": "pt-BR",
+ "length": "curto",
+ "format": "vertical",
+ "title": "O alerta mundial sobre comida que quase ninguém viu",
+ "hook": "Quase trezentos milhões de pessoas passaram fome aguda em 2024.",
+ "script": [
+  {
+   "beat": "gancho",
+   "text": "Quase trezentos milhões de pessoas enfrentaram fome aguda em 2024. É o sexto aumento seguido."
+  },
+  {
+   "beat": "cenário",
+   "text": "O relatório global de crises alimentares aponta cinquenta e três países em alerta."
+  },
+  {
+   "beat": "virada",
+   "text": "A causa principal? Guerras, em vinte países. O clima extremo vem logo atrás, em dezoito."
+  },
+  {
+   "beat": "dado",
+   "text": "E a previsão preliminar para 2025 passa de duzentos e trinta milhões de pessoas em crise."
+  },
+  {
+   "beat": "contraste",
+   "text": "A ONU lista dezesseis pontos críticos de fome. Sudão, Haiti e Mali estão no nível mais alto."
+  },
+  {
+   "beat": "fecho",
+   "text": "O alerta é menos sobre a sua despensa, e mais sobre onde a comida já falta. Você sabia disso?"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Em 2024, 295,3 milhões de pessoas (22,6% da população analisada) enfrentaram fome aguda em 53 países/territórios; sexto aumento anual seguido, +13,7 milhões vs 2023.",
+   "source": "Global Report on Food Crises 2025 (GRFC, maio de 2025)"
+  },
+  {
+   "claim": "Conflito foi o principal fator em 20 países; clima extremo em 18.",
+   "source": "GRFC 2025"
+  },
+  {
+   "claim": "Projeção preliminar para 2025: mais de 231 milhões em insegurança alimentar aguda.",
+   "source": "GRFC 2025",
+   "note": "Estimativa preliminar, cobertura menor que a de 2024."
+  },
+  {
+   "claim": "16 pontos críticos de fome (hunger hotspots); Sudão, Haiti e Mali no nível mais alto de preocupação.",
+   "source": "FAO-WFP Hunger Hotspots, edições de jun-out/2025 e nov/2025-mai/2026",
+   "note": "Lista de nível máximo varia por edição; confira a mais recente antes de publicar."
+  }
+ ],
+ "assets": [
+  {
+   "id": "wfp",
+   "query": "WF1845837 20240220 SDN Abubaker-Garelnabei",
+   "source": "commons"
+  },
+  {
+   "id": "silo",
+   "query": "Grain storage silos near Droschka, Thuringia",
+   "source": "commons"
+  },
+  {
+   "id": "vazia",
+   "query": "2020-03-15 Empty supermarket shelves in Australian supermarket 03",
+   "source": "commons"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "at": 0,
+   "note": "globo + número",
+   "layers": [
+    {
+     "kind": "map",
+     "projection": "globe",
+     "focus": {
+      "from": {
+       "lon": 0,
+       "lat": 10,
+       "zoom": 1.2
+      },
+      "to": {
+       "lon": 30,
+       "lat": 5,
+       "zoom": 1.6
+      }
+     }
+    },
+    {
+     "kind": "stat",
+     "value": 295.3,
+     "from": 0,
+     "decimals": 1,
+     "suffix": " mi",
+     "label": "em fome aguda em 2024",
+     "y": 30,
+     "size": 9,
+     "color": "accent"
+    },
+    {
+     "kind": "text",
+     "style": "kicker",
+     "text": "alerta mundial de fome",
+     "y": 10,
+     "in": 2.5
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "at": "É o sexto",
+   "note": "foto WFP",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "wfp",
+     "frame": "plain",
+     "x": 50,
+     "y": 38,
+     "w": 88,
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.15
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "6º aumento *seguido*",
+     "y": 66,
+     "w": 86,
+     "size": 6,
+     "in": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "at": "O relatório",
+   "note": "53 países",
+   "layers": [
+    {
+     "kind": "map",
+     "projection": "equalEarth",
+     "focus": {
+      "lon": 20,
+      "lat": 5,
+      "zoom": 1.3
+     },
+     "highlight": [
+      {
+       "names": [
+        "Sudan",
+        "South Sudan",
+        "Haiti",
+        "Mali"
+       ],
+       "color": "accent2",
+       "in": 0.4
+      }
+     ],
+     "labels": false
+    },
+    {
+     "kind": "stat",
+     "value": 53,
+     "from": 0,
+     "label": "países em alerta",
+     "y": 18,
+     "size": 10,
+     "color": "accent"
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "Sudão, Haiti, Mali...",
+     "y": 62,
+     "w": 86,
+     "size": 5,
+     "in": 3
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "at": "A causa",
+   "note": "gráfico causas",
+   "layers": [
+    {
+     "kind": "chart",
+     "type": "bar",
+     "title": "Países por causa principal",
+     "data": [
+      {
+       "label": "Conflito",
+       "value": 20,
+       "color": "accent2"
+      },
+      {
+       "label": "Clima extremo",
+       "value": 18,
+       "color": "accent"
+      }
+     ],
+     "source": "GRFC 2025",
+     "y": 40,
+     "w": 86,
+     "highlight": 0
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "*Guerra* lidera",
+     "y": 68,
+     "w": 86,
+     "size": 6,
+     "in": 3.2
+    },
+    {
+     "kind": "annot",
+     "shape": "underline",
+     "x": 50,
+     "y": 73,
+     "w": 50,
+     "color": "accent2",
+     "in": 4.2
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "at": "E a previsão",
+   "note": "231 milhões",
+   "bg": "gradient",
+   "layers": [
+    {
+     "kind": "text",
+     "style": "kicker",
+     "text": "previsão preliminar 2025",
+     "y": 22
+    },
+    {
+     "kind": "stat",
+     "value": 231,
+     "from": 0,
+     "prefix": "+",
+     "suffix": " mi",
+     "label": "em crise",
+     "y": 40,
+     "size": 12,
+     "color": "accent2"
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "e a ajuda *encolhe*",
+     "y": 62,
+     "w": 86,
+     "size": 6,
+     "in": 3.5
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "at": "A ONU",
+   "note": "hotspots",
+   "layers": [
+    {
+     "kind": "map",
+     "projection": "equalEarth",
+     "focus": {
+      "from": {
+       "lon": -20,
+       "lat": 12,
+       "zoom": 1.2
+      },
+      "to": {
+       "lon": -15,
+       "lat": 12,
+       "zoom": 1.5
+      }
+     },
+     "highlight": [
+      {
+       "names": [
+        "Sudan",
+        "Haiti",
+        "Mali"
+       ],
+       "color": "accent2",
+       "in": 0.3
+      }
+     ],
+     "labelText": {
+      "Sudan": "SUDÃO",
+      "Haiti": "HAITI",
+      "Mali": "MALI"
+     }
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "16 pontos *críticos*",
+     "y": 14,
+     "w": 86,
+     "size": 7,
+     "in": 0.3
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "nível *mais alto* de alerta",
+     "y": 66,
+     "w": 84,
+     "in": 3.8,
+     "size": 5
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "at": "O alerta é",
+   "note": "prateleira vazia ilustrativa",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "vazia",
+     "frame": "plain",
+     "x": 50,
+     "y": 36,
+     "w": 70,
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.1
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "Onde a comida *já falta*",
+     "y": 66,
+     "w": 84,
+     "in": 0.5,
+     "size": 5
+    },
+    {
+     "kind": "text",
+     "style": "kicker",
+     "text": "imagem ilustrativa",
+     "y": 74,
+     "in": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "at": "Você sabia",
+   "note": "fecho",
+   "bg": "grid",
+   "layers": [
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "Você|*sabia*?",
+     "y": 40,
+     "w": 88,
+     "size": 11,
+     "in": 0.2
+    }
+   ]
+  }
+ ]
+}

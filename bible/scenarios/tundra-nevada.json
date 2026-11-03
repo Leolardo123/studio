@@ -1,0 +1,117 @@
+{
+ "id": "tundra-nevada",
+ "name": "Tundra nevada",
+ "description": "Planície de neve com colinas suaves, bosques esparsos de pinheiros nevados, pedras escuras e duas cordilheiras nevadas ao fundo.",
+ "palette": {
+  "ground": "#eef3f8",
+  "groundAlt": "#cfdcea",
+  "foliage": "#2f5d50",
+  "foliage2": "#3f7a66",
+  "trunk": "#4a3626",
+  "rock": "#6b7684",
+  "snow": "#ffffff"
+ },
+ "ground": {
+  "size": 160,
+  "seg": 64,
+  "terrain": "fbm",
+  "amp": 2.4,
+  "flatRadius": 7,
+  "seed": 11,
+  "rim": 10,
+  "color": "$ground",
+  "colorAlt": "$groundAlt",
+  "cliff": "$rock",
+  "cliffSlope": 0.55
+ },
+ "scatter": [
+  {
+   "kind": "pine",
+   "count": 34,
+   "ring": [
+    9,
+    60
+   ],
+   "scale": [
+    0.8,
+    1.8
+   ],
+   "seed": 3,
+   "snowcap": true,
+   "cluster": {
+    "n": 5,
+    "spread": 8
+   },
+   "spacing": 1.0,
+   "slopeMax": 0.8
+  },
+  {
+   "kind": "rock",
+   "count": 16,
+   "ring": [
+    4,
+    48
+   ],
+   "scale": [
+    0.5,
+    1.6
+   ],
+   "seed": 5,
+   "colors": [
+    "$rock"
+   ],
+   "snowcap": true,
+   "spacing": 1.2
+  },
+  {
+   "kind": "cloud",
+   "count": 6,
+   "ring": [
+    30,
+    80
+   ],
+   "scale": [
+    3,
+    6
+   ],
+   "seed": 2,
+   "y": 24
+  }
+ ],
+ "particles": {
+  "kind": "snow",
+  "count": 180,
+  "area": [
+   24,
+   12,
+   24
+  ]
+ },
+ "fog": {
+  "color": "#dbe6f0",
+  "near": 22,
+  "far": 120
+ },
+ "ridges": [
+  {
+   "radius": 100,
+   "height": 34,
+   "seed": 5,
+   "color": "#8da0b8",
+   "top": "#c3d2e2",
+   "snow": "#ffffff",
+   "snowLine": 0.55,
+   "segments": 76
+  },
+  {
+   "radius": 76,
+   "height": 18,
+   "seed": 9,
+   "color": "#6f819a",
+   "top": "#a9bbcf",
+   "snow": "#ffffff",
+   "snowLine": 0.6,
+   "segments": 84
+  }
+ ]
+}

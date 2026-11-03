@@ -1,0 +1,17 @@
+{
+  "_help": "Copie para <id>.json (sem o underscore). Rotações em graus [x,y,z]; chaves '@junta' em poses são deslocamentos de posição. Cores '$token' vêm de palette. Eixos: +y cima, +z frente. Rotação x positiva em perna pendurada leva o pé para trás.",
+  "id": "meu-personagem",
+  "name": "Nome legível",
+  "kind": "quadruped | biped | bird | fish | other",
+  "description": "Descrição em texto: silhueta, cores, traços que NÃO podem mudar entre episódios.",
+  "palette": { "body": "#888888", "accent": "#ffffff", "eye": "#161212" },
+  "joints": {
+    "root": { "parent": null, "pos": [0, 0, 0] },
+    "body": { "parent": "root", "pos": [0, 0.5, 0] }
+  },
+  "parts": [
+    { "joint": "body", "geo": "box", "size": [0.4, 0.4, 0.8], "pos": [0, 0, 0], "rot": [0, 0, 0], "color": "$body" }
+  ],
+  "poses": { "idle": {} },
+  "clips": { "idle": { "loop": 60, "keys": [ { "f": 0, "pose": "idle" }, { "f": 60, "pose": "idle" } ] } }
+}

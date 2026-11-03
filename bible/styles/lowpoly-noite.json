@@ -1,0 +1,19 @@
+{
+  "id": "lowpoly-noite",
+  "name": "Low-poly noite",
+  "description": "Noite azulada com lua e estrelas, luz fria de contraluz e brilho quente nas partículas.",
+  "material": "flat",
+  "shadows": true,
+  "palette": {},
+  "sky": { "top": "#070a24", "horizon": "#2b3a78", "sun": { "color": "#e8efff", "size": 5, "pos": [40, 50, -90] }, "stars": 220 },
+  "fog": { "color": "#1c2552", "near": 18, "far": 90 },
+  "light": {
+    "ambient": { "color": "#5b6cc0", "intensity": 0.45 },
+    "hemi": { "sky": "#6f84d8", "ground": "#1d2347", "intensity": 0.5 },
+    "sun": { "color": "#b9c8ff", "intensity": 1.6, "pos": [10, 12, 6] }
+  },
+  "grade": { "sat": 0.0, "light": -0.03, "tint": "#ffffff" },
+  "post": { "vignette": 0.45, "grain": 0.05 },
+  "caption": { "font": "Arial Black, Impact, sans-serif", "color": "#ffffff", "active": "#7fe8ff", "stroke": "#050818" },
+  "overlay": { "panel": "rgba(5,8,24,0.75)", "text": "#ffffff", "accent": "#7fe8ff" }
+}

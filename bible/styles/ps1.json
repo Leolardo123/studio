@@ -1,0 +1,21 @@
+{
+  "id": "ps1",
+  "name": "PlayStation 1 (1996)",
+  "description": "Renderiza a 1/4 da resolução e amplia com pixels duros, vértices que tremem (vertex snapping), cores em 15 bits, animação a 15 fps, sombra em blob, névoa curta e sombreamento chapado. Sem texturas: usa cores sólidas.",
+  "material": "ps1",
+  "shadows": false,
+  "blobShadow": { "radius": 0.55, "opacity": 0.4 },
+  "render": { "pixelScale": 4, "upscale": "nearest", "vertexSnap": true, "colorBits": 5, "animStep": 1 },
+  "palette": {},
+  "sky": { "top": "#4f66a8", "horizon": "#c8b8a2", "stars": 0 },
+  "fog": { "color": "#b9ab98", "near": 8, "far": 42 },
+  "light": {
+    "ambient": { "color": "#c9c2d8", "intensity": 0.85 },
+    "hemi": { "sky": "#cdd6f0", "ground": "#7a6f66", "intensity": 0.7 },
+    "sun": { "color": "#fff0d0", "intensity": 1.6, "pos": [8, 12, 6] }
+  },
+  "grade": { "sat": -0.04, "light": 0.0, "tint": "#ffffff" },
+  "post": { "vignette": 0.12 },
+  "caption": { "font": "\"Courier New\", Courier, monospace", "color": "#ffffff", "active": "#ffe14d", "stroke": "#000000" },
+  "overlay": { "panel": "rgba(0,0,0,0.82)", "text": "#ffffff", "accent": "#ffe14d" }
+}

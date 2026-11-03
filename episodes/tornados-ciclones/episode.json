@@ -1,0 +1,1517 @@
+{
+ "slug": "tornados-ciclones",
+ "topic": "Como tornados e ciclones tropicais se formam",
+ "lang": "pt-BR",
+ "length": "curto",
+ "format": "vertical",
+ "style": "n64",
+ "scenario": "campina-ensolarada",
+ "title": "O tubo de vento invisível que vira tornado",
+ "hook": "Antes de um tornado nascer, existe um tubo de vento invisível. E ele está deitado.",
+ "script": [
+  {
+   "beat": "gancho",
+   "text": "Antes de um tornado nascer, existe um tubo de vento invisível. E ele está deitado."
+  },
+  {
+   "beat": "cenario",
+   "text": "Perto do chão, o vento é lento. Lá em cima, é rápido. Essa diferença faz o ar rolar."
+  },
+  {
+   "beat": "virada",
+   "text": "Então o ar quente sobe e levanta o rolo, até ele ficar de pé."
+  },
+  {
+   "beat": "dado",
+   "text": "Nasce uma nuvem giratória, o mesociclone. Dela pode descer um tornado. O último passo, a ciência ainda não explica por inteiro."
+  },
+  {
+   "beat": "contraste",
+   "text": "Já o ciclone tropical nasce no mar, e só com água a partir de vinte e seis graus e meio."
+  },
+  {
+   "beat": "explicacao",
+   "text": "Esse calor é o combustível: o ar úmido sobe, a pressão cai, e o vento entra girando."
+  },
+  {
+   "beat": "condicao",
+   "text": "E tem que ser longe do equador, uns quinhentos quilômetros, para a rotação da Terra entortar o vento."
+  },
+  {
+   "beat": "fecho",
+   "text": "Um nasce do vento deitado. O outro, do mar quente. Qual você encararia de perto?"
+  }
+ ],
+ "science": [
+  {
+   "claim": "A maioria dos tornados nasce de supercélulas, tempestades com corrente ascendente giratória, em ambiente de forte cisalhamento vertical do vento (vento que muda de velocidade e direção com a altura).",
+   "source": "NOAA JetStream, Thunderstorm Hazards: Tornadoes (noaa.gov/jetstream/thunderstorms/thunderstorm-hazards-tornadoes)"
+  },
+  {
+   "claim": "A corrente ascendente levanta a coluna de ar girando criada pelo cisalhamento; o cisalhamento direcional reforça a rotação e deixa só a rotação ciclônica, o mesociclone.",
+   "source": "NOAA JetStream, Thunderstorm Hazards: Tornadoes"
+  },
+  {
+   "claim": "Os processos exatos de formação do funil ainda não são conhecidos (tornadogênese segue em pesquisa).",
+   "source": "NOAA JetStream (idem); NOAA NSSL, Tornado Basics / primer",
+   "note": "Hipóteses recentes ligam a formação às diferenças de temperatura na borda da corrente descendente que envolve o mesociclone. O roteiro diz só que a ciência 'ainda não explica por inteiro'."
+  },
+  {
+   "claim": "Ciclones tropicais precisam de água do mar a pelo menos 26,5 °C (80 °F) até cerca de 50 m de profundidade; é condição necessária, não garantia.",
+   "source": "NOAA AOML/HRD, Hurricane FAQ A15 (aoml.noaa.gov/hrd/tcfaq/A15.html)"
+  },
+  {
+   "claim": "É preciso estar a cerca de 500 km do equador para que a força de Coriolis (rotação da Terra) sustente o giro e a baixa pressão.",
+   "source": "NOAA AOML/HRD, Hurricane FAQ A15"
+  },
+  {
+   "claim": "Água quente é o combustível ('heat engine') do ciclone tropical; ar úmido sobe, a pressão cai e o vento converge girando.",
+   "source": "NOAA AOML/HRD, Hurricane FAQ A15",
+   "note": "Descrição simplificada do mecanismo; 'ciclone tropical' é o termo geral (furacão no Atlântico/Pacífico leste, tufão no Pacífico oeste)."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "at": 0,
+   "key": 45,
+   "note": "campina calma, explorador caminha",
+   "actors": [
+    {
+     "char": "explorador",
+     "clip": "walk",
+     "move": {
+      "from": [
+       -3,
+       0,
+       0
+      ],
+      "to": [
+       1,
+       0,
+       1
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      6,
+      1.2,
+      9
+     ],
+     "look": [
+      0,
+      2.5,
+      0
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      4,
+      1.4,
+      8
+     ],
+     "look": [
+      0,
+      2.5,
+      0
+     ],
+     "fov": 40
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "at": 7,
+   "key": 40,
+   "note": "tubo translúcido sobre o explorador",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      -1.2,
+      0,
+      1
+     ],
+     "rotY": 25,
+     "poseKeys": [
+      {
+       "f": 0,
+       "pose": "idle"
+      },
+      {
+       "f": 20,
+       "pose": "look_up",
+       "ease": "back"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "roll",
+     "pos": [
+      0,
+      3.2,
+      0
+     ],
+     "scale": 1.0,
+     "length": 3
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      3.5,
+      1.6,
+      10
+     ],
+     "look": [
+      0,
+      3,
+      0
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      2.5,
+      2,
+      9
+     ],
+     "look": [
+      0,
+      3,
+      0
+     ],
+     "fov": 40
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Tubo de vento invisível",
+     "pos": "top",
+     "from": 8,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "at": 11,
+   "key": 40,
+   "note": "órbita: o tubo está deitado",
+   "actors": [],
+   "props": [
+    {
+     "kind": "roll",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "scale": 1.0,
+     "length": 3
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -2,
+      3.2,
+      11
+     ],
+     "look": [
+      0,
+      3,
+      0
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      5,
+      3.6,
+      10
+     ],
+     "look": [
+      0,
+      3,
+      0
+     ],
+     "fov": 40
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Ele está deitado",
+     "pos": "top",
+     "from": 8,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "at": 15,
+   "key": 40,
+   "note": "setas lentas rente ao chão",
+   "style": "n64-tempestade",
+   "scenario": "planicie-tempestade",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      -2.6,
+      0,
+      -1.2
+     ],
+     "rotY": 30,
+     "clip": "idle"
+    }
+   ],
+   "props": [
+    {
+     "kind": "arrows",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0,
+      0.7,
+      9
+     ],
+     "look": [
+      0,
+      0.6,
+      0
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      0.6,
+      0.8,
+      8
+     ],
+     "look": [
+      0,
+      0.6,
+      0
+     ],
+     "fov": 40
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Perto do chão: devagar",
+     "pos": "top",
+     "from": 8,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "at": 22,
+   "key": 50,
+   "note": "câmera sobe: setas rápidas no alto",
+   "style": "n64-tempestade",
+   "scenario": "planicie-tempestade",
+   "actors": [],
+   "props": [
+    {
+     "kind": "arrows",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0,
+      0.7,
+      9
+     ],
+     "look": [
+      0,
+      0.7,
+      0
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      0,
+      2.9,
+      9
+     ],
+     "look": [
+      0,
+      2.8,
+      0
+     ],
+     "fov": 40
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Lá em cima: rápido",
+     "pos": "top",
+     "from": 8,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "at": 27,
+   "key": 50,
+   "note": "o tubo rola entre as camadas",
+   "style": "n64-tempestade",
+   "scenario": "planicie-tempestade",
+   "actors": [],
+   "props": [
+    {
+     "kind": "arrows",
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "roll",
+     "pos": [
+      0,
+      1.6,
+      0
+     ],
+     "scale": 0.9,
+     "rotY": 90,
+     "length": 1.2
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      1.5,
+      1.7,
+      8.5
+     ],
+     "look": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      0.5,
+      1.6,
+      7
+     ],
+     "look": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "O ar começa a rolar",
+     "pos": "top",
+     "from": 8,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "at": 33,
+   "key": 45,
+   "note": "ar quente sobe sob o tubo",
+   "style": "n64-tempestade",
+   "scenario": "planicie-tempestade",
+   "actors": [],
+   "props": [
+    {
+     "kind": "updraft",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "h": 3.8,
+     "radius": 1.4
+    },
+    {
+     "kind": "roll",
+     "pos": [
+      0,
+      4.6,
+      0
+     ],
+     "scale": 1.0,
+     "rotY": 60,
+     "length": 2.2
+    },
+    {
+     "kind": "stormcloud",
+     "pos": [
+      0,
+      10,
+      0
+     ],
+     "scale": 7
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      5,
+      1.0,
+      8.5
+     ],
+     "look": [
+      0,
+      2.8,
+      0
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      4,
+      1.4,
+      7.5
+     ],
+     "look": [
+      0,
+      3,
+      0
+     ],
+     "fov": 44
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Ar quente sobe",
+     "pos": "top",
+     "from": 8,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "at": 39,
+   "key": 85,
+   "note": "o rolo é levantado até ficar de pé",
+   "style": "n64-tempestade",
+   "scenario": "planicie-tempestade",
+   "actors": [],
+   "props": [
+    {
+     "kind": "updraft",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "h": 3,
+     "radius": 1.2
+    },
+    {
+     "kind": "roll",
+     "pos": [
+      0,
+      3.4,
+      0
+     ],
+     "scale": 1.0,
+     "tilt": [
+      5,
+      80
+     ],
+     "length": 3
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      5,
+      2.2,
+      6.5
+     ],
+     "look": [
+      0,
+      3.2,
+      0
+     ],
+     "fov": 42
+    },
+    "to": {
+     "pos": [
+      4,
+      2.8,
+      5.2
+     ],
+     "look": [
+      0,
+      3.2,
+      0
+     ],
+     "fov": 42
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "O rolo fica de pé",
+     "pos": "top",
+     "from": 8,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "at": 47,
+   "key": 70,
+   "note": "de baixo: nuvem giratória (mesociclone)",
+   "style": "n64-tempestade",
+   "scenario": "planicie-tempestade",
+   "actors": [],
+   "props": [
+    {
+     "kind": "stormcloud",
+     "pos": [
+      0,
+      7,
+      0
+     ],
+     "scale": 9
+    },
+    {
+     "kind": "roll",
+     "pos": [
+      0,
+      3.6,
+      0
+     ],
+     "scale": 1.0,
+     "length": 3,
+     "tilt": [
+      0,
+      1
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0,
+      0.5,
+      8
+     ],
+     "look": [
+      0,
+      6,
+      0
+     ],
+     "fov": 55
+    },
+    "to": {
+     "pos": [
+      1.5,
+      0.6,
+      6.5
+     ],
+     "look": [
+      0,
+      6,
+      0
+     ],
+     "fov": 55
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Mesociclone: nuvem giratória",
+     "pos": "top",
+     "from": 8,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "at": 53,
+   "key": 55,
+   "note": "plano aberto: o funil desce da nuvem",
+   "style": "n64-tempestade",
+   "scenario": "planicie-tempestade",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      -3.2,
+      0,
+      -1
+     ],
+     "rotY": 20,
+     "poseKeys": [
+      {
+       "f": 0,
+       "pose": "idle"
+      },
+      {
+       "f": 20,
+       "pose": "amazed",
+       "ease": "back"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "stormcloud",
+     "pos": [
+      4,
+      10,
+      -6
+     ],
+     "scale": 11
+    },
+    {
+     "kind": "funnel",
+     "pos": [
+      4,
+      0,
+      -6
+     ],
+     "scale": [
+      4.5,
+      9,
+      4.5
+     ],
+     "grow": [
+      0,
+      50
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -7,
+      1.6,
+      8
+     ],
+     "look": [
+      3,
+      4,
+      -6
+     ],
+     "fov": 46
+    },
+    "to": {
+     "pos": [
+      -6,
+      1.8,
+      7
+     ],
+     "look": [
+      3,
+      4,
+      -6
+     ],
+     "fov": 46
+    }
+   }
+  },
+  {
+   "id": "S11",
+   "at": 58,
+   "key": 70,
+   "note": "close no funil: detritos",
+   "style": "n64-tempestade",
+   "scenario": "planicie-tempestade",
+   "actors": [],
+   "props": [
+    {
+     "kind": "stormcloud",
+     "pos": [
+      0,
+      9,
+      0
+     ],
+     "scale": 10
+    },
+    {
+     "kind": "funnel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      3,
+      7,
+      3
+     ],
+     "grow": [
+      0,
+      1
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      4,
+      0.7,
+      6.5
+     ],
+     "look": [
+      0,
+      2.4,
+      0
+     ],
+     "fov": 42,
+     "ease": "inOut"
+    },
+    "to": {
+     "pos": [
+      3,
+      0.9,
+      5
+     ],
+     "look": [
+      0,
+      2.4,
+      0
+     ],
+     "fov": 42
+    },
+    "handheld": 0.04
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "O último passo: sem resposta completa",
+     "pos": "top",
+     "from": 10,
+     "dur": 100
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "at": 68,
+   "key": 50,
+   "note": "de cima: ciclone tropical sobre o mar",
+   "scenario": "mar-tropical",
+   "actors": [],
+   "props": [
+    {
+     "kind": "hurricane",
+     "pos": [
+      0,
+      6,
+      0
+     ],
+     "scale": 4.5
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0,
+      30,
+      4
+     ],
+     "look": [
+      0,
+      6,
+      0
+     ],
+     "fov": 45
+    },
+    "to": {
+     "pos": [
+      0,
+      25,
+      3
+     ],
+     "look": [
+      0,
+      6,
+      0
+     ],
+     "fov": 45
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Ciclone tropical",
+     "pos": "top",
+     "from": 8,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "at": 78,
+   "key": 60,
+   "note": "mar quente, aves, selo 26,5 °C",
+   "scenario": "mar-tropical",
+   "actors": [],
+   "props": [
+    {
+     "kind": "gull",
+     "pos": [
+      0,
+      3,
+      0
+     ],
+     "orbit": 6
+    },
+    {
+     "kind": "gull",
+     "pos": [
+      0,
+      3.5,
+      0
+     ],
+     "orbit": 8
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0,
+      1.2,
+      9
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 42
+    },
+    "to": {
+     "pos": [
+      2,
+      1.8,
+      6.5
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 42
+    }
+   },
+   "overlays": [
+    {
+     "type": "stat",
+     "value": "26,5 °C",
+     "label": "água mínima, até ~50 m de fundo",
+     "pos": "top",
+     "from": 10,
+     "dur": 100
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "at": 88,
+   "key": 50,
+   "note": "calor sobe do mar: combustível",
+   "scenario": "mar-tropical",
+   "actors": [],
+   "props": [
+    {
+     "kind": "updraft",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "h": 4,
+     "radius": 2.2
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      3.5,
+      1.4,
+      7
+     ],
+     "look": [
+      0,
+      2,
+      0
+     ],
+     "fov": 42
+    },
+    "to": {
+     "pos": [
+      2.5,
+      1.8,
+      5.5
+     ],
+     "look": [
+      0,
+      2.2,
+      0
+     ],
+     "fov": 42
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Calor = combustível",
+     "pos": "top",
+     "from": 8,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "at": 97,
+   "key": 50,
+   "note": "olho do ciclone: a pressão cai",
+   "scenario": "mar-tropical",
+   "actors": [],
+   "props": [
+    {
+     "kind": "hurricane",
+     "pos": [
+      0,
+      6,
+      0
+     ],
+     "scale": 7
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0,
+      25,
+      3
+     ],
+     "look": [
+      0,
+      6,
+      0
+     ],
+     "fov": 45
+    },
+    "to": {
+     "pos": [
+      0,
+      19,
+      2
+     ],
+     "look": [
+      0,
+      6,
+      0
+     ],
+     "fov": 45
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "A pressão cai",
+     "pos": "top",
+     "from": 8,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "at": 105,
+   "key": 45,
+   "note": "globo com a faixa do equador",
+   "scenario": "mar-tropical",
+   "actors": [],
+   "props": [
+    {
+     "kind": "globe",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "scale": 0.9
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0,
+      2.4,
+      8.5
+     ],
+     "look": [
+      0,
+      2.4,
+      0
+     ],
+     "fov": 38
+    },
+    "to": {
+     "pos": [
+      0,
+      2.4,
+      7.5
+     ],
+     "look": [
+      0,
+      2.4,
+      0
+     ],
+     "fov": 38
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Longe do equador",
+     "pos": "top",
+     "from": 8,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "at": 112,
+   "key": 40,
+   "note": "close no globo: ~500 km",
+   "scenario": "mar-tropical",
+   "actors": [],
+   "props": [
+    {
+     "kind": "globe",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "scale": 0.9
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      1.6,
+      2.5,
+      6
+     ],
+     "look": [
+      0,
+      2.3,
+      0
+     ],
+     "fov": 36
+    },
+    "to": {
+     "pos": [
+      1.2,
+      2.4,
+      5.2
+     ],
+     "look": [
+      0,
+      2.3,
+      0
+     ],
+     "fov": 36
+    }
+   },
+   "overlays": [
+    {
+     "type": "stat",
+     "value": "≈ 500 km",
+     "label": "do equador, no mínimo",
+     "pos": "top",
+     "from": 5,
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "at": 117,
+   "key": 40,
+   "note": "globo por baixo: a rotação da Terra",
+   "scenario": "mar-tropical",
+   "actors": [],
+   "props": [
+    {
+     "kind": "globe",
+     "pos": [
+      0,
+      2.4,
+      0
+     ],
+     "scale": 0.9
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -3.2,
+      1.2,
+      6.5
+     ],
+     "look": [
+      0,
+      2.4,
+      0
+     ],
+     "fov": 38
+    },
+    "to": {
+     "pos": [
+      -2.4,
+      2.6,
+      5.8
+     ],
+     "look": [
+      0,
+      2.4,
+      0
+     ],
+     "fov": 38
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "A Terra gira e entorta o vento",
+     "pos": "top",
+     "from": 8,
+     "dur": 70
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "at": 123,
+   "key": 40,
+   "note": "órbita no tornado: vento deitado",
+   "style": "n64-tempestade",
+   "scenario": "planicie-tempestade",
+   "actors": [],
+   "props": [
+    {
+     "kind": "stormcloud",
+     "pos": [
+      0,
+      10,
+      0
+     ],
+     "scale": 11
+    },
+    {
+     "kind": "funnel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      4.5,
+      9,
+      4.5
+     ]
+    }
+   ],
+   "camera": {
+    "orbit": {
+     "center": [
+      0,
+      4,
+      0
+     ],
+     "radius": 15,
+     "height": 2.2,
+     "startDeg": 200,
+     "endDeg": 250,
+     "fov": 42
+    },
+    "from": {
+     "pos": [
+      0,
+      3,
+      15
+     ]
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Vento deitado",
+     "pos": "top",
+     "from": 8,
+     "dur": 60
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "at": 128,
+   "key": 40,
+   "note": "órbita alta no ciclone: mar quente",
+   "scenario": "mar-tropical",
+   "actors": [],
+   "props": [
+    {
+     "kind": "hurricane",
+     "pos": [
+      0,
+      4,
+      0
+     ],
+     "scale": 5
+    }
+   ],
+   "camera": {
+    "orbit": {
+     "center": [
+      0,
+      4,
+      0
+     ],
+     "radius": 26,
+     "height": 20,
+     "startDeg": 0,
+     "endDeg": 60,
+     "fov": 42
+    },
+    "from": {
+     "pos": [
+      0,
+      15,
+      20
+     ]
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Mar quente",
+     "pos": "top",
+     "from": 8,
+     "dur": 70
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "at": 133,
+   "key": 50,
+   "note": "explorador acena; tornado ao fundo",
+   "style": "n64-tempestade",
+   "scenario": "planicie-tempestade",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      -0.7,
+      0,
+      1.5
+     ],
+     "rotY": 20,
+     "clip": "wave"
+    }
+   ],
+   "props": [
+    {
+     "kind": "stormcloud",
+     "pos": [
+      3,
+      10,
+      -14
+     ],
+     "scale": 11
+    },
+    {
+     "kind": "funnel",
+     "pos": [
+      3,
+      0,
+      -14
+     ],
+     "scale": [
+      4.5,
+      9,
+      4.5
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0,
+      1.4,
+      6.5
+     ],
+     "look": [
+      0.5,
+      2.2,
+      -4
+     ],
+     "fov": 42
+    },
+    "to": {
+     "pos": [
+      0,
+      1.8,
+      9
+     ],
+     "look": [
+      0.5,
+      2.4,
+      -4
+     ],
+     "fov": 42
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Qual você encararia?",
+     "pos": "top",
+     "from": 8,
+     "dur": 80
+    }
+   ]
+  }
+ ],
+ "voice": {
+  "id": "pNInz6obpgDQGcFmaJgB"
+ },
+ "thumbnail": {
+  "text": "VENTO *DEITADO*|VIRA TORNADO",
+  "badge": {
+   "value": "26,5°",
+   "label": "mar de ciclone"
+  },
+  "style": "n64-tempestade",
+  "frame": 60,
+  "shot": {
+   "id": "T",
+   "scenario": "planicie-tempestade",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      -2.2,
+      0,
+      1.5
+     ],
+     "rotY": 35,
+     "poseKeys": [
+      {
+       "f": 0,
+       "pose": "amazed"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "stormcloud",
+     "pos": [
+      1,
+      9,
+      -6
+     ],
+     "scale": 10
+    },
+    {
+     "kind": "funnel",
+     "pos": [
+      1,
+      0,
+      -6
+     ],
+     "scale": [
+      4.5,
+      9,
+      4.5
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -3.5,
+      0.9,
+      6
+     ],
+     "look": [
+      0.6,
+      3.2,
+      -6
+     ],
+     "fov": 46
+    }
+   }
+  },
+  "cameraLandscape": {
+   "from": {
+    "pos": [
+     -6.5,
+     0.7,
+     4
+    ],
+    "look": [
+     1,
+     4.2,
+     -6
+    ],
+    "fov": 50
+   }
+  }
+ }
+}

@@ -1,0 +1,790 @@
+{
+ "slug": "motores-eletrico-combustao-hibrido",
+ "engine": "explainer",
+ "look": "editorial-claro",
+ "topic": "A diferença entre motores elétricos, a combustão e híbridos",
+ "lang": "pt-BR",
+ "length": "longo",
+ "format": "vertical",
+ "title": "Elétrico, combustão ou híbrido: qual motor desperdiça menos?",
+ "hook": "Um motor a combustão joga fora quase oitenta por cento do combustível que queima. O elétrico desperdiça bem menos. Por quê?",
+ "voice": {
+  "id": "pNInz6obpgDQGcFmaJgB"
+ },
+ "script": [
+  {
+   "beat": "gancho",
+   "text": "Um motor a combustão joga fora quase oitenta por cento do combustível que queima. O elétrico desperdiça bem menos. Por quê?"
+  },
+  {
+   "beat": "cenario",
+   "text": "Debaixo do capô de um carro comum, explosões empurram pistões o tempo todo."
+  },
+  {
+   "beat": "origem",
+   "text": "Esse princípio ganhou forma em mil oitocentos e setenta e seis, com o alemão Nikolaus Otto. Admissão, compressão, explosão e escape."
+  },
+  {
+   "beat": "problema",
+   "text": "O problema é o calor. Quase tudo vira calor no motor e no escapamento, e só cerca de vinte por cento move as rodas."
+  },
+  {
+   "beat": "virada",
+   "text": "O motor elétrico funciona de outro jeito. Campos magnéticos giram um rotor dentro de bobinas. Sem explosão, sem troca de marchas."
+  },
+  {
+   "beat": "dado",
+   "text": "Ele entrega força desde a rotação zero, por isso um elétrico arranca tão rápido. E aproveita cerca de sessenta por cento da energia da bateria."
+  },
+  {
+   "beat": "limite",
+   "text": "Mas a bateria é pesada, cara e demora para recarregar. É aí que entra o terceiro caminho."
+  },
+  {
+   "beat": "hibrido",
+   "text": "O híbrido junta os dois. Um motor a gasolina, um motor elétrico e uma bateria pequena, trabalhando em equipe."
+  },
+  {
+   "beat": "marco",
+   "text": "Em mil novecentos e noventa e sete, o Toyota Prius virou o primeiro híbrido produzido em massa."
+  },
+  {
+   "beat": "freio",
+   "text": "Quando você freia, o motor elétrico vira gerador e recarrega a bateria. É energia que seria só calor nos freios."
+  },
+  {
+   "beat": "modos",
+   "text": "No trânsito parado, o híbrido pode andar só no elétrico. Na estrada, o motor a combustão assume."
+  },
+  {
+   "beat": "resumo",
+   "text": "Combustão: autonomia e abastecimento rápido, mas muito calor perdido. Elétrico: eficiente e silencioso, mas depende de recarga. Híbrido: um meio-termo, com mais peças."
+  },
+  {
+   "beat": "fecho",
+   "text": "E o seu próximo carro: explosão, ímã ou os dois?"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Cerca de 20% da energia do combustível chega às rodas num carro a gasolina (faixa ~17–21%); EVs entregam cerca de 59–62% da energia da rede às rodas.",
+   "source": "fueleconomy.gov (DOE/EPA), 'All-Electric Vehicles' e 'Where the Energy Goes', versões arquivadas de 2016 em diante",
+   "note": "Versões antigas da página citam 77% (EV) e 12–30% (gasolina); usei a faixa mais recente. Confira a página atual antes de publicar."
+  },
+  {
+   "claim": "Nikolaus Otto construiu o motor de quatro tempos prático em 1876 (admissão, compressão, explosão, escape).",
+   "source": "Conhecimento histórico geral (Wikipedia: Otto engine/Nikolaus Otto) - confirmar antes de publicar"
+  },
+  {
+   "claim": "O Toyota Prius (1997, Japão) é o primeiro híbrido gasolina-elétrico produzido em massa.",
+   "source": "IEEE Milestone 'Toyota Prius, the World's First Mass-Produced Hybrid Vehicle, 1997' (ethw.org)"
+  },
+  {
+   "claim": "Freio regenerativo: o motor elétrico opera como gerador e recarrega a bateria; híbridos podem rodar só no elétrico em baixa velocidade.",
+   "source": "Descrição técnica geral de híbridos (fueleconomy.gov, 'Hybrid Electric Vehicles') - confirmar"
+  }
+ ],
+ "assets": [
+  {
+   "id": "ice",
+   "file": "File:Internal combustion engine pistons of partial cross-sectional view.jpg"
+  },
+  {
+   "id": "leaf",
+   "query": "Nissan Leaf",
+   "source": "commons",
+   "pick": 3
+  },
+  {
+   "id": "modelt",
+   "query": "Ford Model T",
+   "source": "commons",
+   "pick": 3
+  },
+  {
+   "id": "emotor",
+   "file": "File:TMW 50906 Schnittmodell einer Drehstrommaschine (Asynchronmaschine).jpg"
+  },
+  {
+   "id": "tesla",
+   "query": "Tesla Model S",
+   "source": "commons",
+   "pick": 4
+  },
+  {
+   "id": "hss",
+   "query": "hybrid synergy drive engine Toyota",
+   "source": "commons",
+   "pick": 4
+  },
+  {
+   "id": "prius",
+   "query": "Toyota Prius hybrid",
+   "source": "commons",
+   "pick": 3
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "at": 0,
+   "bg": "paper",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "ice",
+     "frame": "paper",
+     "x": 50,
+     "y": 38,
+     "w": 80,
+     "rot": -2,
+     "enter": "zoom",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.15
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "Quase *80%*|vira calor",
+     "style": "title",
+     "y": 68,
+     "w": 86,
+     "size": 6.5,
+     "in": 0.4
+    },
+    {
+     "kind": "text",
+     "text": "quase todo o combustível",
+     "style": "lower",
+     "y": 56,
+     "in": 2.8
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "at": "O elétrico desperdiça",
+   "bg": "grid",
+   "transition": "wipe",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "leaf",
+     "frame": "torn",
+     "x": 50,
+     "y": 36,
+     "w": 84,
+     "enter": "slide-left",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.15
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "e o elétrico?",
+     "style": "kicker",
+     "y": 62,
+     "in": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "at": "Debaixo do capô",
+   "bg": "paper",
+   "transition": "push",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "modelt",
+     "frame": "polaroid",
+     "caption": "Ford Model T",
+     "x": 50,
+     "y": 40,
+     "w": 78,
+     "rot": 2,
+     "enter": "slide-up",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.15
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "Combustão",
+     "style": "kicker",
+     "y": 10,
+     "in": 0.2
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "at": "Esse princípio",
+   "bg": "gradient",
+   "transition": "zoom",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "1876",
+     "style": "title",
+     "y": 18,
+     "size": 14,
+     "w": 70
+    },
+    {
+     "kind": "text",
+     "text": "Nikolaus *Otto*",
+     "style": "lower",
+     "y": 30,
+     "in": 0.5
+    },
+    {
+     "kind": "photo",
+     "src": "ice",
+     "frame": "plain",
+     "x": 50,
+     "y": 56,
+     "w": 76,
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.2
+      }
+     },
+     "in": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "at": "Admissão",
+   "bg": "paper",
+   "transition": "cut",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "1 Admissão",
+     "style": "title",
+     "y": 15,
+     "size": 6,
+     "w": 80,
+     "in": 0.1
+    },
+    {
+     "kind": "text",
+     "text": "2 Compressão",
+     "style": "title",
+     "y": 24,
+     "size": 6,
+     "w": 80,
+     "in": 0.9
+    },
+    {
+     "kind": "text",
+     "text": "3 *Explosão*",
+     "style": "title",
+     "y": 33,
+     "size": 6,
+     "w": 80,
+     "in": 1.6
+    },
+    {
+     "kind": "text",
+     "text": "4 Escape",
+     "style": "title",
+     "y": 42,
+     "size": 6,
+     "w": 80,
+     "in": 2.3
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "at": "O problema é",
+   "bg": "paper",
+   "transition": "push",
+   "layers": [
+    {
+     "kind": "chart",
+     "type": "bar",
+     "title": "Energia que chega às rodas",
+     "suffix": "%",
+     "data": [
+      {
+       "label": "Combustão",
+       "value": 20,
+       "color": "accent2"
+      },
+      {
+       "label": "Elétrico",
+       "value": 60,
+       "color": "accent"
+      }
+     ],
+     "highlight": 0,
+     "source": "fueleconomy.gov (DOE/EPA), versões de 2016+",
+     "min": 0,
+     "max": 100,
+     "y": 42,
+     "w": 84,
+     "h": 40
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "at": "Quase tudo vira",
+   "bg": "gradient",
+   "transition": "fade",
+   "layers": [
+    {
+     "kind": "stat",
+     "value": 20,
+     "suffix": "%",
+     "label": "move as rodas",
+     "y": 36,
+     "size": 16,
+     "in": 0.2
+    },
+    {
+     "kind": "text",
+     "text": "o resto: *calor*",
+     "style": "title",
+     "y": 58,
+     "w": 80,
+     "size": 6,
+     "in": 1.2
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "at": "O motor elétrico",
+   "bg": "paper",
+   "transition": "wipe",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "emotor",
+     "frame": "paper",
+     "x": 50,
+     "y": 38,
+     "w": 82,
+     "rot": -2,
+     "enter": "slide-right",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.15
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "Elétrico",
+     "style": "kicker",
+     "y": 10,
+     "in": 0.2
+    },
+    {
+     "kind": "text",
+     "text": "ímã + bobinas",
+     "style": "lower",
+     "y": 66,
+     "in": 1.0
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "at": "Sem explosão",
+   "bg": "grid",
+   "transition": "push",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "sem explosão|sem *marchas*",
+     "style": "title",
+     "y": 30,
+     "w": 84,
+     "size": 8
+    },
+    {
+     "kind": "annot",
+     "shape": "underline",
+     "x": 50,
+     "y": 44,
+     "w": 60,
+     "drawDur": 0.8,
+     "in": 1.2
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "at": "Ele entrega",
+   "bg": "gradient",
+   "transition": "zoom",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "tesla",
+     "frame": "torn",
+     "x": 50,
+     "y": 36,
+     "w": 88,
+     "enter": "slide-left",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.15
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "força total|desde o *zero*",
+     "style": "title",
+     "y": 66,
+     "w": 84,
+     "size": 6,
+     "in": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "at": "E aproveita",
+   "bg": "paper",
+   "transition": "cut",
+   "layers": [
+    {
+     "kind": "stat",
+     "value": 60,
+     "suffix": "%",
+     "label": "da energia da bateria",
+     "y": 36,
+     "size": 16,
+     "in": 0.1
+    },
+    {
+     "kind": "text",
+     "text": "fonte: fueleconomy.gov",
+     "style": "kicker",
+     "y": 60,
+     "in": 1
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "at": "Mas a bateria",
+   "bg": "grid",
+   "transition": "push",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "pesada|cara|*lenta para recarregar*",
+     "style": "title",
+     "y": 32,
+     "w": 84,
+     "size": 7
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "at": "O híbrido junta",
+   "bg": "paper",
+   "transition": "wipe",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "hss",
+     "frame": "paper",
+     "x": 50,
+     "y": 38,
+     "w": 84,
+     "rot": 2,
+     "enter": "slide-up",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.15
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "Híbrido",
+     "style": "kicker",
+     "y": 10,
+     "in": 0.2
+    },
+    {
+     "kind": "text",
+     "text": "gasolina + elétrico",
+     "style": "lower",
+     "y": 66,
+     "in": 0.8
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "at": "Em mil novecentos e noventa",
+   "bg": "gradient",
+   "transition": "zoom",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "1997",
+     "style": "title",
+     "y": 14,
+     "size": 14,
+     "w": 70
+    },
+    {
+     "kind": "photo",
+     "src": "prius",
+     "frame": "polaroid",
+     "caption": "Toyota Prius (geração atual)",
+     "x": 50,
+     "y": 48,
+     "w": 82,
+     "rot": -2,
+     "enter": "pop",
+     "in": 0.4,
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.15
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "primeiro híbrido em massa",
+     "style": "lower",
+     "y": 70,
+     "in": 1.0
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "at": "Quando você freia",
+   "bg": "paper",
+   "transition": "push",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "freio = *gerador*",
+     "style": "title",
+     "y": 28,
+     "w": 84,
+     "size": 8
+    },
+    {
+     "kind": "annot",
+     "shape": "arrow",
+     "from": [
+      30,
+      48
+     ],
+     "to": [
+      70,
+      48
+     ],
+     "in": 1.0
+    },
+    {
+     "kind": "text",
+     "text": "recarrega a bateria",
+     "style": "lower",
+     "y": 58,
+     "in": 1.2
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "at": "No trânsito parado",
+   "bg": "grid",
+   "transition": "wipe",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "prius",
+     "frame": "torn",
+     "x": 50,
+     "y": 36,
+     "w": 88,
+     "enter": "slide-right",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.15
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "cidade: *elétrico*|estrada: combustão",
+     "style": "title",
+     "y": 66,
+     "w": 86,
+     "size": 5.5,
+     "in": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "at": "Combustão: autonomia",
+   "bg": "paper",
+   "transition": "push",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "modelt",
+     "frame": "paper",
+     "x": 50,
+     "y": 36,
+     "w": 80,
+     "enter": "fade",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.15
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "Combustão",
+     "style": "kicker",
+     "y": 62,
+     "in": 0.1
+    },
+    {
+     "kind": "text",
+     "text": "autonomia + abastecimento rápido",
+     "style": "lower",
+     "y": 68,
+     "w": 84,
+     "in": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S17b",
+   "at": "Elétrico: eficiente",
+   "bg": "grid",
+   "transition": "push",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "tesla",
+     "frame": "paper",
+     "x": 50,
+     "y": 36,
+     "w": 84,
+     "enter": "fade",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.15
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "Elétrico",
+     "style": "kicker",
+     "y": 62,
+     "in": 0.1
+    },
+    {
+     "kind": "text",
+     "text": "eficiente + silencioso",
+     "style": "lower",
+     "y": 68,
+     "w": 84,
+     "in": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "at": "Híbrido: um meio-termo",
+   "bg": "gradient",
+   "transition": "fade",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "Híbrido",
+     "style": "kicker",
+     "y": 14,
+     "in": 0.1
+    },
+    {
+     "kind": "text",
+     "text": "meio-termo, com *mais peças*",
+     "style": "lower",
+     "y": 24,
+     "w": 84,
+     "in": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "at": "E o seu próximo",
+   "bg": "paper",
+   "transition": "zoom",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "explosão,|ímã ou *os dois?*",
+     "style": "title",
+     "y": 32,
+     "w": 86,
+     "size": 8.5
+    }
+   ]
+  }
+ ]
+}

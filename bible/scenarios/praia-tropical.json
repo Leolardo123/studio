@@ -1,0 +1,134 @@
+{
+  "id": "praia-tropical",
+  "name": "Praia tropical",
+  "description": "Costa quente: faixa de areia seca na área central (ilhéu), água clara no horizonte, árvores ralas, rochas e capim de praia. Serve para Mactan, Molucas e outras paradas tropicais da viagem.",
+  "palette": {
+    "ground": "#eadfb2",
+    "groundAlt": "#dbc98f",
+    "trunk": "#6b4a33",
+    "foliage": "#3d7a45",
+    "rock": "#8a929a",
+    "snow": "#eef2f4"
+  },
+  "sky": {
+    "top": "#49a5e2",
+    "horizon": "#d8f2ef"
+  },
+  "fog": {
+    "color": "#bfe6e2",
+    "near": 30,
+    "far": 130
+  },
+  "ground": {
+    "size": 140,
+    "seg": 38,
+    "amp": 1.1,
+    "flatRadius": 6,
+    "seed": 61,
+    "color": "$ground",
+    "colorAlt": "$groundAlt",
+    "texRep": 70
+  },
+  "water": {
+    "y": -0.08,
+    "size": 220,
+    "color": "#37a2c9",
+    "opacity": 0.85
+  },
+  "scatter": [
+    {
+      "kind": "reed",
+      "count": 20,
+      "ring": [
+        3,
+        20
+      ],
+      "scale": [
+        0.8,
+        1.5
+      ],
+      "seed": 64
+    },
+    {
+      "kind": "rock",
+      "count": 8,
+      "ring": [
+        6,
+        40
+      ],
+      "scale": [
+        0.4,
+        1.2
+      ],
+      "seed": 65,
+      "colors": [
+        "$rock"
+      ]
+    },
+    {
+      "kind": "mountain",
+      "count": 5,
+      "ring": [
+        70,
+        95
+      ],
+      "scale": [
+        7,
+        13
+      ],
+      "seed": 66,
+      "colors": [
+        "$rock"
+      ]
+    },
+    {
+      "kind": "cloud",
+      "count": 5,
+      "ring": [
+        35,
+        85
+      ],
+      "scale": [
+        3,
+        6
+      ],
+      "y": 22,
+      "seed": 67
+    },
+    {
+      "kind": "palm",
+      "count": 16,
+      "ring": [
+        8,
+        36
+      ],
+      "scale": [
+        0.9,
+        1.5
+      ],
+      "seed": 63
+    },
+    {
+      "kind": "hut",
+      "count": 3,
+      "ring": [
+        13,
+        20
+      ],
+      "scale": [
+        1,
+        1.2
+      ],
+      "seed": 71
+    }
+  ],
+  "particles": {
+    "kind": "dust",
+    "count": 40,
+    "area": [
+      30,
+      4,
+      30
+    ]
+  }
+}

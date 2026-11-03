@@ -1,0 +1,1297 @@
+{
+ "slug": "meteoros-asteroides-cometas",
+ "topic": "A diferença entre meteoros, asteroides, cometas e meteoritos",
+ "lang": "pt-BR",
+ "length": "curto",
+ "format": "vertical",
+ "style": "lowpoly-espaco",
+ "scenario": "espaco-profundo",
+ "look": "editorial-escuro",
+ "title": "Meteoro, asteroide, cometa e meteorito: quem é quem no céu",
+ "hook": "Você já viu uma estrela cadente? Aquele risco de luz pode ter sido causado por algo menor que uma pedrinha.",
+ "script": [
+  {
+   "beat": "gancho",
+   "text": "Você já viu uma estrela cadente? Aquele risco de luz pode ter sido causado por algo menor que uma pedrinha."
+  },
+  {
+   "beat": "cenario",
+   "text": "Para entender, vamos conhecer os corpos do espaço."
+  },
+  {
+   "beat": "asteroide",
+   "text": "Os asteroides são rochas que giram em torno do Sol, entre Marte e Júpiter. A NASA trouxe uma amostra do Bennu, que tem cerca de quinhentos metros."
+  },
+  {
+   "beat": "cometa",
+   "text": "Já os cometas são feitos de gelo e poeira. Ao se aproximar do Sol, o gelo derrete e forma uma cauda. O Halley volta a cada setenta e seis anos."
+  },
+  {
+   "beat": "virada",
+   "text": "Quando um desses corpos se quebra, os pedaços soltos no espaço são chamados de meteoroides."
+  },
+  {
+   "beat": "dado",
+   "text": "Se um meteoroide entra na atmosfera, ele esquenta e brilha. Esse clarão é o meteoro."
+  },
+  {
+   "beat": "contraste",
+   "text": "E se um pedaço sobrevive e chega ao chão, vira meteorito. O Bendegó, na Bahia, pesa mais de cinco toneladas."
+  },
+  {
+   "beat": "fecho",
+   "text": "Na próxima noite estrelada, você já vai saber o que vê. Quantos consegue contar?"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Asteroides são corpos rochosos pequenos que orbitam o Sol; cometas são corpos de gelo e poeira que formam coma e cauda ao se aproximar do Sol.",
+   "source": "NASA, Asteroid Fast Facts (nasa.gov/solar-system/asteroids/asteroid-fast-facts) e NASA Science, 'Asteroids, comets and meteors'"
+  },
+  {
+   "claim": "Meteoroide é um fragmento pequeno de asteroide ou cometa no espaço; meteoro é o rastro de luz quando ele entra na atmosfera; meteorito é o que sobrevive e chega ao chão.",
+   "source": "NASA Science, 'What's the difference between asteroids, comets and meteors?' (nasa.gov)"
+  },
+  {
+   "claim": "A maioria dos asteroides fica no cinturão entre Marte e Júpiter.",
+   "source": "NASA, Asteroid Fast Facts"
+  },
+  {
+   "claim": "Bennu tem cerca de 492 m de diâmetro; a OSIRIS-REx devolveu amostras à Terra em setembro de 2023.",
+   "source": "NASA OSIRIS-REx (science.nasa.gov/blogs/osiris-rex, 2016; retorno 24/09/2023)"
+  },
+  {
+   "claim": "O cometa Halley tem período de cerca de 76 anos; o periélio seguinte é previsto para 28 de julho de 2061.",
+   "source": "NASA/JPL e Starwalk (starwalk.space/en/news/halleys-comet)",
+   "note": "Algumas fontes arredondam para 75 anos; usamos 76."
+  },
+  {
+   "claim": "O meteorito Bendegó, achado em 1784 no sertão da Bahia, pesa cerca de 5.360 kg (ferro-níquel) e sobreviveu ao incêndio do Museu Nacional em 2018.",
+   "source": "Wikipedia, Bendegó meteorite; SciELO Brazilian Journal of Geology, 'The Bendego meteorite: history, mineralogy and chemical classification'",
+   "note": "Space.com cita 5.260 kg (provável erro de conversão); usamos 5.360 kg, 'mais de cinco toneladas' na fala."
+  },
+  {
+   "claim": "Meteoros podem vir de fragmentos de tamanho de pedrinha ou menores.",
+   "source": "NASA Science (meteoroides vão de grãos de poeira a pequenos asteroides)"
+  }
+ ],
+ "assets": [
+  {
+   "id": "bennu",
+   "query": "Bennu asteroid OSIRIS-REx",
+   "source": "nasa",
+   "pick": 3
+  },
+  {
+   "id": "halley",
+   "file": "File:Comet Halley.jpg"
+  },
+  {
+   "id": "bendego",
+   "file": "File:Bendegó meteorite, front, National Museum, Rio de Janeiro.jpg"
+  }
+ ],
+ "voice": {
+  "id": "JBFqnCBsd6RMkjVDRZzb"
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "at": "Você já viu",
+   "key": 45,
+   "style": "lowpoly-noite",
+   "scenario": "tundra-nevada",
+   "note": "noite na tundra, explorador olha o céu",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotY": 200,
+     "poseKeys": [
+      {
+       "f": 0,
+       "pose": "idle"
+      },
+      {
+       "f": 25,
+       "pose": "look_up",
+       "ease": "back"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      2.5,
+      0.9,
+      6.5
+     ],
+     "look": [
+      0,
+      1.6,
+      0
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      1.5,
+      1.1,
+      5.5
+     ],
+     "look": [
+      0,
+      2.0,
+      0
+     ],
+     "fov": 40
+    }
+   },
+   "particles": {
+    "kind": "embers",
+    "count": 18,
+    "area": [
+     6,
+     5,
+     6
+    ],
+    "color": "#fff3c4"
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Um risco de luz",
+     "pos": "top",
+     "from": 6,
+     "dur": 80
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "at": "Aquele risco",
+   "key": 40,
+   "style": "lowpoly-noite",
+   "scenario": "tundra-nevada",
+   "note": "close no rosto olhando para cima",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotY": 160,
+     "pose": "look_up"
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -0.8,
+      1.5,
+      2.2
+     ],
+     "look": [
+      0,
+      1.55,
+      0
+     ],
+     "fov": 32
+    },
+    "to": {
+     "pos": [
+      -0.4,
+      1.6,
+      1.8
+     ],
+     "look": [
+      0,
+      1.7,
+      0
+     ],
+     "fov": 32
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "at": "algo menor",
+   "key": 40,
+   "style": "lowpoly-noite",
+   "scenario": "tundra-nevada",
+   "note": "céu alto: algo menor que uma pedrinha",
+   "actors": [],
+   "props": [
+    {
+     "kind": "rock",
+     "pos": [
+      0,
+      5,
+      -2
+     ],
+     "scale": 0.12,
+     "rotY": 0,
+     "colors": [
+      "#bdb6a8",
+      "#8b857a"
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0,
+      1,
+      6
+     ],
+     "look": [
+      0,
+      4.2,
+      -2
+     ],
+     "fov": 30
+    },
+    "to": {
+     "pos": [
+      0,
+      2,
+      4
+     ],
+     "look": [
+      0,
+      5,
+      -2
+     ],
+     "fov": 30
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Menor que uma pedrinha",
+     "pos": "top",
+     "from": 4,
+     "dur": 80
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "at": "Para entender",
+   "key": 40,
+   "note": "espaço: rochas flutuando",
+   "actors": [],
+   "props": [
+    {
+     "kind": "rock",
+     "pos": [
+      -2.5,
+      2,
+      -2
+     ],
+     "scale": 0.9,
+     "rotY": 20
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      2.2,
+      3.2,
+      -5
+     ],
+     "scale": 1.3,
+     "rotY": 70
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      0.5,
+      1,
+      2
+     ],
+     "scale": 0.5,
+     "rotY": 10,
+     "colors": [
+      "#aaa396",
+      "#6e695f"
+     ]
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      -4,
+      3.5,
+      -9
+     ],
+     "scale": 1.8,
+     "rotY": 140
+    }
+   ],
+   "camera": {
+    "orbit": {
+     "center": [
+      0,
+      2.5,
+      -2
+     ],
+     "radius": 9,
+     "height": 2.5,
+     "startDeg": 200,
+     "endDeg": 250
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Rocha e gelo",
+     "pos": "top",
+     "from": 6,
+     "dur": 70
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "at": "Os asteroides",
+   "key": 45,
+   "note": "cinturão de asteroides em volta do sol",
+   "actors": [],
+   "props": [
+    {
+     "kind": "rock",
+     "pos": [
+      -3,
+      2,
+      -3
+     ],
+     "scale": 1.0,
+     "rotY": 10
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      -1,
+      2.4,
+      -6
+     ],
+     "scale": 0.8,
+     "rotY": 50
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      1.5,
+      1.6,
+      -4
+     ],
+     "scale": 1.4,
+     "rotY": 90
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      3.5,
+      2.8,
+      -7
+     ],
+     "scale": 0.9,
+     "rotY": 130
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      0,
+      3.2,
+      -10
+     ],
+     "scale": 1.2,
+     "rotY": 170
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      -5,
+      1.5,
+      -9
+     ],
+     "scale": 1.6,
+     "rotY": 210
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      4.8,
+      1.4,
+      -3
+     ],
+     "scale": 0.6,
+     "rotY": 250
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -4,
+      3,
+      6
+     ],
+     "look": [
+      0,
+      2.2,
+      -6
+     ],
+     "fov": 42
+    },
+    "to": {
+     "pos": [
+      4,
+      3,
+      6
+     ],
+     "look": [
+      0,
+      2.2,
+      -6
+     ],
+     "fov": 42
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Cinturão de asteroides",
+     "pos": "top",
+     "from": 8,
+     "dur": 90
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "at": "entre Marte",
+   "key": 40,
+   "note": "Marte e Júpiter: close em rocha",
+   "actors": [],
+   "props": [
+    {
+     "kind": "rock",
+     "pos": [
+      0,
+      2,
+      -1
+     ],
+     "scale": 1.6,
+     "rotY": 30
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      4,
+      3,
+      8
+     ],
+     "look": [
+      0,
+      2,
+      -1
+     ],
+     "fov": 36
+    },
+    "to": {
+     "pos": [
+      2,
+      2.4,
+      6.5
+     ],
+     "look": [
+      0,
+      2,
+      -1
+     ],
+     "fov": 36
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Entre Marte e Júpiter",
+     "pos": "top",
+     "from": 4,
+     "dur": 70
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "at": "A NASA",
+   "key": 60,
+   "engine": "explainer",
+   "bg": "gradient",
+   "transition": "push",
+   "note": "foto real: amostra do Bennu",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "bennu",
+     "frame": "polaroid",
+     "caption": "Amostra do asteroide Bennu (NASA)",
+     "x": 50,
+     "y": 40,
+     "w": 78,
+     "rot": -2,
+     "enter": "slide-up",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.12
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "Bennu · *500 m*",
+     "style": "kicker",
+     "y": 12,
+     "in": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "at": "Já os cometas",
+   "key": 45,
+   "note": "cometa: núcleo de gelo e cauda",
+   "actors": [],
+   "props": [
+    {
+     "kind": "rock",
+     "pos": [
+      -0.8,
+      2,
+      -2
+     ],
+     "scale": 0.8,
+     "rotY": 0,
+     "colors": [
+      "#e6f1ff",
+      "#a9cdf5"
+     ]
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 90,
+    "area": [
+     3,
+     3,
+     10
+    ],
+    "color": "#9fd8ff"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      -5,
+      2.4,
+      4
+     ],
+     "look": [
+      -0.5,
+      2,
+      -3
+     ],
+     "fov": 42
+    },
+    "to": {
+     "pos": [
+      -3.5,
+      2.4,
+      3
+     ],
+     "look": [
+      -0.5,
+      2,
+      -3
+     ],
+     "fov": 42
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Cometa: gelo e poeira",
+     "pos": "top",
+     "from": 6,
+     "dur": 80
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "at": "Ao se aproximar",
+   "key": 45,
+   "note": "perto do sol, derrete e cauda cresce",
+   "actors": [],
+   "props": [
+    {
+     "kind": "rock",
+     "pos": [
+      -0.5,
+      2,
+      -3
+     ],
+     "scale": 0.9,
+     "rotY": 40,
+     "colors": [
+      "#e6f1ff",
+      "#a9cdf5"
+     ]
+    }
+   ],
+   "particles": {
+    "kind": "spray",
+    "count": 110,
+    "area": [
+     3,
+     4,
+     12
+    ],
+    "color": "#d6ecff"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      5,
+      1.8,
+      3
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 42
+    },
+    "to": {
+     "pos": [
+      3,
+      2.4,
+      4.5
+     ],
+     "look": [
+      0,
+      2,
+      -4
+     ],
+     "fov": 42
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Perto do Sol: cauda",
+     "pos": "top",
+     "from": 6,
+     "dur": 80
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "at": "O Halley",
+   "key": 60,
+   "engine": "explainer",
+   "bg": "paper",
+   "transition": "wipe",
+   "note": "foto real: Halley em 1986",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "halley",
+     "frame": "torn",
+     "caption": "Halley, 1986",
+     "x": 50,
+     "y": 46,
+     "w": 84,
+     "enter": "slide-left",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.12
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "a cada *76 anos*",
+     "style": "title",
+     "y": 12,
+     "w": 86,
+     "size": 7,
+     "in": 1.2
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "at": "Quando um desses",
+   "key": 40,
+   "note": "corpo se quebra em cacos",
+   "actors": [],
+   "props": [
+    {
+     "kind": "rock",
+     "pos": [
+      -1.5,
+      2.4,
+      -2
+     ],
+     "scale": 0.6,
+     "rotY": 10
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      0.2,
+      1.6,
+      -3
+     ],
+     "scale": 0.4,
+     "rotY": 70
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      1.6,
+      2.9,
+      -2.5
+     ],
+     "scale": 0.5,
+     "rotY": 130
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      -0.2,
+      3.4,
+      -4
+     ],
+     "scale": 0.3,
+     "rotY": 190
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      2.6,
+      1.8,
+      -4
+     ],
+     "scale": 0.35,
+     "rotY": 250
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0,
+      2.4,
+      6
+     ],
+     "look": [
+      0,
+      2.4,
+      -3
+     ],
+     "fov": 36
+    },
+    "to": {
+     "pos": [
+      0,
+      2.6,
+      3.5
+     ],
+     "look": [
+      0,
+      2.4,
+      -3
+     ],
+     "fov": 36
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Meteoroides",
+     "pos": "top",
+     "from": 6,
+     "dur": 80
+    }
+   ]
+  },
+  {
+   "id": "S11b",
+   "at": "os pedaços",
+   "key": 40,
+   "note": "cacos se afastam",
+   "actors": [],
+   "props": [
+    {
+     "kind": "rock",
+     "pos": [
+      -2.2,
+      2.0,
+      -2
+     ],
+     "scale": 0.5,
+     "rotY": 30
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      1.0,
+      3.0,
+      -3
+     ],
+     "scale": 0.35,
+     "rotY": 90
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      2.4,
+      1.6,
+      -1
+     ],
+     "scale": 0.45,
+     "rotY": 150
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      -0.6,
+      1.4,
+      -4
+     ],
+     "scale": 0.3,
+     "rotY": 210
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      4,
+      2.2,
+      4
+     ],
+     "look": [
+      0,
+      2.2,
+      -2
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      -3,
+      2.8,
+      4
+     ],
+     "look": [
+      0,
+      2.2,
+      -2
+     ],
+     "fov": 40
+    }
+   }
+  },
+  {
+   "id": "S12",
+   "at": "Se um meteoroide",
+   "key": 45,
+   "note": "caco se aproxima da Terra",
+   "actors": [],
+   "props": [
+    {
+     "kind": "globe",
+     "pos": [
+      -1.2,
+      1.2,
+      -5
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "rock",
+     "pos": [
+      1.6,
+      3.0,
+      -3
+     ],
+     "scale": 0.25,
+     "rotY": 0,
+     "colors": [
+      "#c9a27a",
+      "#8a5a3a"
+     ]
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 30,
+    "area": [
+     3,
+     3,
+     3
+    ],
+    "color": "#ffb347"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      -1,
+      2.2,
+      5
+     ],
+     "look": [
+      0,
+      2.2,
+      -3
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      0,
+      2.6,
+      4
+     ],
+     "look": [
+      0,
+      2.4,
+      -3
+     ],
+     "fov": 40
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Atmosfera",
+     "pos": "top",
+     "from": 6,
+     "dur": 80
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "at": "Esse clarão",
+   "key": 40,
+   "style": "lowpoly-noite",
+   "scenario": "tundra-nevada",
+   "note": "clarão no céu, explorador de costas",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      -1,
+      0,
+      0
+     ],
+     "rotY": 20,
+     "pose": "amazed"
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 50,
+    "area": [
+     4,
+     5,
+     4
+    ],
+    "color": "#ffd27a"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      -1,
+      0.8,
+      -5
+     ],
+     "look": [
+      0,
+      3.5,
+      2
+     ],
+     "fov": 38
+    },
+    "to": {
+     "pos": [
+      0,
+      1.2,
+      -4
+     ],
+     "look": [
+      1,
+      4,
+      2
+     ],
+     "fov": 38
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Meteoro",
+     "pos": "top",
+     "from": 6,
+     "dur": 70
+    }
+   ],
+   "props": [
+    {
+     "kind": "rock",
+     "pos": [
+      1.2,
+      4.6,
+      3
+     ],
+     "scale": 0.18,
+     "rotY": 0,
+     "colors": [
+      "#ffb347",
+      "#ff7a2f"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "at": "E se um pedaço",
+   "key": 40,
+   "style": "lowpoly-noite",
+   "scenario": "tundra-nevada",
+   "note": "meteorito na neve",
+   "actors": [],
+   "props": [
+    {
+     "kind": "rock",
+     "pos": [
+      0,
+      0.15,
+      0
+     ],
+     "scale": 0.8,
+     "rotY": 25,
+     "colors": [
+      "#4a4640",
+      "#2f2c28"
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      3,
+      1.2,
+      3.6
+     ],
+     "look": [
+      0,
+      0.3,
+      0
+     ],
+     "fov": 34
+    },
+    "to": {
+     "pos": [
+      2,
+      0.9,
+      2.6
+     ],
+     "look": [
+      0,
+      0.3,
+      0
+     ],
+     "fov": 34
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Meteorito",
+     "pos": "top",
+     "from": 6,
+     "dur": 70
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "at": "O Bendegó",
+   "key": 60,
+   "engine": "explainer",
+   "bg": "paper",
+   "transition": "push",
+   "note": "foto real: Bendegó",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "bendego",
+     "frame": "polaroid",
+     "caption": "Meteorito Bendegó, Museu Nacional",
+     "x": 50,
+     "y": 40,
+     "w": 80,
+     "rot": 2,
+     "enter": "slide-up",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.12
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "text": "+5 toneladas",
+     "style": "kicker",
+     "y": 12,
+     "in": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "at": "Na próxima",
+   "key": 45,
+   "style": "lowpoly-noite",
+   "scenario": "tundra-nevada",
+   "note": "noite estrelada, explorador de costas",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotY": 180,
+     "poseKeys": [
+      {
+       "f": 0,
+       "pose": "idle"
+      },
+      {
+       "f": 20,
+       "pose": "look_up",
+       "ease": "back"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0.5,
+      1.0,
+      -5
+     ],
+     "look": [
+      0,
+      2.4,
+      0
+     ],
+     "fov": 42
+    },
+    "to": {
+     "pos": [
+      -0.5,
+      1.3,
+      -3.8
+     ],
+     "look": [
+      0,
+      2.8,
+      0
+     ],
+     "fov": 42
+    }
+   }
+  },
+  {
+   "id": "S17",
+   "at": "Quantos consegue",
+   "key": 40,
+   "style": "lowpoly-noite",
+   "scenario": "tundra-nevada",
+   "note": "explorador aponta para o céu",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rotY": 170,
+     "clip": "point"
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      2.2,
+      1.3,
+      3
+     ],
+     "look": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 32
+    },
+    "to": {
+     "pos": [
+      1.5,
+      1.4,
+      2.2
+     ],
+     "look": [
+      0,
+      1.3,
+      0
+     ],
+     "fov": 32
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Quantos consegue contar?",
+     "pos": "top",
+     "from": 30,
+     "dur": 60
+    }
+   ]
+  }
+ ]
+}

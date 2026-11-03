@@ -1,0 +1,68 @@
+{
+  "id": "ps1-noite",
+  "name": "PS1 noite",
+  "description": "Variante PS1 noite do estilo ps1: mesmo render de época, outra hora do dia.",
+  "material": "ps1",
+  "shadows": false,
+  "blobShadow": {
+    "radius": 0.55,
+    "opacity": 0.4
+  },
+  "render": {
+    "pixelScale": 4,
+    "upscale": "nearest",
+    "vertexSnap": true,
+    "colorBits": 5,
+    "animStep": 1
+  },
+  "palette": {},
+  "sky": {
+    "top": "#0a1030",
+    "horizon": "#27346a",
+    "stars": 120
+  },
+  "fog": {
+    "color": "#1c2650",
+    "near": 7,
+    "far": 36
+  },
+  "light": {
+    "ambient": {
+      "color": "#7a88c8",
+      "intensity": 0.75
+    },
+    "hemi": {
+      "sky": "#7088d0",
+      "ground": "#1a2038",
+      "intensity": 0.6
+    },
+    "sun": {
+      "color": "#b8c8ff",
+      "intensity": 1.2,
+      "pos": [
+        -6,
+        10,
+        5
+      ]
+    }
+  },
+  "grade": {
+    "sat": -0.04,
+    "light": 0.0,
+    "tint": "#d8e0ff"
+  },
+  "post": {
+    "vignette": 0.12
+  },
+  "caption": {
+    "font": "\"Courier New\", Courier, monospace",
+    "color": "#ffffff",
+    "active": "#ffe14d",
+    "stroke": "#000000"
+  },
+  "overlay": {
+    "panel": "rgba(0,0,0,0.82)",
+    "text": "#ffffff",
+    "accent": "#ffe14d"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "editorial-claro",
+  "name": "Editorial claro",
+  "description": "Explicativo de jornalismo visual: fundo de papel quente, fotos reais com borda de papel, marca-texto amarelo, mapas claros com destaque colorido e anotações à mão.",
+  "palette": { "bg": "#f6f1e7", "bg2": "#ece4d3", "paper": "#ffffff", "ink": "#14110f", "onAccent": "#14110f", "accent": "#ffd21f", "accent2": "#ff4b6e", "muted": "#7a7468", "land": "#fbf7ee", "sea": "#bfe3f0", "border": "#c9c0ab" },
+  "fonts": { "display": "Archivo Black", "body": "Inter", "serif": "Playfair Display" },
+  "bg": "paper", "frame": "paper", "tone": "none", "transition": "push", "grain": 0.18, "vignette": 0.0, "mapProjection": "equalEarth", "showCredits": true,
+  "caption": { "chunk": 4, "y": 85, "bg": "ink", "color": "#ffffff", "active": "accent", "upper": false }
+}

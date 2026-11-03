@@ -1,0 +1,52 @@
+{
+ "intermarche": {
+  "file": "intermarche.jpg",
+  "width": 1920,
+  "height": 1440,
+  "credit": "Benoît Prieur · CC0 · Wikimedia Commons",
+  "license": "CC0",
+  "author": "Benoît Prieur",
+  "title": "Intermarché de Privas - mai 2018.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Intermarch%C3%A9_de_Privas_-_mai_2018.JPG"
+ },
+ "carrefour": {
+  "file": "carrefour.jpg",
+  "width": 1920,
+  "height": 1440,
+  "credit": "Bdx · CC0 · Wikimedia Commons",
+  "license": "CC0",
+  "author": "Bdx",
+  "title": "Carrefour Express, Delta metro station, Brussels, June 2026.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Carrefour_Express,_Delta_metro_station,_Brussels,_June_2026.jpg"
+ },
+ "delhaize": {
+  "file": "delhaize.jpg",
+  "width": 1920,
+  "height": 1277,
+  "credit": "DimiTalen · CC0 · Wikimedia Commons",
+  "license": "CC0",
+  "author": "DimiTalen",
+  "title": "Delhaize supermarket, De Oude Stad, Bokrijk, 2025.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Delhaize_supermarket,_De_Oude_Stad,_Bokrijk,_2025.jpg"
+ },
+ "freezer": {
+  "file": "freezer.jpg",
+  "width": 1920,
+  "height": 1440,
+  "credit": "Wolfmann · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "author": "Wolfmann",
+  "title": "Meny supermarket Tønsberg Norway frysedisk for frukt og bær Eldorado skogsbær bjørnebær jordbær fruit berries supermarket chest freezer 2017-09-20.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Meny_supermarket_T%C3%B8nsberg_Norway_frysedisk_for_frukt_og_b%C3%A6r_Eldorado_skogsb%C3%A6r_bj%C3%B8rneb%C3%A6r_jordb%C3%A6r_fruit_berries_supermarket_chest_freezer_2017-09-20.jpg"
+ },
+ "termometro": {
+  "file": "termometro.jpg",
+  "width": 1920,
+  "height": 1400,
+  "credit": "Tony Webster from Minneapolis, Minnesota, United States · CC BY 2.0 · Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "author": "Tony Webster from Minneapolis, Minnesota, United States",
+  "title": "Rubbermaid R80DC Refrigerator Freezer Thermometer (40251799920).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rubbermaid_R80DC_Refrigerator_Freezer_Thermometer_(40251799920).jpg"
+ }
+}

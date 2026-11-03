@@ -1,0 +1,9 @@
+{
+  "id": "editorial-escuro",
+  "name": "Editorial escuro",
+  "description": "Documentário noturno: azul-marinho profundo, laranja de destaque, mapas escuros com terra em azul-acinzentado e fotos com sombra marcada. Bom para temas sérios, economia e tecnologia.",
+  "palette": { "bg": "#0f1a2b", "bg2": "#18263d", "paper": "#f3efe6", "ink": "#f5f1e8", "onAccent": "#0f1a2b", "accent": "#ff8a3d", "accent2": "#46c2ff", "muted": "#8fa0b8", "land": "#1f3150", "sea": "#0a1220", "border": "#344a6e" },
+  "fonts": { "display": "Archivo Black", "body": "Inter", "serif": "Playfair Display" },
+  "bg": "gradient", "frame": "paper", "tone": "none", "transition": "push", "grain": 0.1, "vignette": 0.35, "mapProjection": "naturalEarth", "showCredits": true,
+  "caption": { "chunk": 4, "y": 85, "bg": "#000000", "color": "#ffffff", "active": "accent", "upper": false }
+}

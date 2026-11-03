@@ -1,0 +1,83 @@
+{
+  "id": "mar-alto",
+  "name": "Mar alto",
+  "description": "Oceano aberto: lâmina d'água extensa, ilhas-monte distantes no horizonte e nuvens baixas. A área central plana é o palco onde a nau navega (pos.y do ator = nível do mar).",
+  "palette": {
+    "ground": "#20455c",
+    "groundAlt": "#183a4e",
+    "rock": "#5b6870",
+    "foliage": "#4f7a5a",
+    "snow": "#f2f6f8",
+    "cloud": "#f2f6f8"
+  },
+  "sky": {
+    "top": "#3f97dd",
+    "horizon": "#cfe9f7"
+  },
+  "fog": {
+    "color": "#a9d4ea",
+    "near": 40,
+    "far": 160
+  },
+  "ground": {
+    "size": 160,
+    "seg": 40,
+    "amp": 0.2,
+    "flatRadius": 14,
+    "seed": 41,
+    "color": "$ground",
+    "colorAlt": "$groundAlt"
+  },
+  "water": {
+    "y": 0.4,
+    "size": 240,
+    "color": "#2b7ea6",
+    "opacity": 0.88,
+    "waves": 0.07,
+    "flow": 1.0
+  },
+  "scatter": [
+    {
+      "kind": "mountain",
+      "count": 9,
+      "ring": [
+        60,
+        95
+      ],
+      "scale": [
+        7,
+        15
+      ],
+      "seed": 44,
+      "colors": [
+        "$rock"
+      ]
+    },
+    {
+      "kind": "cloud",
+      "count": 6,
+      "ring": [
+        35,
+        90
+      ],
+      "scale": [
+        3,
+        6
+      ],
+      "y": 20,
+      "seed": 51,
+      "colors": [
+        "$snow"
+      ]
+    }
+  ],
+  "particles": {
+    "kind": "spray",
+    "count": 24,
+    "area": [
+      14,
+      1.6,
+      14
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "neon-dados",
+  "name": "Neon de dados",
+  "description": "Visual de dados e tecnologia: fundo quase preto com grade, ciano e magenta neon, mapa em globo com meridianos, gráficos grandes e fotos em cor natural.",
+  "palette": { "bg": "#0a0a12", "bg2": "#151530", "paper": "#e9ecff", "ink": "#f2f4ff", "onAccent": "#04040a", "accent": "#00f0ff", "accent2": "#ff2e93", "muted": "#7c80b0", "land": "#16163a", "sea": "#06060f", "border": "#33338a" },
+  "fonts": { "display": "Space Grotesk", "body": "Space Grotesk", "serif": "Playfair Display" },
+  "titleWeight": 700, "bg": "grid", "frame": "plain", "tone": "none", "transition": "zoom", "grain": 0.0, "vignette": 0.3, "mapProjection": "globe", "map": { "graticule": true }, "showCredits": true,
+  "caption": { "chunk": 4, "y": 85, "bg": "#000000", "color": "#ffffff", "active": "accent", "upper": false }
+}

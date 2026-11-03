@@ -1,0 +1,19 @@
+{
+  "id": "lowpoly-espaco",
+  "name": "Low-poly espaço",
+  "description": "Espaço profundo: céu quase preto com muitas estrelas, sol branco-amarelado distante, luz dura de um lado e preenchimento azul-escuro. Ideal para asteroides, cometas e cenas astronômicas.",
+  "material": "flat",
+  "shadows": true,
+  "palette": {},
+  "sky": { "top": "#02030a", "horizon": "#0b1030", "sun": { "color": "#fff3c4", "size": 4, "pos": [-60, 25, -90] }, "stars": 500 },
+  "fog": { "color": "#05081a", "near": 60, "far": 260 },
+  "light": {
+    "ambient": { "color": "#4a5aa8", "intensity": 0.5 },
+    "hemi": { "sky": "#6f84d8", "ground": "#10142e", "intensity": 0.45 },
+    "sun": { "color": "#fff1cf", "intensity": 2.2, "pos": [-8, 6, 5] }
+  },
+  "grade": { "sat": 0.05, "light": 0.0, "tint": "#ffffff" },
+  "post": { "vignette": 0.4, "grain": 0.04 },
+  "caption": { "font": "Arial Black, Impact, sans-serif", "color": "#ffffff", "active": "#ffd166", "stroke": "#02030a" },
+  "overlay": { "panel": "rgba(2,3,10,0.78)", "text": "#ffffff", "accent": "#ffd166" }
+}

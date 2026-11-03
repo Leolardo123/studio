@@ -1,0 +1,22 @@
+{
+  "id": "meu-look",
+  "name": "Nome do look",
+  "description": "Uma frase: clima, fundo, tipo de foto/moldura, mapa e para que assuntos serve.",
+  "palette": {
+    "bg": "#f6f1e7", "bg2": "#ece4d3", "paper": "#ffffff", "ink": "#14110f", "onAccent": "#14110f",
+    "accent": "#ffd21f", "accent2": "#ff4b6e", "muted": "#7a7468",
+    "land": "#fbf7ee", "sea": "#bfe3f0", "border": "#c9c0ab"
+  },
+  "fonts": { "display": "Archivo Black", "body": "Inter", "serif": "Playfair Display" },
+  "titleWeight": 400,
+  "bg": "paper",
+  "frame": "paper",
+  "tone": "none",
+  "transition": "push",
+  "grain": 0.18,
+  "vignette": 0.0,
+  "mapProjection": "equalEarth",
+  "map": { "graticule": false },
+  "showCredits": true,
+  "caption": { "chunk": 4, "y": 85, "bg": "ink", "color": "#ffffff", "active": "accent", "upper": false }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lowpoly-dia",
+  "name": "Low-poly dia claro",
+  "description": "Céu azul limpo, sol alto, cores saturadas e sombras curtas. Visual didático e alegre.",
+  "material": "flat",
+  "shadows": true,
+  "palette": {},
+  "sky": { "top": "#4aa3e8", "horizon": "#cdeeff", "sun": { "color": "#fff6d0", "size": 7, "pos": [30, 70, -80] }, "stars": 0 },
+  "fog": { "color": "#d8f0ff", "near": 40, "far": 140 },
+  "light": {
+    "ambient": { "color": "#dfe9ff", "intensity": 0.7 },
+    "hemi": { "sky": "#cfe8ff", "ground": "#8aa070", "intensity": 0.6 },
+    "sun": { "color": "#fff3d6", "intensity": 2.4, "pos": [8, 14, 6] }
+  },
+  "grade": { "sat": 0.08, "light": 0.0, "tint": "#ffffff" },
+  "post": { "vignette": 0.2, "grain": 0.02 },
+  "caption": { "font": "Arial Black, Impact, sans-serif", "color": "#ffffff", "active": "#ffe14d", "stroke": "#0f2a44" },
+  "overlay": { "panel": "rgba(15,42,68,0.75)", "text": "#ffffff", "accent": "#ffe14d" }
+}

@@ -1,0 +1,32 @@
+{
+ "wfp": {
+  "file": "wfp.jpg",
+  "width": 1920,
+  "height": 1276,
+  "credit": "WFP/Abubaker Garelnabei · CC BY 4.0 · Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "author": "WFP/Abubaker Garelnabei",
+  "title": "WF1845837 20240220 SDN Abubaker-Garelnabei 067.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:WF1845837_20240220_SDN_Abubaker-Garelnabei_067.jpg"
+ },
+ "silo": {
+  "file": "silo.jpg",
+  "width": 1920,
+  "height": 1440,
+  "credit": "Steffen Mokosch · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "author": "Steffen Mokosch",
+  "title": "Grain storage silos near Droschka, Thuringia.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Grain_storage_silos_near_Droschka,_Thuringia.jpg"
+ },
+ "vazia": {
+  "file": "vazia.jpg",
+  "width": 1920,
+  "height": 2560,
+  "credit": "Maksym Kozlenko · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "author": "Maksym Kozlenko",
+  "title": "2020-03-15 Empty supermarket shelves in Australian supermarket 03.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2020-03-15_Empty_supermarket_shelves_in_Australian_supermarket_03.jpg"
+ }
+}

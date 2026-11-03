@@ -1,0 +1,12 @@
+{
+  "_help": "Copie para <id>.json. 'kind' de scatter: pine, tree, bush, rock, mountain, cloud, grass, flower, mushroom, cactus, reed, coral, crystal, log. 'ring' = [raio mín, raio máx] ao redor da origem (a área central 'flatRadius' fica plana para os personagens). 'colors' sobrescreve cores ($tokens). particles.kind: snow | rain | fireflies | dust | bubbles. 'sky' e 'fog' aqui sobrescrevem os do estilo.",
+  "id": "meu-cenario",
+  "name": "Nome legível",
+  "description": "Descrição curta do lugar e do clima.",
+  "palette": { "ground": "#7a9a55", "groundAlt": "#688548", "foliage": "#2f6a3f", "trunk": "#5a3d28", "rock": "#7b7f86" },
+  "ground": { "size": 100, "seg": 36, "amp": 1.5, "flatRadius": 6, "seed": 1, "color": "$ground", "colorAlt": "$groundAlt" },
+  "water": { "y": -0.2, "size": 200, "color": "#3b8fb5", "opacity": 0.8 },
+  "scatter": [ { "kind": "tree", "count": 20, "ring": [8, 40], "scale": [0.9, 1.5], "seed": 1 } ],
+  "props": [ { "kind": "rock", "pos": [2, 0, -3], "scale": 1, "rotY": 30 } ],
+  "particles": { "kind": "dust", "count": 60, "area": [20, 6, 20] }
+}

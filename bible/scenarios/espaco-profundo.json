@@ -1,0 +1,12 @@
+{
+  "id": "espaco-profundo",
+  "name": "Espaço profundo",
+  "description": "Vazio escuro com estrelas e poeira flutuando. O 'chão' é só um ponto invisível; use props (rock, crystal, globe) flutuando em y alto.",
+  "palette": { "ground": "#05081a", "groundAlt": "#05081a", "rock": "#8a8478" },
+  "ground": { "size": 0.01, "seg": 1, "amp": 0, "flatRadius": 1, "seed": 1, "color": "$ground", "colorAlt": "$groundAlt" },
+  "scatter": [
+    { "kind": "rock", "count": 14, "ring": [14, 40], "y": 4, "scale": [0.3, 0.9], "seed": 5, "colors": ["#7d776c", "#5f5a52"] }
+  ],
+  "props": [],
+  "particles": { "kind": "dust", "count": 70, "area": [30, 14, 30], "color": "#c8d3ff" }
+}

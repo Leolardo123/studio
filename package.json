@@ -1,0 +1,39 @@
+{
+  "name": "lowpoly-nature-studio",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "studio": "node scripts/sync.mjs && remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "editor:build": "node scripts/editor-build.mjs"
+  },
+  "dependencies": {
+    "@fontsource/archivo-black": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/playfair-display": "^5.3.0",
+    "@fontsource/space-grotesk": "^5.3.0",
+    "@react-three/fiber": "8.16.8",
+    "@remotion/bundler": "4.0.261",
+    "@remotion/cli": "4.0.261",
+    "@remotion/renderer": "4.0.261",
+    "@remotion/three": "4.0.261",
+    "d3-geo": "^3.1.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.261",
+    "three": "0.166.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2",
+    "@remotion/player": "4.0.261"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3.1.1",
+    "@types/react": "18.3.3",
+    "@types/three": "0.166.0",
+    "@types/topojson-client": "^3.1.5",
+    "@types/topojson-specification": "^1.0.5",
+    "typescript": "5.5.4",
+    "esbuild": "0.25.0"
+  }
+}

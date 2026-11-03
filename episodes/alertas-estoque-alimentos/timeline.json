@@ -1,0 +1,52 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "format": "vertical",
+ "durationInFrames": 1288,
+ "shots": [
+  {
+   "id": "S1",
+   "from": 0,
+   "dur": 159
+  },
+  {
+   "id": "S2",
+   "from": 159,
+   "dur": 80
+  },
+  {
+   "id": "S3",
+   "from": 239,
+   "dur": 185
+  },
+  {
+   "id": "S4",
+   "from": 424,
+   "dur": 221
+  },
+  {
+   "id": "S5",
+   "from": 645,
+   "dur": 216
+  },
+  {
+   "id": "S6",
+   "from": 861,
+   "dur": 219
+  },
+  {
+   "id": "S7",
+   "from": 1080,
+   "dur": 149
+  },
+  {
+   "id": "S8",
+   "from": 1229,
+   "dur": 59
+  }
+ ],
+ "audio": {
+  "voice": "voice.wav"
+ }
+}

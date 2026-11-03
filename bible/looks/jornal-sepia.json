@@ -1,0 +1,9 @@
+{
+  "id": "jornal-sepia",
+  "name": "Jornal sépia",
+  "description": "Arquivo histórico: papel de jornal envelhecido, fotos com bordas rasgadas (cor natural; sépia só quando pedido por foto), títulos em serifa, vermelho-tijolo de destaque e mapa de pergaminho. Ideal para história e exploração.",
+  "palette": { "bg": "#e9dcc3", "bg2": "#dccaa5", "paper": "#f7efdc", "ink": "#2b2118", "onAccent": "#ffffff", "accent": "#b3402a", "accent2": "#1f5f7a", "muted": "#7d6c55", "land": "#f2e6c9", "sea": "#cdbf9c", "border": "#a8946d" },
+  "fonts": { "display": "Playfair Display", "body": "Inter", "serif": "Playfair Display" },
+  "titleWeight": 700, "bg": "paper", "frame": "torn", "tone": "none", "transition": "fade", "grain": 0.32, "vignette": 0.28, "mapProjection": "mercator", "showCredits": true,
+  "caption": { "chunk": 4, "y": 86, "bg": "ink", "color": "#f7efdc", "active": "#ffcf6b", "upper": false }
+}

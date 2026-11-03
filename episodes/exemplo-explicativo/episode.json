@@ -1,0 +1,312 @@
+{
+ "slug": "exemplo-explicativo",
+ "engine": "explainer",
+ "look": "editorial-claro",
+ "topic": "O furacão Catarina: o furacão que não deveria existir no Atlântico Sul",
+ "lang": "pt-BR",
+ "length": "curto",
+ "format": "vertical",
+ "title": "O furacão que os cientistas diziam ser impossível",
+ "hook": "Em março de 2004, algo que os cientistas diziam ser impossível aconteceu no Brasil.",
+ "voice": {
+  "id": "pNInz6obpgDQGcFmaJgB"
+ },
+ "script": [
+  {
+   "beat": "gancho",
+   "text": "Em março de 2004, algo que os cientistas diziam ser impossível aconteceu no Brasil."
+  },
+  {
+   "beat": "virada",
+   "text": "Um furacão se formou no Atlântico Sul. Ele ganhou o nome de Catarina, e foi parar na costa de Santa Catarina."
+  },
+  {
+   "beat": "contexto",
+   "text": "Até então, nenhum furacão tinha sido registrado nessa região. O oceano era considerado frio demais, e o vento mudava de direção com a altitude, desmanchando qualquer tempestade."
+  },
+  {
+   "beat": "efeito",
+   "text": "Mesmo assim, o Catarina girou, cresceu, e derrubou telhados e árvores no litoral catarinense."
+  },
+  {
+   "beat": "fecho",
+   "text": "Foi acaso, ou um aviso? Cientistas ainda discutem."
+  }
+ ],
+ "science": [
+  {
+   "claim": "O Catarina atingiu o litoral de Santa Catarina em março de 2004.",
+   "source": "NASA Earth Observatory, 'Hurricane Catarina' (EXEMPLO: confira antes de publicar)"
+  },
+  {
+   "claim": "Foi o primeiro furacão documentado no Atlântico Sul.",
+   "source": "NASA Earth Observatory / literatura meteorológica (EXEMPLO: confira antes de publicar)"
+  }
+ ],
+ "assets": [
+  {
+   "id": "catarina",
+   "query": "Catarina 2004-03-27 1630Z",
+   "source": "commons"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "at": 0,
+   "note": "mapa do Atlântico Sul + título",
+   "layers": [
+    {
+     "kind": "map",
+     "focus": {
+      "from": {
+       "lon": -30,
+       "lat": -15,
+       "zoom": 1.5
+      },
+      "to": {
+       "lon": -42,
+       "lat": -22,
+       "zoom": 2.2
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "style": "kicker",
+     "text": "março de 2004",
+     "y": 10,
+     "in": 0.2
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "O furacão|*impossível*",
+     "y": 22,
+     "w": 86,
+     "size": 8.5,
+     "in": 0.5
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "at": "Um furacão se",
+   "note": "zoom no Atlântico Sul, Brasil em destaque",
+   "layers": [
+    {
+     "kind": "map",
+     "focus": {
+      "from": {
+       "lon": -42,
+       "lat": -22,
+       "zoom": 2.2
+      },
+      "to": {
+       "lon": -45,
+       "lat": -26,
+       "zoom": 3.4
+      }
+     },
+     "highlight": [
+      {
+       "names": [
+        "Brazil"
+       ],
+       "color": "accent",
+       "in": 0.2
+      }
+     ],
+     "labelText": {
+      "Brazil": "BRASIL"
+     }
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "Atlântico *Sul*",
+     "y": 14,
+     "w": 80,
+     "size": 7,
+     "in": 0.3
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "at": "Ele ganhou",
+   "note": "foto de satélite real",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "catarina",
+     "frame": "paper",
+     "x": 50,
+     "y": 40,
+     "w": 72,
+     "rot": -3,
+     "in": 0.1,
+     "enter": "slide-up",
+     "kb": {
+      "from": {
+       "s": 1
+      },
+      "to": {
+       "s": 1.12
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "style": "lower",
+     "text": "Furacão Catarina",
+     "sub": "27 de março de 2004 · imagem de satélite",
+     "x": 50,
+     "y": 71,
+     "w": 78,
+     "in": 0.6,
+     "enter": "slide-right"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "at": "Até então",
+   "note": "nenhum furacão registrado",
+   "bg": "grid",
+   "layers": [
+    {
+     "kind": "text",
+     "style": "kicker",
+     "text": "até 2004",
+     "y": 22,
+     "in": 0.1
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "*Nenhum* furacão registrado|aqui",
+     "y": 40,
+     "w": 88,
+     "size": 7.5,
+     "in": 0.4
+    },
+    {
+     "kind": "annot",
+     "shape": "underline",
+     "x": 50,
+     "y": 50,
+     "w": 56,
+     "color": "accent2",
+     "in": 1.6
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "at": "O oceano",
+   "note": "os dois motivos",
+   "bg": "accent",
+   "layers": [
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "Água *fria*",
+     "y": 28,
+     "w": 86,
+     "size": 9,
+     "in": 0.2,
+     "marker": false,
+     "accent": "accent2"
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "Vento *cortante*",
+     "y": 48,
+     "w": 90,
+     "size": 9,
+     "in": 2.2,
+     "marker": false,
+     "accent": "accent2"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "at": "Mesmo assim",
+   "note": "o olho do Catarina + mapa de Santa Catarina",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "catarina",
+     "frame": "plain",
+     "x": 50,
+     "y": 34,
+     "w": 84,
+     "in": 0,
+     "enter": "fade",
+     "kb": {
+      "from": {
+       "s": 1.0
+      },
+      "to": {
+       "s": 1.25
+      }
+     }
+    },
+    {
+     "kind": "annot",
+     "shape": "circle",
+     "x": 50,
+     "y": 34,
+     "w": 26,
+     "h": 14,
+     "color": "accent2",
+     "in": 0.8
+    },
+    {
+     "kind": "map",
+     "w": 44,
+     "h": 22,
+     "x": 27,
+     "y": 66,
+     "focus": {
+      "lon": -49,
+      "lat": -27.5,
+      "zoom": 9
+     },
+     "detail": "high",
+     "pins": [
+      {
+       "lon": -48.5,
+       "lat": -27.6,
+       "label": "Santa Catarina",
+       "in": 0.8
+      }
+     ],
+     "in": 0.4,
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "at": "Foi acaso",
+   "note": "pergunta final",
+   "bg": "ink",
+   "layers": [
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "Acaso...|ou *aviso*?",
+     "y": 42,
+     "w": 88,
+     "size": 10,
+     "in": 0.2,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}

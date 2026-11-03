@@ -1,0 +1,48 @@
+{
+  "fps": 30,
+  "formats": {
+    "vertical": [
+      1080,
+      1920
+    ],
+    "horizontal": [
+      1920,
+      1080
+    ]
+  },
+  "defaultFormat": {
+    "curto": "vertical",
+    "longo": "vertical"
+  },
+  "lengthRules": {
+    "curto": {
+      "min": 20,
+      "max": 60
+    },
+    "longo": {
+      "min": 60,
+      "max": 600
+    }
+  },
+  "wordsPerSecond": {
+    "pt-BR": 2.6,
+    "en": 2.7,
+    "es": 2.8
+  },
+  "tailSeconds": 0.8,
+  "voice": {
+    "model": "eleven_multilingual_v2",
+    "stability": 0.45,
+    "similarity": 0.75,
+    "style": 0.3,
+    "speed": 1.05,
+    "creditsPerChar": 1.0
+  },
+  "loudnessLUFS": -14,
+  "truePeakdB": -1,
+  "captions": {
+    "enabled": true,
+    "wordsPerChunk": 3
+  },
+  "progressBar": true
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lowpoly-entardecer",
+  "name": "Low-poly entardecer",
+  "description": "Luz quente e baixa, sombras longas, céu em degradê lilás para laranja, neblina azulada. Visual de 'hora dourada'.",
+  "material": "flat",
+  "shadows": true,
+  "palette": {},
+  "sky": { "top": "#3b3a7a", "horizon": "#ff9a62", "sun": { "color": "#ffd9a0", "size": 9, "pos": [-60, 18, -90] }, "stars": 0 },
+  "fog": { "color": "#c9a1b5", "near": 25, "far": 120 },
+  "light": {
+    "ambient": { "color": "#9a86b8", "intensity": 0.55 },
+    "hemi": { "sky": "#b9a6d6", "ground": "#6a5a6a", "intensity": 0.6 },
+    "sun": { "color": "#ffc58a", "intensity": 2.2, "pos": [-10, 7, 8] }
+  },
+  "grade": { "sat": 0.05, "light": 0.0, "tint": "#ffffff" },
+  "post": { "vignette": 0.35, "grain": 0.04 },
+  "caption": { "font": "Arial Black, Impact, sans-serif", "color": "#ffffff", "active": "#ffd23f", "stroke": "#1a1030" },
+  "overlay": { "panel": "rgba(26,16,48,0.72)", "text": "#ffffff", "accent": "#ffd23f" }
+}

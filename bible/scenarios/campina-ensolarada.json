@@ -1,0 +1,132 @@
+{
+ "id": "campina-ensolarada",
+ "name": "Campina ensolarada",
+ "description": "Gramado verde vivo em colinas suaves com manchas de luz, árvores grandes e redondas, arbustos, flores, nuvens fofas e morros verdes ao fundo. Feito para o estilo n64.",
+ "palette": {
+  "ground": "#44c43c",
+  "groundAlt": "#2fa534",
+  "foliage": "#2f9a3a",
+  "foliage2": "#46b84a",
+  "trunk": "#8a5a2c",
+  "rock": "#a2a2aa",
+  "flower": "#ff6aa0"
+ },
+ "ground": {
+  "size": 160,
+  "seg": 48,
+  "terrain": "fbm",
+  "amp": 2.4,
+  "flatRadius": 7,
+  "seed": 31,
+  "rim": 8,
+  "color": "$ground",
+  "colorAlt": "$groundAlt",
+  "colorAccent": "#7be85a",
+  "cliff": false,
+  "tex": "grass",
+  "texRep": 46
+ },
+ "fog": {
+  "color": "#bfe3ff",
+  "near": 70,
+  "far": 230
+ },
+ "ridges": [
+  {
+   "radius": 104,
+   "height": 26,
+   "seed": 6,
+   "color": "#3fb04c",
+   "top": "#86d676",
+   "segments": 64
+  },
+  {
+   "radius": 80,
+   "height": 13,
+   "seed": 2,
+   "color": "#35a043",
+   "top": "#66c460",
+   "segments": 72
+  }
+ ],
+ "scatter": [
+  {
+   "kind": "tree",
+   "count": 16,
+   "ring": [
+    9,
+    55
+   ],
+   "scale": [
+    1.0,
+    1.7
+   ],
+   "seed": 4,
+   "spacing": 1.6,
+   "slopeMax": 0.8
+  },
+  {
+   "kind": "bush",
+   "count": 16,
+   "ring": [
+    3,
+    40
+   ],
+   "scale": [
+    0.8,
+    1.4
+   ],
+   "seed": 6,
+   "spacing": 1.2
+  },
+  {
+   "kind": "rock",
+   "count": 6,
+   "ring": [
+    5,
+    40
+   ],
+   "scale": [
+    0.7,
+    1.5
+   ],
+   "seed": 12,
+   "spacing": 1.4,
+   "colors": [
+    "$rock"
+   ]
+  },
+  {
+   "kind": "flower",
+   "count": 40,
+   "ring": [
+    2,
+    22
+   ],
+   "scale": [
+    1.0,
+    1.6
+   ],
+   "seed": 5,
+   "cluster": {
+    "n": 6,
+    "spread": 3
+   },
+   "spacing": 0.8
+  },
+  {
+   "kind": "cloud",
+   "count": 16,
+   "ring": [
+    35,
+    75
+   ],
+   "scale": [
+    4,
+    8
+   ],
+   "seed": 2,
+   "y": 19
+  }
+ ]
+}

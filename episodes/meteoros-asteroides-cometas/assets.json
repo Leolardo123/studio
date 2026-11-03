@@ -1,0 +1,32 @@
+{
+ "bennu": {
+  "file": "bennu.jpg",
+  "width": 1920,
+  "height": 1880,
+  "credit": "GSFC · NASA",
+  "license": "NASA (uso geral permitido; confira a página)",
+  "author": "GSFC",
+  "title": "Vial with Sample of Asteroid Bennu",
+  "source": "https://images.nasa.gov/details/Bennu_Sample2"
+ },
+ "halley": {
+  "file": "halley.jpg",
+  "width": 1920,
+  "height": 1477,
+  "credit": "Kuiper Airborne Observatory, C141 aircraft April 8/9, 1986,  · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "author": "Kuiper Airborne Observatory, C141 aircraft April 8/9, 1986, New Zealand Expediti",
+  "title": "Comet Halley.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Comet_Halley.jpg"
+ },
+ "bendego": {
+  "file": "bendego.jpg",
+  "width": 1600,
+  "height": 1200,
+  "credit": "Jorge Andrade · CC BY 2.0 · Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "author": "Jorge Andrade",
+  "title": "Bendegó meteorite, front, National Museum, Rio de Janeiro.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bendeg%C3%B3_meteorite,_front,_National_Museum,_Rio_de_Janeiro.jpg"
+ }
+}
