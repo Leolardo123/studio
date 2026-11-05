@@ -1,0 +1,98 @@
+{
+ "version": 1,
+ "name": "IA 3 · Contraste brasa → vapor",
+ "background": {
+  "type": "frame",
+  "at": 50.17,
+  "zoom": 1.1,
+  "pan": [
+   0,
+   0.05
+  ],
+  "brightness": 1,
+  "contrast": 1.15,
+  "saturate": 1.2,
+  "dim": 0.08,
+  "vignette": 0.4
+ },
+ "layers": [
+  {
+   "id": "titulo",
+   "type": "text",
+   "text": "DA BRASA|AO *VAPOR*",
+   "x": 0.41325520833333323,
+   "y": 0.09896170861043567,
+   "w": 0.8,
+   "size": 0.12,
+   "font": "Archivo Black",
+   "weight": 400,
+   "fill": "#ffffff",
+   "accent": "#38bdf8",
+   "stroke": {
+    "color": "#000000",
+    "width": 0.14
+   },
+   "shadow": {
+    "color": "rgba(0,0,0,.6)"
+   },
+   "upper": true,
+   "z": 10
+  },
+  {
+   "id": "seta",
+   "type": "shape",
+   "shape": "arrow",
+   "x": 0.1922526041666666,
+   "y": 0.41840330471977266,
+   "w": 0.3,
+   "h": 0.07,
+   "fill": "#ffd400",
+   "stroke": {
+    "color": "#000000",
+    "width": 0.01
+   },
+   "rotation": 35,
+   "z": 9
+  },
+  {
+   "id": "selo",
+   "type": "badge",
+   "text": "1926",
+   "x": 0.8898828124999998,
+   "y": 0.8718237482787917,
+   "size": 0.18,
+   "shape": "star",
+   "fill": "#e11d48",
+   "color": "#ffffff",
+   "rotation": -10,
+   "z": 11
+  }
+ ],
+ "variants": {
+  "portrait": {
+   "overrides": {}
+  },
+  "landscape": {
+   "overrides": {
+    "titulo": {
+     "x": 0.22725844277673546,
+     "y": 0.378919116114238,
+     "w": 0.5,
+     "size": 0.16
+    },
+    "seta": {
+     "x": 0.21558366557223269,
+     "y": 0.7865983948301023,
+     "w": 0.16,
+     "h": 0.06,
+     "rotation": 0
+    },
+    "selo": {
+     "x": 0.8987936796435272,
+     "y": 0.1560032311861581,
+     "size": 0.22
+    }
+   }
+  }
+ }
+}

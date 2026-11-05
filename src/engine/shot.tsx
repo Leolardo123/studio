@@ -52,16 +52,16 @@ const Overlay: React.FC<{ o: any; frame: number; style: any }> = ({ o, frame, st
 };
 
 /** Overlay de foto real sobre a cena 3D: `{type:"photo", src, x, y, w, in, out, frame, rot, ...}` (mesmos campos da camada `photo` do explicativo; `in`/`out` em segundos). */
-const PhotoOverlay: React.FC<{ o: any; slug: string; look: any; assets: any; dur: number }> = ({ o, slug, look, assets, dur }) => {
+const PhotoOverlay: React.FC<{ o: any; slug: string; look: any; assets: any; dur: number; ov?: number }> = ({ o, slug, look, assets, dur, ov = 0 }) => {
   const L = { x: 50, y: 50, w: 60, enter: "pop", frame: "paper", ...o, kind: "photo" };
   return (
-    <SceneCtx.Provider value={{ slug, look, assets, ov: 0, dur }}>
+    <SceneCtx.Provider value={{ slug, look, assets, ov, dur }}>
       <Layer L={L}><PhotoLayer L={L} /></Layer>
     </SceneCtx.Provider>
   );
 };
 
-export const Shot: React.FC<{ shot: any; bible: Bible; defaultStyle: string; defaultScenario: string; dur: number; frame: number; slug?: string; look?: any; assets?: any }> = ({ shot, bible, defaultStyle, defaultScenario, dur, frame, slug = "", look = {}, assets = {} }) => {
+export const Shot: React.FC<{ shot: any; bible: Bible; defaultStyle: string; defaultScenario: string; dur: number; frame: number; slug?: string; look?: any; assets?: any; ov?: number }> = ({ shot, bible, defaultStyle, defaultScenario, dur, frame, slug = "", look = {}, assets = {}, ov = 0 }) => {
   const { width, height } = useVideoConfig();
   const rawStyle = bible.styles[shot.style ?? defaultStyle] ?? { material: "flat", grade: {} };
   const R = rawStyle.render ?? {};
@@ -139,7 +139,7 @@ export const Shot: React.FC<{ shot: any; bible: Bible; defaultStyle: string; def
       </StyleCtx.Provider>
       {(shot.overlays ?? []).map((o: any, i: number) =>
         o.type === "photo"
-          ? <PhotoOverlay key={i} o={o} slug={slug} look={look} assets={assets} dur={dur} />
+          ? <PhotoOverlay key={i} o={o} slug={slug} look={look} assets={assets} dur={dur} ov={ov} />
           : <Overlay key={i} o={o} frame={frame} style={style} />)}
     </AbsoluteFill>
   );

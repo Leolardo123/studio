@@ -1,0 +1,108 @@
+{
+ "slug": "alertas-estoque-alimentos",
+ "engine": "explainer",
+ "fps": 30,
+ "total": 1288,
+ "generated": "2026-11-04T23:16:56.836Z",
+ "valid": true,
+ "errors": [],
+ "warnings": [],
+ "scenes": [
+  {
+   "id": "S1",
+   "a": 0,
+   "b": 158,
+   "dur": 159,
+   "line": "Quase trezentos milhões de pessoas enfrentaram fome aguda em 2024. É",
+   "note": "globo + número",
+   "key": null,
+   "still": "out/alertas-estoque-alimentos/board/S1.jpg",
+   "stillMtime": 1793826103082,
+   "status": "ok"
+  },
+  {
+   "id": "S2",
+   "a": 159,
+   "b": 238,
+   "dur": 80,
+   "line": "É o sexto aumento seguido. O",
+   "note": "foto WFP",
+   "key": null,
+   "still": "out/alertas-estoque-alimentos/board/S2.jpg",
+   "stillMtime": 1793826130514,
+   "status": "ok"
+  },
+  {
+   "id": "S3",
+   "a": 239,
+   "b": 423,
+   "dur": 185,
+   "line": "O relatório global de crises alimentares aponta cinquenta e três países em alerta. A",
+   "note": "53 países",
+   "key": null,
+   "still": "out/alertas-estoque-alimentos/board/S3.jpg",
+   "stillMtime": 1793826162811,
+   "status": "ok"
+  },
+  {
+   "id": "S4",
+   "a": 424,
+   "b": 644,
+   "dur": 221,
+   "line": "A causa principal? Guerras, em vinte países. O clima extremo vem logo atrás, em dezoito. E",
+   "note": "gráfico causas",
+   "key": null,
+   "still": "out/alertas-estoque-alimentos/board/S4.jpg",
+   "stillMtime": 1793826180411,
+   "status": "ok"
+  },
+  {
+   "id": "S5",
+   "a": 645,
+   "b": 860,
+   "dur": 216,
+   "line": "E a previsão preliminar para 2025 passa de duzentos e trinta milhões de pessoas em crise. A",
+   "note": "231 milhões",
+   "key": null,
+   "still": "out/alertas-estoque-alimentos/board/S5.jpg",
+   "stillMtime": 1793826205744,
+   "status": "ok"
+  },
+  {
+   "id": "S6",
+   "a": 861,
+   "b": 1079,
+   "dur": 219,
+   "line": "A ONU lista dezesseis pontos críticos de fome. Sudão, Haiti e Mali estão no nível mais alto. O",
+   "note": "hotspots",
+   "key": null,
+   "still": "out/alertas-estoque-alimentos/board/S6.jpg",
+   "stillMtime": 1793826209342,
+   "status": "ok"
+  },
+  {
+   "id": "S7",
+   "a": 1080,
+   "b": 1228,
+   "dur": 149,
+   "line": "O alerta é menos sobre a sua despensa, e mais sobre onde a comida já falta. Você",
+   "note": "prateleira vazia ilustrativa",
+   "key": null,
+   "still": "out/alertas-estoque-alimentos/board/S7.jpg",
+   "stillMtime": 1793826212928,
+   "status": "ok"
+  },
+  {
+   "id": "S8",
+   "a": 1229,
+   "b": 1287,
+   "dur": 59,
+   "line": "Você sabia disso?",
+   "note": "fecho",
+   "key": null,
+   "still": "out/alertas-estoque-alimentos/board/S8.jpg",
+   "stillMtime": 1793826216508,
+   "status": "ok"
+  }
+ ]
+}

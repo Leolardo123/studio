@@ -123,7 +123,7 @@ const Joint: React.FC<{ spec: CharSpec; name: string; pose: PoseMap; frame: numb
     >
       {spec.parts.filter((p) => (p.joint ?? "root") === name).map((p, i) => {
         const mul = p.blink && blinkClosed ? [1, 0.1, 1] : p.talk && talk ? [1, 1 + 0.6 * Math.abs(Math.sin(frame * 0.9)), 1] : undefined;
-        return <Part key={i} spec={p} color={resolveColor(p.color, spec.palette)} scaleMul={mul} />;
+        return <Part key={i} spec={p} color={resolveColor(p.color ?? "#fff", spec.palette)} scaleMul={mul} palette={spec.palette} />;
       })}
       {children.map((c) => <Joint key={c} spec={spec} name={c} pose={pose} frame={frame} talk={talk} />)}
     </group>

@@ -1,0 +1,97 @@
+{
+ "id": "quintal-lavadeira",
+ "name": "Quintal da lavadeira",
+ "description": "Quintal de casa antiga: gramado simples com área central plana, casa rústica ao fundo, varal não visível, caixote e barril de tinta perto do palco, árvore grande, cercas de flores. Para as cenas de roupa e ferro.",
+ "palette": {
+  "ground": "#8fb35a",
+  "groundAlt": "#75984a",
+  "foliage": "#5f9a44",
+  "foliage2": "#79b354",
+  "trunk": "#7a5a32",
+  "rock": "#a49e94",
+  "flower": "#f4e28a"
+ },
+ "ground": {
+  "size": 120,
+  "seg": 48,
+  "terrain": "fbm",
+  "amp": 1.4,
+  "flatRadius": 7,
+  "seed": 57,
+  "rim": 6,
+  "color": "$ground",
+  "colorAlt": "$groundAlt",
+  "colorAccent": "#a8c471",
+  "tex": "grass",
+  "texRep": 40
+ },
+ "fog": {
+  "color": "#dfeadf",
+  "near": 55,
+  "far": 190
+ },
+ "ridges": [
+  {
+   "radius": 88,
+   "height": 9,
+   "seed": 4,
+   "color": "#6fa050",
+   "top": "#93bd63",
+   "segments": 56
+  }
+ ],
+ "scatter": [
+  {
+   "kind": "tree",
+   "count": 7,
+   "ring": [10, 45],
+   "scale": [2.2, 3.6],
+   "seed": 11
+  },
+  {
+   "kind": "bush",
+   "count": 10,
+   "ring": [8, 40],
+   "scale": [0.6, 1.2],
+   "seed": 5
+  },
+  {
+   "kind": "flower",
+   "count": 26,
+   "ring": [6, 32],
+   "scale": [0.5, 1.1],
+   "seed": 9
+  },
+  {
+   "kind": "pine",
+   "count": 6,
+   "ring": [22, 52],
+   "scale": [1.6, 2.6],
+   "seed": 8
+  }
+ ],
+ "props": [
+  {
+   "kind": "hut",
+   "pos": [-10, 0, -8],
+   "scale": 2.2,
+   "rotY": 25
+  },
+  {
+   "kind": "crate",
+   "pos": [3.6, 0, -2.6],
+   "scale": 0.9,
+   "rotY": -12
+  },
+  {
+   "kind": "barrel",
+   "pos": [4.6, 0, -2.1],
+   "scale": 0.85
+  },
+  {
+   "kind": "sack",
+   "pos": [-3.4, 0, -3.1],
+   "scale": 0.8
+  }
+ ]
+}

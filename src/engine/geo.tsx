@@ -2,7 +2,7 @@ import React, { useContext, useLayoutEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
 import { FrameCtx, StyleCtx } from "./context";
 import { getTexture, hullGeometry, loftGeometry } from "./mesh";
-import { deg, gradeColor } from "./util";
+import { deg, gradeColor, resolveColor } from "./util";
 
 export type PartSpec = {
   joint?: string; geo: string; size: number[]; seg?: number;
@@ -14,6 +14,8 @@ export type PartSpec = {
   tex?: string; texRep?: number;
   /** cloth: size [l, a], seg [nx, ny]; pin "top" (vela) ou "left" (bandeira); bulge = barriga; wave = ondulação. */
   pin?: string; bulge?: number; wave?: number; doubleSide?: boolean;
+  /** mesh: malha própria (importada de um modelo). v = xyz achatado, t = índices de triângulos, cols = cores ("$token" ou hex), ci = índice de cor por triângulo. Facetada, uma cor por face. */
+  mesh?: { v: number[]; t: number[]; cols: string[]; ci: number[] };
 };
 
 /** Pano animado: a posição de cada vértice é função só do frame, então o render é determinístico. */
@@ -48,11 +50,37 @@ const Built: React.FC<{ spec: PartSpec }> = ({ spec }) => {
   return <primitive object={g} attach="geometry" />;
 };
 
-const Geometry: React.FC<{ geo: string; size: number[]; seg?: number; spec: PartSpec }> = ({ geo, size, seg, spec }) => {
+/** Malha importada: sem índice (cada triângulo com seus vértices) para que a cor seja por face e o sombreamento, facetado. */
+const MeshGeo: React.FC<{ spec: PartSpec; palette?: Record<string, string> }> = ({ spec, palette }) => {
+  const style = useContext(StyleCtx);
+  const g = useMemo(() => {
+    const { v, t, cols, ci } = spec.mesh!;
+    const pos = new Float32Array(t.length * 3), col = new Float32Array(t.length * 3);
+    const c = new THREE.Color();
+    const cache = cols.map((k) => { c.set(gradeColor(resolveColor(k, palette ?? {}), style.grade)); return [c.r, c.g, c.b]; });
+    for (let f = 0; f < t.length / 3; f++) {
+      const rgb = cache[ci[f] ?? 0] ?? [1, 1, 1];
+      for (let k = 0; k < 3; k++) {
+        const vi = t[f * 3 + k] * 3, o = (f * 3 + k) * 3;
+        pos[o] = v[vi]; pos[o + 1] = v[vi + 1]; pos[o + 2] = v[vi + 2];
+        col[o] = rgb[0]; col[o + 1] = rgb[1]; col[o + 2] = rgb[2];
+      }
+    }
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+    geo.setAttribute("color", new THREE.BufferAttribute(col, 3));
+    geo.computeVertexNormals();
+    return geo;
+  }, [spec, palette, style.grade]);
+  return <primitive object={g} attach="geometry" />;
+};
+
+const Geometry: React.FC<{ geo: string; size: number[]; seg?: number; spec: PartSpec; palette?: Record<string, string> }> = ({ geo, size, seg, spec, palette }) => {
   const s = size;
   switch (geo) {
     case "loft": case "hull": return <Built spec={spec} />;
     case "cloth": return <Cloth spec={spec} />;
+    case "mesh": return <MeshGeo spec={spec} palette={palette} />;
     case "box": return <boxGeometry args={[s[0], s[1], s[2]]} />;
     case "cone": return <coneGeometry args={[s[0], s[1], s[2] ?? seg ?? 6]} />;
     case "cyl": return <cylinderGeometry args={[s[0], s[1], s[2], s[3] ?? seg ?? 6]} />;
@@ -96,7 +124,7 @@ export const Mat: React.FC<{ color: string; emissive?: boolean; opacity?: number
 };
 
 /** Uma peça (mesh) de rig ou de prop. */
-export const Part: React.FC<{ spec: PartSpec; color: string; scaleMul?: number[] }> = ({ spec, color, scaleMul }) => {
+export const Part: React.FC<{ spec: PartSpec; color: string; scaleMul?: number[]; palette?: Record<string, string> }> = ({ spec, color, scaleMul, palette }) => {
   const r = spec.rot ?? [0, 0, 0];
   const sc = spec.scale ?? [1, 1, 1];
   const m = scaleMul ?? [1, 1, 1];
@@ -107,8 +135,8 @@ export const Part: React.FC<{ spec: PartSpec; color: string; scaleMul?: number[]
       scale={[sc[0] * m[0], sc[1] * m[1], sc[2] * m[2]]}
       castShadow receiveShadow
     >
-      <Geometry geo={spec.geo} size={spec.size ?? []} seg={spec.seg} spec={spec} />
-      <Mat color={color} emissive={spec.emissive} tex={spec.tex} texRep={spec.texRep} doubleSide={spec.doubleSide || spec.geo === "cloth" || spec.geo === "hull"} />
+      <Geometry geo={spec.geo} size={spec.size ?? []} seg={spec.seg} spec={spec} palette={palette} />
+      <Mat color={color} vertexColors={spec.geo === "mesh"} emissive={spec.emissive} tex={spec.tex} texRep={spec.texRep} doubleSide={spec.doubleSide || spec.geo === "cloth" || spec.geo === "hull"} />
     </mesh>
   );
 };

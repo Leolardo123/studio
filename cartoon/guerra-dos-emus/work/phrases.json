@@ -1,0 +1,280 @@
+{
+ "duration": 90.372,
+ "fps": 30,
+ "total": 2735,
+ "phrases": [
+  {
+   "text": "Em mil novecentos e trinta e dois,",
+   "s": 0.0,
+   "e": 2.171,
+   "f0": 0,
+   "f1": 65
+  },
+  {
+   "text": "o exército australiano entrou em guerra contra pássaros.",
+   "s": 2.31,
+   "e": 5.817,
+   "f0": 69,
+   "f1": 174
+  },
+  {
+   "text": "E não venceu.",
+   "s": 5.979,
+   "e": 6.896,
+   "f0": 179,
+   "f1": 206
+  },
+  {
+   "text": "No final,",
+   "s": 7.129,
+   "e": 7.848,
+   "f0": 213,
+   "f1": 235
+  },
+  {
+   "text": "você vai entender por que quase dez mil balas não bastaram.",
+   "s": 7.988,
+   "e": 11.842,
+   "f0": 239,
+   "f1": 355
+  },
+  {
+   "text": "Austrália Ocidental.",
+   "s": 12.202,
+   "e": 14.164,
+   "f0": 366,
+   "f1": 424
+  },
+  {
+   "text": "Os fazendeiros eram veteranos da Primeira Guerra,",
+   "s": 14.582,
+   "e": 17.601,
+   "f0": 437,
+   "f1": 528
+  },
+  {
+   "text": "e plantavam trigo.",
+   "s": 17.682,
+   "e": 19.087,
+   "f0": 530,
+   "f1": 572
+  },
+  {
+   "text": "Então chegaram cerca de vinte mil emas,",
+   "s": 19.284,
+   "e": 21.792,
+   "f0": 578,
+   "f1": 653
+  },
+  {
+   "text": "e pisotearam as plantações.",
+   "s": 21.885,
+   "e": 24.067,
+   "f0": 656,
+   "f1": 722
+  },
+  {
+   "text": "Os fazendeiros pediram ajuda ao governo.",
+   "s": 24.265,
+   "e": 27.063,
+   "f0": 727,
+   "f1": 811
+  },
+  {
+   "text": "E o governo mandou o exército.",
+   "s": 27.179,
+   "e": 29.605,
+   "f0": 815,
+   "f1": 888
+  },
+  {
+   "text": "O major Meredith chegou com dois soldados,",
+   "s": 29.872,
+   "e": 33.17,
+   "f0": 896,
+   "f1": 995
+  },
+  {
+   "text": "duas metralhadoras Lewis e dez mil balas.",
+   "s": 33.309,
+   "e": 36.641,
+   "f0": 999,
+   "f1": 1099
+  },
+  {
+   "text": "Parecia fácil.",
+   "s": 36.873,
+   "e": 37.965,
+   "f0": 1106,
+   "f1": 1138
+  },
+  {
+   "text": "Mas as emas fizeram algo que ninguém esperava:",
+   "s": 38.232,
+   "e": 41.239,
+   "f0": 1146,
+   "f1": 1237
+  },
+  {
+   "text": "elas se dividiram.",
+   "s": 41.436,
+   "e": 42.678,
+   "f0": 1243,
+   "f1": 1280
+  },
+  {
+   "text": "Em vez de um bando para atirar,",
+   "s": 42.992,
+   "e": 45.279,
+   "f0": 1289,
+   "f1": 1358
+  },
+  {
+   "text": "eram dezenas de grupinhos,",
+   "s": 45.546,
+   "e": 47.206,
+   "f0": 1366,
+   "f1": 1416
+  },
+  {
+   "text": "correndo em todas as direções.",
+   "s": 47.288,
+   "e": 49.401,
+   "f0": 1418,
+   "f1": 1482
+  },
+  {
+   "text": "Os caminhões não conseguiam alcançá-las.",
+   "s": 49.598,
+   "e": 52.303,
+   "f0": 1487,
+   "f1": 1569
+  },
+  {
+   "text": "E uma das metralhadoras emperrou.",
+   "s": 52.465,
+   "e": 54.962,
+   "f0": 1573,
+   "f1": 1648
+  },
+  {
+   "text": "Em seis dias,",
+   "s": 55.321,
+   "e": 56.506,
+   "f0": 1659,
+   "f1": 1695
+  },
+  {
+   "text": "o exército recuou.",
+   "s": 56.599,
+   "e": 58.061,
+   "f0": 1697,
+   "f1": 1741
+  },
+  {
+   "text": "Mas a história não acabou ali.",
+   "s": 58.224,
+   "e": 59.977,
+   "f0": 1746,
+   "f1": 1799
+  },
+  {
+   "text": "Os fazendeiros reclamaram,",
+   "s": 60.093,
+   "e": 61.649,
+   "f0": 1802,
+   "f1": 1849
+  },
+  {
+   "text": "e o governo mandou os soldados de volta.",
+   "s": 61.73,
+   "e": 64.122,
+   "f0": 1851,
+   "f1": 1923
+  },
+  {
+   "text": "No relatório oficial,",
+   "s": 64.389,
+   "e": 65.945,
+   "f0": 1931,
+   "f1": 1978
+  },
+  {
+   "text": "o major contou novecentas e oitenta e seis emas,",
+   "s": 66.061,
+   "e": 69.718,
+   "f0": 1981,
+   "f1": 2091
+  },
+  {
+   "text": "para quase dez mil balas.",
+   "s": 69.857,
+   "e": 71.715,
+   "f0": 2095,
+   "f1": 2151
+  },
+  {
+   "text": "Cerca de dez balas por ema.",
+   "s": 72.133,
+   "e": 73.909,
+   "f0": 2163,
+   "f1": 2217
+  },
+  {
+   "text": "Em dezembro,",
+   "s": 74.107,
+   "e": 74.908,
+   "f0": 2223,
+   "f1": 2247
+  },
+  {
+   "text": "ele foi chamado de volta.",
+   "s": 75.001,
+   "e": 76.626,
+   "f0": 2250,
+   "f1": 2298
+  },
+  {
+   "text": "A tropa não teve nenhuma baixa.",
+   "s": 76.893,
+   "e": 78.797,
+   "f0": 2306,
+   "f1": 2363
+  },
+  {
+   "text": "E as emas continuaram comendo o trigo.",
+   "s": 78.913,
+   "e": 81.2,
+   "f0": 2367,
+   "f1": 2436
+  },
+  {
+   "text": "Só que esses números vêm do relatório dele.",
+   "s": 81.34,
+   "e": 83.778,
+   "f0": 2440,
+   "f1": 2513
+  },
+  {
+   "text": "Outras estimativas dizem que morreram bem menos.",
+   "s": 84.138,
+   "e": 87.18,
+   "f0": 2524,
+   "f1": 2615
+  },
+  {
+   "text": "Então me diz:",
+   "s": 87.342,
+   "e": 88.318,
+   "f0": 2620,
+   "f1": 2649
+  },
+  {
+   "text": "quem ganhou essa guerra?",
+   "s": 88.736,
+   "e": 90.373,
+   "f0": 2662,
+   "f1": 2711
+  }
+ ]
+}

@@ -1,0 +1,4696 @@
+{
+ "slug": "evolucao-ferro-passar",
+ "topic": "A evolução do ferro de passar roupa e como ele funciona",
+ "lang": "pt-BR",
+ "length": "longo",
+ "format": "vertical",
+ "style": "lowpoly-dia",
+ "scenario": "quintal-lavadeira",
+ "title": "O primeiro ferro elétrico pesava quase sete quilos",
+ "hook": "O primeiro ferro elétrico do mundo pesava quase sete quilos e esfriava mais rápido do que esquentava.",
+ "voice": {
+  "id": "pNInz6obpgDQGcFmaJgB"
+ },
+ "script": [
+  {
+   "beat": "gancho",
+   "text": "O primeiro ferro elétrico do mundo pesava quase sete quilos e esfriava mais rápido do que esquentava."
+  },
+  {
+   "beat": "promessa",
+   "text": "No final deste vídeo, aquele objeto banal da roupa amassada nunca mais vai parecer simples."
+  },
+  {
+   "beat": "minigancho",
+   "text": "E antes da eletricidade, passar roupa exigia músculo e paciência."
+  },
+  {
+   "beat": "cenario",
+   "text": "O ferro clássico era um bloco sólido de ferro fundido, esquentado no fogão da casa."
+  },
+  {
+   "beat": "dado",
+   "text": "Cada peça pesava entre dois e quatro quilos, e ela esfriava em minutos."
+  },
+  {
+   "beat": "contraste",
+   "text": "Por isso ninguém passava com um ferro: era um esquadrão deles descansando no fogo."
+  },
+  {
+   "beat": "virada",
+   "text": "Nos anos setenta do século dezenove, Mary Potts criou um cabo de madeira que se solta da chapa e se firma na peça quente."
+  },
+  {
+   "beat": "minigancho",
+   "text": "Então chegou a eletricidade. E começou mal."
+  },
+  {
+   "beat": "cenario",
+   "text": "Em mil oitocentos e oitenta e dois, Henry Seely registrou em Nova York a patente do ferro elétrico."
+  },
+  {
+   "beat": "problema",
+   "text": "O dele nem tinha cordão: descansava numa base elétrica e esfriava rápido demais."
+  },
+  {
+   "beat": "virada",
+   "text": "Em mil novecentos e cinco, o ferro Hotpoint foi o primeiro que o público de verdade comprou."
+  },
+  {
+   "beat": "regancho",
+   "text": "Já o termostato, que liga e desliga a resistência sozinho, só ficou comum nos anos vinte."
+  },
+  {
+   "beat": "dado",
+   "text": "Hoje a sola de um ferro doméstico gira entre cento e vinte e um e cento e oitenta e dois graus."
+  },
+  {
+   "beat": "minigancho",
+   "text": "Mas por que calor alisa tecido?"
+  },
+  {
+   "beat": "cenario",
+   "text": "O algodão é feito de cadeias de celulose grudadas por pontes fracas de hidrogênio."
+  },
+  {
+   "beat": "virada",
+   "text": "Na lavagem, a água desmancha essas pontes. Ao secar amassado, elas se refazem do jeito errado."
+  },
+  {
+   "beat": "dado",
+   "text": "O ferro devolve o calor e o vapor, e as pontes se abrem de novo."
+  },
+  {
+   "beat": "explicacao",
+   "text": "Sob o peso da sola, as cadeias se deitam paralelas, e, ao esfriar, novas pontes travam a roupa lisa."
+  },
+  {
+   "beat": "regancho",
+   "text": "Faltava o vapor de dentro. E ele custou quarenta anos para vingar."
+  },
+  {
+   "beat": "cenario",
+   "text": "Em mil novecentos e vinte e seis, a Eldec lançou o primeiro ferro a vapor elétrico. Vendeu pouco."
+  },
+  {
+   "beat": "virada",
+   "text": "A patente de Max Skolnik, de mil novecentos e trinta e quatro, virou o ferro popular da Steam-O-Matic."
+  },
+  {
+   "beat": "explicacao",
+   "text": "A água desce da caixa, o metal quente a vira vapor, e jatos saem pelos furos da sola."
+  },
+  {
+   "beat": "fecho",
+   "text": "Amanhã de manhã, grude sua camisa no ferro: são cadeias de celulose implorando para deitar."
+  }
+ ],
+ "science": [
+  {
+   "claim": "O primeiro ferro elétrico (Henry W. Seely, Nova York) foi patenteado em 6 de junho de 1882; pesava quase 15 libras (~6,8 kg) e demorava muito para esquentar, além de esfriar rápido durante o uso.",
+   "source": "Wikipedia, 'Clothes iron'; National MagLab, 'Smoothing Iron – 1882' (nationalmaglab.org)",
+   "note": "Sem cordão: ficava sobre uma base aquecida (desenho 'cordless' de Seely/Dyer, patente de 1883)."
+  },
+  {
+   "claim": "Sad irons (blocos sólidos de ferro fundido) eram usados desde a Inglaterra do século XVII e pesavam de ~2 a 4 kg; por esfriarem no meio do trabalho, usava-se um conjunto de peças esquentando na mesma fonte.",
+   "source": "Wikipedia, 'Clothes iron'; Te Ūaka The Lyttelton Museum, 'A Short History of Ironing' (2022)",
+   "note": "Fontes divergem no peso máximo: o MagLab cita ferros antigos de até 15 lb; para os sad irons clássicos a margem usual é 2–4 kg (Te Ūaka)."
+  },
+  {
+   "claim": "Mary Florence Potts patenteou, no início da década de 1870, o cabo de madeira destacável para ferro quente; se tornou o padrão das vendas de ferro com peças trocáveis na América do Norte e Europa (exposto em 1876, Filadélfia).",
+   "source": "Te Ūaka The Lyttelton Museum, 'A Short History of Ironing'"
+  },
+  {
+   "claim": "O ferro elétrico Hotpoint, projetado por Earl H. Richardson, lançado em 1905, foi o primeiro a ter sucesso comercial.",
+   "source": "oldandinteresting.com, 'Early electric irons, self-heating flat irons, sad irons'"
+  },
+  {
+   "claim": "Ferros domésticos com termostato aparecem nos anos 1920; a temperatura de trabalho de um ferro doméstico comum fica entre 121 °C e 182 °C.",
+   "source": "Wikipedia, 'Clothes iron'; National MagLab, 'Smoothing Iron – 1882'",
+   "note": "Modelos atuais têm faixa ainda maior em programas de linho, mas a faixa citada é a de referência enciclopédica."
+  },
+  {
+   "claim": "O termostato do ferro liga e desliga a resistência elétrica para manter a temperatura selecionada na sola.",
+   "source": "Wikipedia, 'Clothes iron'"
+  },
+  {
+   "claim": "Rugas de algodão/linho: as cadeias de celulose formam ligações de hidrogênio fracas e reversíveis; água e calor as rompem, novo aperto reorganiza e ao esfriar as pontes se refazem, deixando a roupa na forma em que foi deixada (lisa se passageada a quente como as moléculas se alinham).",
+   "source": "New Scientist, 'What causes clothes to crease, and why does ironing remove them?' (2026); The Conversation, Mark Lorch, 'How chemistry can make your ironing easier' (2017)",
+   "note": "Síntese simplificada: o mecanismo citado vale para tecidos de celulose; sintéticos (poliéster, nylon) amassam menos porque têm poucas ligações de hidrogênio."
+  },
+  {
+   "claim": "Em 1926 a Eldec (Nova York) lançou o primeiro ferro elétrico a vapor comercial, sem sucesso; Max Skolnik patenteou um ferro a vapor elétrico em 1934, cedeu os direitos à Steam-O-Matic em 1938, e os ferros a vapor se popularizaram nos anos 1940–1950.",
+   "source": "Wikipedia, 'Clothes iron'; National MagLab, 'Smoothing Iron – 1882'"
+  },
+  {
+   "claim": "No ferro a vapor moderno, a água do reservatório vai a uma câmara de evaporação na base e sai por furinhos da sola como vapor.",
+   "source": "Wikipedia, 'Clothes iron'; jitterbuzz.com, 'History and Theory of Ironing'"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "at": 0,
+   "key": 60,
+   "note": "gancho: close no ferro de brasa em cima do fogão",
+   "style": "lowpoly-entardecer",
+   "props": [
+    {
+     "kind": "stove",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.15
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      0,
+      0.62,
+      0.02
+     ],
+     "scale": 1.5,
+     "rotY": -35,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        0.62,
+        0.02
+       ],
+       "rotY": -35
+      },
+      {
+       "f": 120,
+       "pos": [
+        0,
+        0.62,
+        0.02
+       ],
+       "rotY": -20
+      }
+     ]
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 22,
+    "ay": 2.0,
+    "pos": [
+     0,
+     0.65,
+     0
+    ],
+    "color": "#ff9a4a"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      0.9,
+      0.72,
+      1.15
+     ],
+     "look": [
+      0,
+      0.78,
+      0
+     ],
+     "fov": 34
+    },
+    "to": {
+     "pos": [
+      0.5,
+      0.88,
+      0.7
+     ],
+     "look": [
+      0,
+      0.8,
+      0
+     ],
+     "fov": 30
+    },
+    "handheld": 0.006
+   },
+   "transition": "cut"
+  },
+  {
+   "id": "S2",
+   "at": "esfriava mais rápido",
+   "key": 50,
+   "note": "revela escala: lavadeira passa roupa, fogão com ferros ao fundo",
+   "style": "lowpoly-entardecer",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "pos": [
+      0,
+      0,
+      -0.62
+     ],
+     "rotY": 0,
+     "clip": "iron"
+    }
+   ],
+   "props": [
+    {
+     "kind": "ironboard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "rotY": 90
+    },
+    {
+     "kind": "shirt",
+     "pos": [
+      -0.28,
+      0.81,
+      0
+     ],
+     "rotY": 90,
+     "crumple": 0.7,
+     "keys": [
+      {
+       "f": 0,
+       "crumple": 0.8
+      },
+      {
+       "f": 90,
+       "crumple": 0.2
+      }
+     ]
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      0.12,
+      0.81,
+      -0.02
+     ],
+     "scale": 1.0,
+     "rotY": 90,
+     "osc": {
+      "amp": [
+       0.0,
+       0,
+       0.05
+      ],
+      "period": 24,
+      "phase": 0
+     }
+    },
+    {
+     "kind": "stove",
+     "pos": [
+      -1.9,
+      0,
+      -0.9
+     ],
+     "scale": 1.15,
+     "rotY": 0
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -2.05,
+      0.62,
+      -0.88
+     ],
+     "scale": 0.95,
+     "rotY": -25
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -1.7999999999999998,
+      0.62,
+      -0.93
+     ],
+     "scale": 0.95,
+     "rotY": 55
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -1.92,
+      0.62,
+      -0.78
+     ],
+     "scale": 0.95,
+     "rotY": -70
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 22,
+    "ay": 2.0,
+    "pos": [
+     -1.9,
+     0.6,
+     -0.9
+    ],
+    "color": "#ff9a4a"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      1.6,
+      1.4,
+      4.0
+     ],
+     "look": [
+      -0.5,
+      0.95,
+      -0.4
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      0.9,
+      1.3,
+      3.0
+     ],
+     "look": [
+      -0.5,
+      0.95,
+      -0.4
+     ],
+     "fov": 40
+    }
+   },
+   "transition": "whip"
+  },
+  {
+   "id": "S3",
+   "at": "No final",
+   "key": 64,
+   "note": "promessa: aponta pra câmera",
+   "style": "lowpoly-entardecer",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "rotY": 12,
+     "poseKeys": [
+      {
+       "f": 0,
+       "pose": "idle"
+      },
+      {
+       "f": 25,
+       "pose": "point",
+       "ease": "back"
+      },
+      {
+       "f": 85,
+       "pose": "point2",
+       "ease": "inOut"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0.1,
+      1.7,
+      5.0
+     ],
+     "look": [
+      0,
+      1.35,
+      0.6
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      0.4,
+      1.6,
+      4.2
+     ],
+     "look": [
+      0,
+      1.35,
+      0.6
+     ],
+     "fov": 40
+    }
+   },
+   "transition": "fade"
+  },
+  {
+   "id": "S5",
+   "at": "nunca mais vai parecer simples",
+   "key": 66,
+   "note": "do alto: ferro, camisa amassada e prancha",
+   "style": "lowpoly-entardecer",
+   "props": [
+    {
+     "kind": "ironboard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "rotY": 90
+    },
+    {
+     "kind": "shirt",
+     "pos": [
+      -0.28,
+      0.81,
+      0
+     ],
+     "rotY": 90,
+     "crumple": 1.0,
+     "keys": [
+      {
+       "f": 0,
+       "crumple": 1.0
+      },
+      {
+       "f": 55,
+       "crumple": 0.9
+      }
+     ]
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      0.12,
+      0.81,
+      -0.02
+     ],
+     "scale": 1.0,
+     "rotY": 90
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0.15,
+      2.4,
+      0.7
+     ],
+     "look": [
+      0,
+      0.8,
+      0
+     ],
+     "fov": 36
+    },
+    "to": {
+     "pos": [
+      0.1,
+      2.0,
+      0.5
+     ],
+     "look": [
+      0,
+      0.8,
+      0
+     ],
+     "fov": 36
+    },
+    "roll": -8,
+    "rollEnd": 4
+   },
+   "transition": "zoom"
+  },
+  {
+   "id": "S7",
+   "at": {
+    "t": 13.27
+   },
+   "key": 66,
+   "note": "antes da eletricidade: ela passa, para e se apoia, cansada",
+   "style": "lowpoly-entardecer",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "pos": [
+      0,
+      0,
+      -0.62
+     ],
+     "rotY": 0,
+     "seq": [
+      {
+       "at": 0,
+       "clip": "iron"
+      },
+      {
+       "at": 70,
+       "pose": "slump",
+       "fade": 14
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "ironboard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "rotY": 90
+    },
+    {
+     "kind": "shirt",
+     "pos": [
+      -0.28,
+      0.81,
+      0
+     ],
+     "rotY": 90,
+     "crumple": 0.8
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      0.12,
+      0.81,
+      -0.02
+     ],
+     "scale": 1.0,
+     "rotY": 90,
+     "osc": {
+      "amp": [
+       0,
+       0,
+       0.05
+      ],
+      "period": 24,
+      "to": 70
+     }
+    },
+    {
+     "kind": "stove",
+     "pos": [
+      -1.9,
+      0,
+      -0.9
+     ],
+     "scale": 1.15
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      2.0,
+      1.4,
+      4.2
+     ],
+     "look": [
+      0,
+      1.0,
+      -0.2
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      1.0,
+      1.25,
+      3.1
+     ],
+     "look": [
+      0,
+      1.0,
+      -0.2
+     ],
+     "fov": 40
+    }
+   },
+   "transition": "dip",
+   "particles": {
+    "kind": "embers",
+    "count": 18,
+    "ay": 2.0,
+    "pos": [
+     -1.9,
+     0.6,
+     -0.9
+    ],
+    "color": "#ff9a4a"
+   }
+  },
+  {
+   "id": "S8",
+   "at": "exigia músculo",
+   "key": 70,
+   "note": "capítulo 1: lavadeira carrega os ferros até o fogão",
+   "style": "lowpoly-entardecer",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "clip": "carry",
+     "pos": [
+      -3.2,
+      0,
+      0.7
+     ],
+     "rotY": 90,
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -3.2,
+        0,
+        0.7
+       ]
+      },
+      {
+       "f": 60,
+       "pos": [
+        -0.2,
+        0,
+        0.7
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "stove",
+     "pos": [
+      -1.9,
+      0,
+      -0.9
+     ],
+     "scale": 1.15,
+     "rotY": 0
+    },
+    {
+     "kind": "crate",
+     "pos": [
+      -1.0,
+      0,
+      -0.9
+     ],
+     "scale": 0.9
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -1.92,
+      0.62,
+      -0.85
+     ],
+     "scale": 0.95,
+     "rotY": 20
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 22,
+    "ay": 2.0,
+    "pos": [
+     -1.9,
+     0.6,
+     -0.9
+    ],
+    "color": "#ff9a4a"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      0.4,
+      1.3,
+      4.6
+     ],
+     "look": [
+      -1.4,
+      0.95,
+      0.7
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      -0.2,
+      1.25,
+      3.9
+     ],
+     "look": [
+      -1.4,
+      0.95,
+      0.7
+     ],
+     "fov": 40
+    }
+   },
+   "transition": "cut"
+  },
+  {
+   "id": "S9",
+   "at": {
+    "t": 19.5
+   },
+   "key": 70,
+   "note": "e paciência: ela se agacha e espera o ferro esquentar",
+   "style": "lowpoly-entardecer",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "pos": [
+      -0.9,
+      0,
+      0.3
+     ],
+     "rotY": -65,
+     "seq": [
+      {
+       "at": 0,
+       "pose": "idle2"
+      },
+      {
+       "at": 30,
+       "pose": "crouch",
+       "fade": 16
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "stove",
+     "pos": [
+      -1.9,
+      0,
+      -0.3
+     ],
+     "scale": 1.15
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -2.05,
+      0.62,
+      -0.27999999999999997
+     ],
+     "scale": 0.95,
+     "rotY": -25
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -1.7999999999999998,
+      0.62,
+      -0.32999999999999996
+     ],
+     "scale": 0.95,
+     "rotY": 55
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -1.92,
+      0.62,
+      -0.18
+     ],
+     "scale": 0.95,
+     "rotY": -70
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 22,
+    "ay": 2.0,
+    "pos": [
+     -1.9,
+     0.65,
+     -0.3
+    ],
+    "color": "#ff9a4a"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      1.2,
+      1.3,
+      3.3
+     ],
+     "look": [
+      -1.6,
+      0.9,
+      -0.1
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      0.4,
+      1.25,
+      2.9
+     ],
+     "look": [
+      -1.6,
+      0.9,
+      -0.1
+     ],
+     "fov": 40
+    }
+   },
+   "transition": "fade"
+  },
+  {
+   "id": "S10",
+   "at": "bloco sólido",
+   "key": 55,
+   "note": "close: o bloco sólido de ferro fundido sobre o fogão",
+   "style": "lowpoly-entardecer",
+   "props": [
+    {
+     "kind": "stove",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.15
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      0,
+      0.62,
+      0.02
+     ],
+     "scale": 1.6,
+     "rotY": 60,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        0.66,
+        0.02
+       ],
+       "rotY": 40
+      },
+      {
+       "f": 50,
+       "pos": [
+        0,
+        0.62,
+        0.02
+       ],
+       "rotY": 60,
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 20,
+    "ay": 2.0,
+    "pos": [
+     0,
+     0.65,
+     0
+    ],
+    "color": "#ff9a4a"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      -0.8,
+      0.85,
+      0.9
+     ],
+     "look": [
+      0,
+      0.72,
+      0
+     ],
+     "fov": 34
+    },
+    "to": {
+     "pos": [
+      -0.5,
+      0.95,
+      0.7
+     ],
+     "look": [
+      0,
+      0.74,
+      0
+     ],
+     "fov": 34
+    }
+   },
+   "overlays": [
+    {
+     "type": "photo",
+     "src": "kenrick",
+     "x": 50,
+     "y": 42,
+     "w": 72,
+     "in": 0.2,
+     "out": 2.4,
+     "frame": "paper"
+    }
+   ],
+   "transition": "zoom"
+  },
+  {
+   "id": "S11",
+   "at": "esquentado no fogão",
+   "key": 58,
+   "note": "esquentando no fogão: chaminé, brasas e ferros",
+   "style": "lowpoly-entardecer",
+   "props": [
+    {
+     "kind": "stove",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.15
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -0.15,
+      0.62,
+      0.02
+     ],
+     "scale": 0.95,
+     "rotY": -25
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      0.1,
+      0.62,
+      -0.03
+     ],
+     "scale": 0.95,
+     "rotY": 55
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -0.02,
+      0.62,
+      0.12
+     ],
+     "scale": 0.95,
+     "rotY": -70
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 26,
+    "ay": 2.6,
+    "pos": [
+     0,
+     0.65,
+     0
+    ],
+    "color": "#ff9a4a"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      1.6,
+      0.7,
+      2.0
+     ],
+     "look": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 38
+    },
+    "to": {
+     "pos": [
+      1.2,
+      1.0,
+      1.6
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 38
+    }
+   },
+   "transition": "whip",
+   "overlays": [
+    {
+     "type": "photo",
+     "src": "benin",
+     "x": 50,
+     "y": 40,
+     "w": 72,
+     "in": 0.2,
+     "out": 3.4,
+     "frame": "paper",
+     "rot": 2
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "at": "entre dois e quatro",
+   "key": 70,
+   "note": "peso: a lavadeira empurra o ferro com esforço",
+   "style": "lowpoly-entardecer",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "pos": [
+      0,
+      0,
+      -0.62
+     ],
+     "rotY": 0,
+     "clip": "iron",
+     "seed": 2,
+     "speed": 0.55
+    }
+   ],
+   "props": [
+    {
+     "kind": "ironboard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "rotY": 90
+    },
+    {
+     "kind": "shirt",
+     "pos": [
+      -0.28,
+      0.81,
+      0
+     ],
+     "rotY": 90,
+     "crumple": 0.6
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      0.12,
+      0.81,
+      -0.02
+     ],
+     "scale": 1.0,
+     "rotY": 90,
+     "osc": {
+      "amp": [
+       0,
+       0,
+       0.06
+      ],
+      "period": 44,
+      "phase": 0
+     }
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0.9,
+      1.15,
+      1.2
+     ],
+     "look": [
+      0.05,
+      0.9,
+      -0.25
+     ],
+     "fov": 34
+    },
+    "to": {
+     "pos": [
+      0.6,
+      1.1,
+      0.95
+     ],
+     "look": [
+      0.05,
+      0.92,
+      -0.25
+     ],
+     "fov": 34
+    },
+    "handheld": 0.01
+   },
+   "overlays": [
+    {
+     "type": "stat",
+     "value": "2 a 4 kg",
+     "label": "cada bloco do velho ferro",
+     "pos": "bottom",
+     "from": 10,
+     "dur": 60
+    }
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "S13",
+   "at": "esfriava em minutos",
+   "key": 55,
+   "note": "o ferro esfria sozinho, longe do fogo",
+   "style": "lowpoly-entardecer",
+   "props": [
+    {
+     "kind": "ironboard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "rotY": 90
+    },
+    {
+     "kind": "shirt",
+     "pos": [
+      -0.28,
+      0.81,
+      0
+     ],
+     "rotY": 90,
+     "crumple": 0.5
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      0.12,
+      0.81,
+      -0.02
+     ],
+     "scale": 1.0,
+     "rotY": 90,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.12,
+        0.81,
+        -0.02
+       ]
+      },
+      {
+       "f": 40,
+       "pos": [
+        0.12,
+        0.81,
+        0.1
+       ]
+      }
+     ]
+    }
+   ],
+   "particles": {
+    "kind": "dust",
+    "count": 10,
+    "ay": 0.8,
+    "pos": [
+     0.12,
+     0.9,
+     0.05
+    ],
+    "color": "#9fb4c8"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      0.4,
+      1.0,
+      1.2
+     ],
+     "look": [
+      0.1,
+      0.85,
+      0
+     ],
+     "fov": 32
+    },
+    "to": {
+     "pos": [
+      0.15,
+      1.05,
+      0.95
+     ],
+     "look": [
+      0.1,
+      0.88,
+      0
+     ],
+     "fov": 32
+    }
+   },
+   "transition": "fade"
+  },
+  {
+   "id": "S14",
+   "at": "era um esquadrão",
+   "key": 70,
+   "note": "esquadrão de ferros no fogo; ela vai buscar o próximo",
+   "style": "lowpoly-entardecer",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "clip": "walk",
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        1.6,
+        0,
+        0.4
+       ]
+      },
+      {
+       "f": 100,
+       "pos": [
+        -1.3,
+        0,
+        -0.2
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "stove",
+     "pos": [
+      -1.9,
+      0,
+      -0.9
+     ],
+     "scale": 1.15,
+     "rotY": 0
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -2.05,
+      0.62,
+      -0.88
+     ],
+     "scale": 0.95,
+     "rotY": -25
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -1.7999999999999998,
+      0.62,
+      -0.93
+     ],
+     "scale": 0.95,
+     "rotY": 55
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -1.92,
+      0.62,
+      -0.78
+     ],
+     "scale": 0.95,
+     "rotY": -70
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -1.65,
+      0.62,
+      -1.0
+     ],
+     "scale": 0.95,
+     "rotY": 10
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -2.15,
+      0.62,
+      -0.98
+     ],
+     "scale": 0.95,
+     "rotY": -40
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 22,
+    "ay": 2.0,
+    "pos": [
+     -1.9,
+     0.6,
+     -0.9
+    ],
+    "color": "#ff9a4a"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      0.2,
+      1.5,
+      5.6
+     ],
+     "look": [
+      0,
+      0.9,
+      -0.4
+     ],
+     "fov": 44
+    },
+    "to": {
+     "pos": [
+      0.1,
+      1.4,
+      4.8
+     ],
+     "look": [
+      0,
+      0.9,
+      -0.4
+     ],
+     "fov": 44
+    }
+   },
+   "overlays": [
+    {
+     "type": "photo",
+     "src": "sadirons",
+     "x": 50,
+     "y": 42,
+     "w": 72,
+     "in": 0.2,
+     "out": 3.6,
+     "frame": "paper"
+    }
+   ],
+   "transition": "whip"
+  },
+  {
+   "id": "S15",
+   "at": "Nos anos setenta",
+   "key": 60,
+   "note": "Mary Potts: dois ferros, o cabo de madeira em close",
+   "style": "lowpoly-entardecer",
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -0.12,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": -70
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      0.2,
+      0.8,
+      0.05
+     ],
+     "scale": 2.0,
+     "rotY": -110,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.2,
+        0.8,
+        0.05
+       ],
+       "rotY": -110
+      },
+      {
+       "f": 60,
+       "pos": [
+        0.2,
+        0.8,
+        0.05
+       ],
+       "rotY": -110
+      },
+      {
+       "f": 110,
+       "pos": [
+        0.32,
+        0.8,
+        0.12
+       ],
+       "rotY": -140
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -0.9,
+      1.05,
+      0.9
+     ],
+     "look": [
+      0,
+      0.95,
+      0
+     ],
+     "fov": 34
+    },
+    "to": {
+     "pos": [
+      -0.6,
+      1.1,
+      0.7
+     ],
+     "look": [
+      0,
+      0.98,
+      0
+     ],
+     "fov": 34
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Mary Potts: cabo destacável",
+     "pos": "top",
+     "from": 8,
+     "dur": 80
+    }
+   ],
+   "transition": "flash"
+  },
+  {
+   "id": "S16",
+   "at": "cabo de madeira",
+   "engine": "explainer",
+   "bg": "paper",
+   "transition": "push",
+   "note": "foto real: o cabo de madeira destacável sobre o bloco",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "potts2",
+     "frame": "paper",
+     "x": 50,
+     "y": 38,
+     "w": 84,
+     "rot": -2,
+     "in": 0,
+     "enter": "slide-up",
+     "kb": {
+      "from": {
+       "s": 1.0
+      },
+      "to": {
+       "s": 1.15
+      }
+     }
+    },
+    {
+     "kind": "annot",
+     "shape": "circle",
+     "x": 50,
+     "y": 27,
+     "w": 50,
+     "h": 10,
+     "color": "accent",
+     "in": 0.6
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "at": {
+    "t": 45.17
+   },
+   "key": 55,
+   "note": "o cabo troca de ferro: um esfria, outro sai quente do fogo",
+   "style": "lowpoly-entardecer",
+   "props": [
+    {
+     "kind": "stove",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.15
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      -0.15,
+      0.62,
+      0.02
+     ],
+     "scale": 1.0,
+     "rotY": -25
+    },
+    {
+     "kind": "flatiron",
+     "pos": [
+      0.12,
+      0.62,
+      -0.03
+     ],
+     "scale": 1.0,
+     "rotY": 55,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.12,
+        0.62,
+        -0.03
+       ],
+       "rotY": 55
+      },
+      {
+       "f": 30,
+       "pos": [
+        0.12,
+        0.62,
+        -0.03
+       ],
+       "rotY": 55
+      },
+      {
+       "f": 70,
+       "pos": [
+        0.5,
+        0.95,
+        0.35
+       ],
+       "rotY": 90,
+       "ease": "inOut"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "orbit": {
+     "center": [
+      0.05,
+      0.75,
+      0
+     ],
+     "radius": 1.5,
+     "height": 1.15,
+     "startDeg": 20,
+     "endDeg": 95
+    },
+    "fov": 36
+   },
+   "transition": "fade",
+   "particles": {
+    "kind": "embers",
+    "count": 22,
+    "ay": 2.2,
+    "pos": [
+     0,
+     0.65,
+     0
+    ],
+    "color": "#ff9a4a"
+   }
+  },
+  {
+   "id": "S18",
+   "at": "chegou a eletricidade",
+   "key": 70,
+   "note": "capítulo 2: o explorador apresenta o ferro elétrico na bancada",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      -1.2,
+      0,
+      0.5
+     ],
+     "rotY": 60,
+     "poseKeys": [
+      {
+       "f": 0,
+       "pose": "idle"
+      },
+      {
+       "f": 22,
+       "pose": "point",
+       "ease": "back"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "eliron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": 90,
+     "cord": true,
+     "drop": 0.19,
+     "fall": 0.4,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        1.6,
+        0
+       ],
+       "rotY": 0
+      },
+      {
+       "f": 24,
+       "pos": [
+        0,
+        0.8,
+        0
+       ],
+       "rotY": 90,
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      2.2,
+      1.3,
+      3.0
+     ],
+     "look": [
+      -0.3,
+      1.0,
+      0
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      1.6,
+      1.25,
+      2.4
+     ],
+     "look": [
+      -0.3,
+      1.0,
+      0
+     ],
+     "fov": 40
+    }
+   },
+   "transition": "dip"
+  },
+  {
+   "id": "S19",
+   "at": "Em mil oitocentos e oitenta e dois",
+   "key": 60,
+   "note": "1882: o ferro de Seely na base aquecida",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "pos": [
+      1.3,
+      0,
+      0.9
+     ],
+     "rotY": -140,
+     "poseKeys": [
+      {
+       "f": 0,
+       "pose": "amazed"
+      }
+     ],
+     "seed": 2
+    }
+   ],
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "eliron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": 90,
+     "base": true,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        1.15,
+        0
+       ]
+      },
+      {
+       "f": 30,
+       "pos": [
+        0,
+        0.8,
+        0
+       ],
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -1.9,
+      1.2,
+      2.6
+     ],
+     "look": [
+      0,
+      0.95,
+      0
+     ],
+     "fov": 38
+    },
+    "to": {
+     "pos": [
+      -1.1,
+      1.15,
+      1.9
+     ],
+     "look": [
+      0,
+      0.95,
+      0
+     ],
+     "fov": 38
+    }
+   },
+   "overlays": [
+    {
+     "type": "stat",
+     "value": "1882",
+     "label": "Seely patenteia o ferro elétrico",
+     "pos": "bottom",
+     "from": 10,
+     "dur": 73
+    }
+   ],
+   "transition": "flash"
+  },
+  {
+   "id": "S20",
+   "at": "Henry Seely",
+   "engine": "explainer",
+   "bg": "paper",
+   "transition": "push",
+   "note": "cartão: Henry Seely, patente em Nova York",
+   "layers": [
+    {
+     "kind": "text",
+     "style": "kicker",
+     "text": "Nova York · 1882",
+     "y": 18,
+     "in": 0.1
+    },
+    {
+     "kind": "text",
+     "style": "title",
+     "text": "Henry Seely|patenteia o *ferro elétrico*",
+     "y": 32,
+     "w": 86,
+     "size": 7,
+     "in": 0.3
+    },
+    {
+     "kind": "photo",
+     "src": "ge2",
+     "frame": "paper",
+     "x": 50,
+     "y": 60,
+     "w": 70,
+     "rot": 2,
+     "in": 1.2,
+     "enter": "slide-up",
+     "credit": true,
+     "kb": {
+      "from": {
+       "s": 1.0
+      },
+      "to": {
+       "s": 1.1
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "style": "lower",
+     "text": "ferro elétrico antigo",
+     "sub": "exemplar de museu (GE)",
+     "x": 50,
+     "y": 79,
+     "w": 70,
+     "in": 1.6
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "at": "nem tinha cordão",
+   "key": 60,
+   "note": "close: base quente, sem cordão",
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "eliron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": 90,
+     "base": true,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        0.8,
+        0
+       ]
+      },
+      {
+       "f": 20,
+       "pos": [
+        0,
+        0.8,
+        0
+       ]
+      },
+      {
+       "f": 50,
+       "pos": [
+        0,
+        0.98,
+        0
+       ],
+       "ease": "inOut"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -0.9,
+      1.0,
+      0.8
+     ],
+     "look": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 34
+    },
+    "to": {
+     "pos": [
+      -0.55,
+      1.05,
+      0.55
+     ],
+     "look": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 34
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Sem cordão: descansa numa base quente",
+     "pos": "top",
+     "from": 8,
+     "dur": 49
+    }
+   ],
+   "transition": "fade",
+   "particles": {
+    "kind": "embers",
+    "count": 14,
+    "ay": 0.8,
+    "pos": [
+     0,
+     0.85,
+     0.17
+    ],
+    "color": "#ff7a45"
+   }
+  },
+  {
+   "id": "S22",
+   "at": {
+    "t": 61.67
+   },
+   "key": 57,
+   "note": "órbita lenta: sem cordão, o ferro esfria no ar frio",
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "eliron",
+     "pos": [
+      0.15,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": 90,
+     "base": true
+    }
+   ],
+   "camera": {
+    "orbit": {
+     "center": [
+      0,
+      0.95,
+      0
+     ],
+     "radius": 1.5,
+     "height": 1.25,
+     "startDeg": 200,
+     "endDeg": 300
+    },
+    "fov": 36
+   },
+   "transition": "dissolve",
+   "particles": {
+    "kind": "dust",
+    "count": 16,
+    "ay": 1.0,
+    "pos": [
+     0,
+     1.0,
+     0
+    ],
+    "color": "#a9c4e0"
+   }
+  },
+  {
+   "id": "S23",
+   "at": "Em mil novecentos e cinco",
+   "key": 70,
+   "note": "1905: ferro Hotpoint com cordão, a plateia comemora",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      -1.5,
+      0,
+      0.9
+     ],
+     "rotY": 50,
+     "clip": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "eliron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": 90,
+     "cord": true,
+     "drop": 0.19,
+     "fall": 0.4,
+     "keys": [
+      {
+       "f": 0,
+       "rotY": 60
+      },
+      {
+       "f": 120,
+       "rotY": 120
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      2.0,
+      1.3,
+      3.2
+     ],
+     "look": [
+      -0.2,
+      1.0,
+      0
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      1.3,
+      1.25,
+      2.4
+     ],
+     "look": [
+      -0.2,
+      1.0,
+      0
+     ],
+     "fov": 40
+    }
+   },
+   "overlays": [
+    {
+     "type": "stat",
+     "value": "1905",
+     "label": "Hotpoint: 1º sucesso de vendas",
+     "pos": "bottom",
+     "from": 10,
+     "dur": 95
+    },
+    {
+     "type": "photo",
+     "src": "renfrew",
+     "x": 50,
+     "y": 40,
+     "w": 60,
+     "in": 0.2,
+     "out": 4.2,
+     "frame": "paper",
+     "rot": -2
+    }
+   ],
+   "transition": "flash"
+  },
+  {
+   "id": "S24",
+   "at": "o público de verdade",
+   "engine": "explainer",
+   "bg": "paper",
+   "transition": "zoom",
+   "note": "anúncio real da Hotpoint: o ferro vira presente de Natal",
+   "layers": [
+    {
+     "kind": "photo",
+     "src": "hotpoint",
+     "frame": "paper",
+     "x": 50,
+     "y": 35,
+     "w": 64,
+     "rot": -1.5,
+     "in": 0,
+     "enter": "zoom",
+     "kb": {
+      "from": {
+       "s": 1.0
+      },
+      "to": {
+       "s": 1.2
+      }
+     }
+    },
+    {
+     "kind": "text",
+     "style": "lower",
+     "text": "Hotpoint vira presente",
+     "sub": "anúncio de 1920",
+     "x": 50,
+     "y": 63,
+     "w": 76,
+     "in": 0.6,
+     "enter": "slide-right"
+    }
+   ]
+  },
+  {
+   "id": "S25",
+   "at": "o termostato",
+   "key": 62,
+   "note": "close no ferro elétrico: cordão e mostrador",
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "eliron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": 90,
+     "cord": true,
+     "drop": 0.19,
+     "fall": 0.4
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0.7,
+      1.2,
+      0.9
+     ],
+     "look": [
+      0,
+      0.95,
+      0
+     ],
+     "fov": 33
+    },
+    "to": {
+     "pos": [
+      0.5,
+      1.25,
+      0.6
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 33
+    },
+    "handheld": 0.006
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Termostato: liga e desliga sozinho",
+     "pos": "top",
+     "from": 8,
+     "dur": 80
+    },
+    {
+     "type": "photo",
+     "src": "ge3",
+     "x": 50,
+     "y": 40,
+     "w": 60,
+     "in": 0.2,
+     "out": 3.6,
+     "frame": "paper",
+     "rot": 2
+    }
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "S26",
+   "at": "só ficou comum",
+   "key": 58,
+   "note": "visto de cima: o ferro e o cordão",
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "eliron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": 90,
+     "cord": true,
+     "drop": 0.19,
+     "fall": 0.4,
+     "osc": {
+      "amp": [
+       0,
+       0,
+       0
+      ],
+      "period": 60,
+      "rotY": 12
+     }
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0.1,
+      2.2,
+      0.7
+     ],
+     "look": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 36
+    },
+    "to": {
+     "pos": [
+      0.1,
+      1.9,
+      0.5
+     ],
+     "look": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 36
+    }
+   },
+   "transition": "whip"
+  },
+  {
+   "id": "S27",
+   "at": {
+    "t": 78.3
+   },
+   "key": 58,
+   "note": "anos vinte: a lavadeira aponta o mostrador e passa a camisa até ficar lisa",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "pos": [
+      0,
+      0,
+      -0.62
+     ],
+     "rotY": 0,
+     "seq": [
+      {
+       "at": 0,
+       "pose": "point2"
+      },
+      {
+       "at": 36,
+       "clip": "iron",
+       "fade": 12
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "ironboard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "rotY": 90
+    },
+    {
+     "kind": "shirt",
+     "pos": [
+      -0.28,
+      0.81,
+      0
+     ],
+     "rotY": 90,
+     "crumple": 0.2,
+     "keys": [
+      {
+       "f": 0,
+       "crumple": 0.6
+      },
+      {
+       "f": 100,
+       "crumple": 0.0
+      }
+     ]
+    },
+    {
+     "kind": "eliron",
+     "pos": [
+      0.12,
+      0.81,
+      -0.02
+     ],
+     "scale": 1.5,
+     "rotY": 90,
+     "cord": true,
+     "drop": 0.46,
+     "fall": 0.54,
+     "osc": {
+      "amp": [
+       0,
+       0,
+       0.05
+      ],
+      "period": 24,
+      "phase": -36,
+      "from": 36
+     }
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -1.4,
+      1.3,
+      2.8
+     ],
+     "look": [
+      0,
+      1.0,
+      -0.2
+     ],
+     "fov": 38
+    },
+    "to": {
+     "pos": [
+      -0.8,
+      1.2,
+      2.2
+     ],
+     "look": [
+      0,
+      1.0,
+      -0.2
+     ],
+     "fov": 38
+    }
+   },
+   "transition": "fade"
+  },
+  {
+   "id": "S28",
+   "at": "cento e vinte e um",
+   "key": 70,
+   "note": "o ferro quente: a faixa de temperatura da sola",
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": 90
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 18,
+    "ay": 1.3,
+    "pos": [
+     0,
+     1.0,
+     0
+    ],
+    "color": "#ffd9a8"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      0.8,
+      0.95,
+      1.0
+     ],
+     "look": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 34
+    },
+    "to": {
+     "pos": [
+      0.45,
+      1.25,
+      0.7
+     ],
+     "look": [
+      0,
+      0.95,
+      0
+     ],
+     "fov": 30
+    }
+   },
+   "overlays": [
+    {
+     "type": "stat",
+     "value": "121 a 182 °C",
+     "label": "faixa da sola doméstica",
+     "pos": "top",
+     "from": 10,
+     "dur": 95
+    }
+   ],
+   "transition": "zoom"
+  },
+  {
+   "id": "S29",
+   "at": "por que calor",
+   "key": 55,
+   "note": "capítulo 3: noite, a lavadeira olha a camisa e se pergunta por quê",
+   "style": "lowpoly-noite",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "pos": [
+      0.8,
+      0,
+      0.4
+     ],
+     "rotY": -30,
+     "poseKeys": [
+      {
+       "f": 0,
+       "pose": "idle"
+      },
+      {
+       "f": 26,
+       "pose": "amazed",
+       "ease": "inOut"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "ironboard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "rotY": 90
+    },
+    {
+     "kind": "shirt",
+     "pos": [
+      -0.28,
+      0.81,
+      0
+     ],
+     "rotY": 90,
+     "crumple": 1.0,
+     "keys": [
+      {
+       "f": 0,
+       "crumple": 1.0
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      2.2,
+      1.5,
+      3.8
+     ],
+     "look": [
+      0.3,
+      1.05,
+      0.1
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      1.4,
+      1.45,
+      3.1
+     ],
+     "look": [
+      0.2,
+      1.05,
+      0.1
+     ],
+     "fov": 40
+    }
+   },
+   "transition": "dip",
+   "overlays": [
+    {
+     "type": "photo",
+     "src": "trama",
+     "x": 50,
+     "y": 36,
+     "w": 60,
+     "in": 1.6,
+     "out": 3.6,
+     "frame": "paper",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "id": "S30",
+   "at": "cadeias de celulose",
+   "key": 70,
+   "note": "as cadeias de celulose no ar",
+   "style": "lowpoly-noite",
+   "props": [
+    {
+     "kind": "bonds",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "scale": 1.1,
+     "len": 6,
+     "heat": 0,
+     "osc": {
+      "amp": [
+       0,
+       0.03,
+       0
+      ],
+      "period": 90,
+      "rotY": 4
+     }
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      4.8,
+      2.0,
+      6.0
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 36
+    },
+    "to": {
+     "pos": [
+      2.8,
+      1.4,
+      4.8
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 36
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Cadeias de celulose",
+     "pos": "top",
+     "from": 8,
+     "dur": 49
+    },
+    {
+     "type": "photo",
+     "src": "algodao",
+     "x": 50,
+     "y": 42,
+     "w": 48,
+     "in": 0.2,
+     "out": 1.9,
+     "frame": "paper"
+    }
+   ],
+   "transition": "zoom",
+   "transitionFrames": 14
+  },
+  {
+   "id": "S31",
+   "at": {
+    "t": 91.9
+   },
+   "key": 55,
+   "note": "close: as pontes de hidrogênio ligando as cadeias",
+   "style": "lowpoly-noite",
+   "props": [
+    {
+     "kind": "bonds",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "scale": 1.1,
+     "len": 6,
+     "heat": 0
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      1.0,
+      1.6,
+      2.8
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 32
+    },
+    "to": {
+     "pos": [
+      0.4,
+      1.2999999999999998,
+      2.2
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 32
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Pontes fracas de hidrogênio",
+     "pos": "top",
+     "from": 8,
+     "dur": 80
+    },
+    {
+     "type": "photo",
+     "src": "cellulose",
+     "x": 50,
+     "y": 42,
+     "w": 76,
+     "in": 0.2,
+     "out": 3.5,
+     "frame": "paper"
+    }
+   ],
+   "transition": "fade"
+  },
+  {
+   "id": "S32",
+   "at": "a água desmancha",
+   "key": 60,
+   "note": "a água quebra as pontes",
+   "style": "lowpoly-noite",
+   "props": [
+    {
+     "kind": "bonds",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "scale": 1.1,
+     "len": 6,
+     "heat": 1
+    }
+   ],
+   "particles": {
+    "kind": "rain",
+    "count": 60,
+    "ay": 2.5,
+    "pos": [
+     0,
+     1.0,
+     0
+    ],
+    "color": "#b9d3ff"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      -3.2,
+      2.0,
+      4.8
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 36
+    },
+    "to": {
+     "pos": [
+      -2.0,
+      1.6,
+      3.8
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 36
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Água quebra as pontes",
+     "pos": "top",
+     "from": 8,
+     "dur": 63
+    }
+   ],
+   "transition": "whip"
+  },
+  {
+   "id": "S33",
+   "at": "Ao secar amassado",
+   "key": 58,
+   "note": "ao secar amassado, pontes se refazem no lugar errado",
+   "style": "lowpoly-noite",
+   "props": [
+    {
+     "kind": "bonds",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "scale": 1.1,
+     "len": 6,
+     "heat": 1,
+     "brokenOffset": 1,
+     "osc": {
+      "amp": [
+       0,
+       0,
+       0
+      ],
+      "period": 120,
+      "rotY": 6
+     }
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      2.4,
+      1.2,
+      4.4
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 34
+    },
+    "to": {
+     "pos": [
+      1.4,
+      1.2000000000000002,
+      3.4
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 34
+    }
+   },
+   "transition": "fade"
+  },
+  {
+   "id": "S34",
+   "at": "do jeito errado",
+   "key": 55,
+   "note": "vista de cima: cadeias amassadas",
+   "style": "lowpoly-noite",
+   "props": [
+    {
+     "kind": "bonds",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "scale": 1.1,
+     "len": 6,
+     "heat": 1,
+     "brokenOffset": 2
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      0.2,
+      3.0,
+      1.2
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 38
+    },
+    "to": {
+     "pos": [
+      0.1,
+      2.6,
+      0.9
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 38
+    }
+   },
+   "overlays": [
+    {
+     "type": "photo",
+     "src": "cellmodel",
+     "x": 50,
+     "y": 42,
+     "w": 76,
+     "in": 0.2,
+     "out": 2.0,
+     "frame": "paper"
+    }
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "S35",
+   "at": "devolve o calor",
+   "key": 60,
+   "note": "o ferro devolve calor e vapor às pontes",
+   "style": "lowpoly-noite",
+   "props": [
+    {
+     "kind": "bonds",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "scale": 1.1,
+     "len": 6,
+     "heat": 1
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0,
+      1.9,
+      0
+     ],
+     "scale": 3.0,
+     "rotY": 90,
+     "steam": true,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        2.6,
+        0
+       ]
+      },
+      {
+       "f": 60,
+       "pos": [
+        0,
+        1.75,
+        0
+       ],
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 30,
+    "ay": 2.0,
+    "pos": [
+     0,
+     1.0,
+     0
+    ],
+    "color": "#ffd9a8"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      -2.4,
+      1.4,
+      4.4
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 34
+    },
+    "to": {
+     "pos": [
+      -1.4,
+      1.4,
+      3.4
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 34
+    }
+   },
+   "overlays": [
+    {
+     "type": "stat",
+     "value": "calor + vapor",
+     "label": "reabrem as pontes",
+     "pos": "top",
+     "from": 10,
+     "dur": 95
+    }
+   ],
+   "transition": "fade"
+  },
+  {
+   "id": "S36",
+   "at": "peso da sola",
+   "key": 70,
+   "note": "o peso da sola pressiona as cadeias",
+   "style": "lowpoly-noite",
+   "props": [
+    {
+     "kind": "bonds",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "scale": 1.1,
+     "len": 6,
+     "heat": 1
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0,
+      1.55,
+      0
+     ],
+     "scale": 3.0,
+     "rotY": 90,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        1.75,
+        0
+       ]
+      },
+      {
+       "f": 45,
+       "pos": [
+        0,
+        1.32,
+        0
+       ],
+       "ease": "inOut"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      4.0,
+      1.25,
+      4.8
+     ],
+     "look": [
+      0,
+      1.15,
+      0
+     ],
+     "fov": 36
+    },
+    "to": {
+     "pos": [
+      2.8,
+      1.2999999999999998,
+      3.8
+     ],
+     "look": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 36
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Peso + calor = cadeias deitadas",
+     "pos": "top",
+     "from": 8,
+     "dur": 48
+    }
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "S37",
+   "at": {
+    "t": 109.83
+   },
+   "key": 58,
+   "note": "vista lateral: cadeias deitadas e alinhadas sob o ferro",
+   "style": "lowpoly-noite",
+   "props": [
+    {
+     "kind": "bonds",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "scale": 1.1,
+     "len": 6,
+     "heat": 0
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0,
+      1.32,
+      0
+     ],
+     "scale": 3.0,
+     "rotY": 90,
+     "osc": {
+      "amp": [
+       0.25,
+       0,
+       0
+      ],
+      "period": 80
+     }
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -4.0,
+      1.2,
+      4.4
+     ],
+     "look": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 36
+    },
+    "to": {
+     "pos": [
+      -2.8,
+      1.2,
+      3.6
+     ],
+     "look": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 36
+    }
+   },
+   "transition": "whip"
+  },
+  {
+   "id": "S38",
+   "at": "travam a roupa lisa",
+   "key": 55,
+   "note": "resultado: pontes travadas e tecido liso",
+   "style": "lowpoly-noite",
+   "props": [
+    {
+     "kind": "bonds",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "scale": 1.1,
+     "len": 6,
+     "heat": 0
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      2.0,
+      1.2,
+      3.6
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 34
+    },
+    "to": {
+     "pos": [
+      3.4,
+      2.2,
+      4.6
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 38
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Esfriou: travada lisa",
+     "pos": "bottom",
+     "from": 8,
+     "dur": 49
+    }
+   ],
+   "transition": "fade"
+  },
+  {
+   "id": "S39",
+   "at": {
+    "t": 115.6
+   },
+   "key": 60,
+   "note": "capítulo 4: antes do vapor, molhava-se a roupa à mão",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "pos": [
+      1.0,
+      0,
+      0.6
+     ],
+     "rotY": -60,
+     "poseKeys": [
+      {
+       "f": 0,
+       "pose": "kneel"
+      },
+      {
+       "f": 40,
+       "pose": "crouch",
+       "ease": "inOut"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "ironboard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "rotY": 90
+    },
+    {
+     "kind": "shirt",
+     "pos": [
+      -0.28,
+      0.81,
+      0
+     ],
+     "rotY": 90,
+     "crumple": 0.9
+    },
+    {
+     "kind": "barrel",
+     "pos": [
+      1.0,
+      0,
+      -0.1
+     ],
+     "scale": 1.0
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      2.4,
+      1.3,
+      3.2
+     ],
+     "look": [
+      0.2,
+      0.8,
+      0.2
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      1.8,
+      1.2,
+      2.6
+     ],
+     "look": [
+      0.2,
+      0.8,
+      0.2
+     ],
+     "fov": 40
+    }
+   },
+   "transition": "dip",
+   "particles": {
+    "kind": "rain",
+    "count": 16,
+    "ay": 1.0,
+    "pos": [
+     0.6,
+     0.95,
+     0.2
+    ],
+    "color": "#b9d3ff"
+   }
+  },
+  {
+   "id": "S40",
+   "at": "custou quarenta anos",
+   "key": 58,
+   "note": "quarenta anos passam: a lavadeira atravessa o quintal com o cesto, câmera em volta",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "clip": "carry",
+     "path": [
+      {
+       "f": 0,
+       "pos": [
+        -1.8,
+        0,
+        0.9
+       ]
+      },
+      {
+       "f": 60,
+       "pos": [
+        0.6,
+        0,
+        1.2
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "ironboard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "rotY": 90
+    },
+    {
+     "kind": "shirt",
+     "pos": [
+      -0.28,
+      0.81,
+      0
+     ],
+     "rotY": 90,
+     "crumple": 0.6
+    },
+    {
+     "kind": "eliron",
+     "pos": [
+      0.12,
+      0.81,
+      -0.02
+     ],
+     "scale": 1.5,
+     "rotY": 90
+    }
+   ],
+   "camera": {
+    "orbit": {
+     "center": [
+      0,
+      1.0,
+      0.3
+     ],
+     "radius": 3.4,
+     "height": 1.5,
+     "startDeg": 150,
+     "endDeg": 230
+    },
+    "fov": 40
+   },
+   "transition": "dissolve",
+   "transitionFrames": 18
+  },
+  {
+   "id": "S41",
+   "at": {
+    "t": 119.87
+   },
+   "key": 58,
+   "note": "uma novidade desce na bancada: o ferro a vapor (com foto de época)",
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": 90,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        1.9,
+        0
+       ],
+       "rotY": 0
+      },
+      {
+       "f": 40,
+       "pos": [
+        0,
+        0.8,
+        0
+       ],
+       "rotY": 90,
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -1.4,
+      1.0,
+      1.8
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 36
+    },
+    "to": {
+     "pos": [
+      -0.9,
+      1.1,
+      1.3
+     ],
+     "look": [
+      0,
+      0.95,
+      0
+     ],
+     "fov": 36
+    }
+   },
+   "overlays": [
+    {
+     "type": "photo",
+     "src": "passando",
+     "x": 50,
+     "y": 42,
+     "w": 48,
+     "in": 0.2,
+     "out": 3.1,
+     "frame": "paper"
+    }
+   ],
+   "transition": "dissolve"
+  },
+  {
+   "id": "S42",
+   "at": "Eldec",
+   "key": 70,
+   "note": "1926: Eldec lança o ferro a vapor",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      -1.5,
+      0,
+      0.9
+     ],
+     "rotY": 50,
+     "clip": "wave"
+    }
+   ],
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": 90,
+     "steam": true
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      2.0,
+      1.3,
+      3.0
+     ],
+     "look": [
+      -0.2,
+      1.0,
+      0
+     ],
+     "fov": 40
+    },
+    "to": {
+     "pos": [
+      1.4,
+      1.25,
+      2.4
+     ],
+     "look": [
+      -0.2,
+      1.0,
+      0
+     ],
+     "fov": 40
+    }
+   },
+   "overlays": [
+    {
+     "type": "stat",
+     "value": "1926",
+     "label": "1º ferro a vapor elétrico",
+     "pos": "bottom",
+     "from": 10,
+     "dur": 89
+    },
+    {
+     "type": "photo",
+     "src": "vapor",
+     "x": 50,
+     "y": 42,
+     "w": 72,
+     "in": 0.2,
+     "out": 3.3,
+     "frame": "paper"
+    }
+   ],
+   "transition": "flash"
+  },
+  {
+   "id": "S43",
+   "at": "Vendeu pouco",
+   "key": 50,
+   "note": "vendeu pouco: a lavadeira desconfia do ferro novo",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "pos": [
+      1.2,
+      0,
+      0.8
+     ],
+     "rotY": -140,
+     "poseKeys": [
+      {
+       "f": 0,
+       "pose": "idle"
+      },
+      {
+       "f": 30,
+       "pose": "slump",
+       "ease": "inOut"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": 90
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      -1.7,
+      1.3,
+      2.8
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 38
+    },
+    "to": {
+     "pos": [
+      -1.1,
+      1.2,
+      2.2
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 38
+    }
+   },
+   "transition": "cut"
+  },
+  {
+   "id": "S44",
+   "at": "Max Skolnik",
+   "key": 62,
+   "note": "Max Skolnik: o explorador aponta o ferro a vapor da patente",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      -1.2,
+      0,
+      0.5
+     ],
+     "rotY": 60,
+     "poseKeys": [
+      {
+       "f": 0,
+       "pose": "amazed"
+      },
+      {
+       "f": 20,
+       "pose": "point2",
+       "ease": "back"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.0,
+     "rotY": 90,
+     "steam": true
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 18,
+    "ay": 1.5,
+    "pos": [
+     0,
+     0.9,
+     0
+    ],
+    "color": "#f2f8ff"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      1.2,
+      0.7,
+      2.4
+     ],
+     "look": [
+      -0.4,
+      1.1,
+      0
+     ],
+     "fov": 38
+    },
+    "to": {
+     "pos": [
+      0.9,
+      0.75,
+      2.0
+     ],
+     "look": [
+      -0.4,
+      1.1,
+      0
+     ],
+     "fov": 38
+    }
+   },
+   "overlays": [
+    {
+     "type": "stat",
+     "value": "1934",
+     "label": "patente de Max Skolnik",
+     "pos": "bottom",
+     "from": 10,
+     "dur": 47
+    }
+   ],
+   "transition": "whip"
+  },
+  {
+   "id": "S45",
+   "at": {
+    "t": 130.5
+   },
+   "key": 62,
+   "note": "o ferro a vapor em uso: close na sola e no vapor",
+   "props": [
+    {
+     "kind": "ironboard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "rotY": 90
+    },
+    {
+     "kind": "shirt",
+     "pos": [
+      -0.28,
+      0.81,
+      0
+     ],
+     "rotY": 90,
+     "crumple": 0.4,
+     "keys": [
+      {
+       "f": 0,
+       "crumple": 0.5
+      },
+      {
+       "f": 100,
+       "crumple": 0.0
+      }
+     ]
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0.12,
+      0.81,
+      -0.02
+     ],
+     "scale": 1.6,
+     "rotY": 90,
+     "steam": true,
+     "osc": {
+      "amp": [
+       0,
+       0,
+       0.06
+      ],
+      "period": 30
+     }
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 24,
+    "ay": 1.5,
+    "pos": [
+     0.1,
+     0.9,
+     0
+    ],
+    "color": "#f2f8ff"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      0.8,
+      1.1,
+      1.0
+     ],
+     "look": [
+      0.1,
+      0.9,
+      0
+     ],
+     "fov": 33
+    },
+    "to": {
+     "pos": [
+      0.55,
+      1.2,
+      0.75
+     ],
+     "look": [
+      0.1,
+      0.92,
+      0
+     ],
+     "fov": 33
+    }
+   },
+   "transition": "fade"
+  },
+  {
+   "id": "S46",
+   "at": "Steam-O-Matic",
+   "key": 60,
+   "note": "1938: o Steam-O-Matic vira o ferro popular — fileira de ferros soltando vapor",
+   "actors": [
+    {
+     "char": "explorador",
+     "pos": [
+      1.6,
+      0,
+      1.0
+     ],
+     "rotY": 230,
+     "clip": "cheer",
+     "seed": 2
+    }
+   ],
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      -1.2,
+      0,
+      -0.3
+     ],
+     "scale": 1.2
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      -1.2,
+      0.6,
+      -0.3
+     ],
+     "scale": 1.6,
+     "rotY": 74,
+     "steam": true,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.2,
+        1.5,
+        -0.3
+       ]
+      },
+      {
+       "f": 12,
+       "pos": [
+        -1.2,
+        1.5,
+        -0.3
+       ]
+      },
+      {
+       "f": 30,
+       "pos": [
+        -1.2,
+        0.6,
+        -0.3
+       ],
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "kind": "crate",
+     "pos": [
+      -0.6,
+      0,
+      -0.3
+     ],
+     "scale": 1.2
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      -0.6,
+      0.6,
+      -0.3
+     ],
+     "scale": 1.6,
+     "rotY": 82,
+     "steam": true,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.6,
+        1.65,
+        -0.3
+       ]
+      },
+      {
+       "f": 19,
+       "pos": [
+        -0.6,
+        1.65,
+        -0.3
+       ]
+      },
+      {
+       "f": 37,
+       "pos": [
+        -0.6,
+        0.6,
+        -0.3
+       ],
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "kind": "crate",
+     "pos": [
+      0.0,
+      0,
+      -0.3
+     ],
+     "scale": 1.2
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0.0,
+      0.6,
+      -0.3
+     ],
+     "scale": 1.6,
+     "rotY": 90,
+     "steam": true,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.0,
+        1.8,
+        -0.3
+       ]
+      },
+      {
+       "f": 26,
+       "pos": [
+        0.0,
+        1.8,
+        -0.3
+       ]
+      },
+      {
+       "f": 44,
+       "pos": [
+        0.0,
+        0.6,
+        -0.3
+       ],
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "kind": "crate",
+     "pos": [
+      0.6,
+      0,
+      -0.3
+     ],
+     "scale": 1.2
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0.6,
+      0.6,
+      -0.3
+     ],
+     "scale": 1.6,
+     "rotY": 98,
+     "steam": true,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.6,
+        1.95,
+        -0.3
+       ]
+      },
+      {
+       "f": 33,
+       "pos": [
+        0.6,
+        1.95,
+        -0.3
+       ]
+      },
+      {
+       "f": 51,
+       "pos": [
+        0.6,
+        0.6,
+        -0.3
+       ],
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "kind": "crate",
+     "pos": [
+      1.2,
+      0,
+      -0.3
+     ],
+     "scale": 1.2
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      1.2,
+      0.6,
+      -0.3
+     ],
+     "scale": 1.6,
+     "rotY": 106,
+     "steam": true,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.2,
+        2.1,
+        -0.3
+       ]
+      },
+      {
+       "f": 40,
+       "pos": [
+        1.2,
+        2.1,
+        -0.3
+       ]
+      },
+      {
+       "f": 58,
+       "pos": [
+        1.2,
+        0.6,
+        -0.3
+       ],
+       "ease": "out"
+      }
+     ]
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 30,
+    "ay": 1.4,
+    "pos": [
+     0,
+     0.8,
+     -0.3
+    ],
+    "color": "#f2f8ff"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      -1.6,
+      1.3,
+      2.6
+     ],
+     "look": [
+      0.2,
+      0.75,
+      -0.3
+     ],
+     "fov": 42
+    },
+    "to": {
+     "pos": [
+      0.4,
+      1.2,
+      2.4
+     ],
+     "look": [
+      0.2,
+      0.75,
+      -0.3
+     ],
+     "fov": 42
+    }
+   },
+   "overlays": [
+    {
+     "type": "stat",
+     "value": "1938",
+     "label": "Steam-O-Matic populariza",
+     "pos": "bottom",
+     "from": 10,
+     "dur": 54
+    }
+   ],
+   "transition": "whip"
+  },
+  {
+   "id": "S47",
+   "at": "desce da caixa",
+   "key": 65,
+   "note": "jatos de vapor pela sola: close baixo",
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.4,
+     "rotY": 90,
+     "steam": true
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 30,
+    "ay": 1.2,
+    "pos": [
+     0,
+     0.9,
+     0
+    ],
+    "color": "#ffffff"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      0.6,
+      0.95,
+      0.9
+     ],
+     "look": [
+      0,
+      0.95,
+      0
+     ],
+     "fov": 32
+    },
+    "to": {
+     "pos": [
+      0.4,
+      1.05,
+      0.7
+     ],
+     "look": [
+      0,
+      0.98,
+      0
+     ],
+     "fov": 32
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "Vapor pelos furos da sola",
+     "pos": "bottom",
+     "from": 8,
+     "dur": 80
+    },
+    {
+     "type": "photo",
+     "src": "philips",
+     "x": 50,
+     "y": 42,
+     "w": 72,
+     "in": 0.2,
+     "out": 4.7,
+     "frame": "paper"
+    }
+   ],
+   "transition": "zoom"
+  },
+  {
+   "id": "S48",
+   "at": "pelos furos da sola",
+   "key": 57,
+   "note": "visto de cima: o vapor sai pelos furos",
+   "props": [
+    {
+     "kind": "crate",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.6
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0,
+      0.8,
+      0
+     ],
+     "scale": 2.4,
+     "rotY": 90,
+     "steam": true,
+     "osc": {
+      "amp": [
+       0,
+       0,
+       0
+      ],
+      "period": 70,
+      "rotY": 10
+     }
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 30,
+    "ay": 1.2,
+    "pos": [
+     0,
+     0.9,
+     0
+    ],
+    "color": "#ffffff"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      0.1,
+      2.2,
+      0.7
+     ],
+     "look": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 36
+    },
+    "to": {
+     "pos": [
+      0.1,
+      1.9,
+      0.5
+     ],
+     "look": [
+      0,
+      0.9,
+      0
+     ],
+     "fov": 36
+    }
+   },
+   "transition": "cut"
+  },
+  {
+   "id": "S49",
+   "at": "grude sua camisa",
+   "key": 72,
+   "note": "fecho: de manhã, a lavadeira passa a camisa com vapor",
+   "actors": [
+    {
+     "char": "lavadeira",
+     "pos": [
+      0,
+      0,
+      -0.62
+     ],
+     "rotY": 0,
+     "clip": "iron"
+    }
+   ],
+   "props": [
+    {
+     "kind": "ironboard",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "scale": 1.0,
+     "rotY": 90
+    },
+    {
+     "kind": "shirt",
+     "pos": [
+      -0.28,
+      0.81,
+      0
+     ],
+     "rotY": 90,
+     "crumple": 0.6,
+     "keys": [
+      {
+       "f": 0,
+       "crumple": 0.6
+      },
+      {
+       "f": 55,
+       "crumple": 0.0
+      }
+     ]
+    },
+    {
+     "kind": "steamiron",
+     "pos": [
+      0.12,
+      0.81,
+      -0.02
+     ],
+     "scale": 1.6,
+     "rotY": 90,
+     "steam": true,
+     "osc": {
+      "amp": [
+       0.0,
+       0,
+       0.05
+      ],
+      "period": 24,
+      "phase": 0
+     }
+    }
+   ],
+   "particles": {
+    "kind": "embers",
+    "count": 22,
+    "ay": 1.5,
+    "pos": [
+     0.1,
+     0.95,
+     -0.02
+    ],
+    "color": "#f2f8ff"
+   },
+   "camera": {
+    "from": {
+     "pos": [
+      1.4,
+      1.2,
+      2.6
+     ],
+     "look": [
+      0,
+      1.0,
+      -0.2
+     ],
+     "fov": 38
+    },
+    "to": {
+     "pos": [
+      0.9,
+      1.1,
+      2.1
+     ],
+     "look": [
+      0,
+      1.0,
+      -0.2
+     ],
+     "fov": 38
+    }
+   },
+   "overlays": [
+    {
+     "type": "photo",
+     "src": "camisa",
+     "x": 50,
+     "y": 42,
+     "w": 48,
+     "in": 0.2,
+     "out": 1.9,
+     "frame": "paper"
+    }
+   ],
+   "transition": "dissolve"
+  },
+  {
+   "id": "S50",
+   "at": {
+    "t": 145.47
+   },
+   "key": 62,
+   "note": "loop do gancho: as cadeias em close, implorando para deitar",
+   "style": "lowpoly-noite",
+   "props": [
+    {
+     "kind": "bonds",
+     "pos": [
+      0,
+      1.0,
+      0
+     ],
+     "scale": 1.1,
+     "len": 6,
+     "heat": 1,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0,
+        1.0,
+        0
+       ]
+      },
+      {
+       "f": 110,
+       "pos": [
+        0,
+        1.0,
+        0
+       ]
+      }
+     ],
+     "osc": {
+      "amp": [
+       0,
+       0.04,
+       0
+      ],
+      "period": 40
+     }
+    }
+   ],
+   "camera": {
+    "from": {
+     "pos": [
+      3.6,
+      1.4,
+      5.2
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 36
+    },
+    "to": {
+     "pos": [
+      1.2,
+      1.2,
+      2.6
+     ],
+     "look": [
+      0,
+      1.0,
+      0
+     ],
+     "fov": 36
+    }
+   },
+   "transition": "dip"
+  }
+ ],
+ "look": "jornal-sepia",
+ "assets": [
+  {
+   "id": "sadirons",
+   "file": "File:Mrs Potts sad irons, ca 1899.jpg"
+  },
+  {
+   "id": "kenrick",
+   "file": "File:Iron, flat (AM 66287-2).jpg"
+  },
+  {
+   "id": "brasa",
+   "file": "File:Antique brass charcoal iron.JPG"
+  },
+  {
+   "id": "philips",
+   "file": "File:Philips steam iron model HD 1256 A.jpg"
+  },
+  {
+   "id": "vapor",
+   "file": "File:Electric steam iron.jpg"
+  },
+  {
+   "id": "ge1",
+   "file": "File:Iron, electric (AM 1999.67.2-1).jpg"
+  },
+  {
+   "id": "ge2",
+   "file": "File:Iron, electric (AM 1999.67.2-2).jpg"
+  },
+  {
+   "id": "ge3",
+   "file": "File:Iron, electric (AM 1999.67.2-3).jpg"
+  },
+  {
+   "id": "cellulose",
+   "file": "File:Cellulose structure.png"
+  },
+  {
+   "id": "cellmodel",
+   "file": "File:Cellulose spacefilling model.jpg"
+  },
+  {
+   "id": "algodao",
+   "file": "File:COTTON open boll bloom (48948371196).jpg"
+  },
+  {
+   "id": "passando",
+   "file": "File:Ironing (cropped).jpg"
+  },
+  {
+   "id": "camisa",
+   "file": "File:Ironing a shirt.jpg"
+  },
+  {
+   "id": "trama",
+   "file": "File:Köperbindung Fischgrat.jpeg"
+  },
+  {
+   "id": "potts2",
+   "file": "File:Blockeisen mit ausklinkbarem Holzgriff.jpg"
+  },
+  {
+   "id": "hotpoint",
+   "file": "File:Hotpoint - electrical christmas gifts, 1920.jpg"
+  },
+  {
+   "id": "renfrew",
+   "file": "File:Iron, electric (AM 650822-1).jpg"
+  },
+  {
+   "id": "benin",
+   "file": "File:Still Life with Antique Iron on Street - Abomey - Benin.jpg"
+  }
+ ],
+ "transition": "fade"
+}

@@ -2,7 +2,7 @@ import React, { useContext, useMemo } from "react";
 import { buildFlora, FLORA_KINDS, mergeParts } from "./flora";
 import { Mat, Part } from "./geo";
 import { PaletteCtx, StyleCtx } from "./context";
-import { resolveColor, deg } from "./util";
+import { resolveColor, deg, ease } from "./util";
 import { Weather, WEATHER_KINDS } from "./weather";
 
 export type PropSpec = {
@@ -13,7 +13,42 @@ export type PropSpec = {
 };
 
 /** Gerador procedural de props low-poly. Cada kind monta peças simples (caixas, cones, icosaedros de detalhe 0). */
-export const Prop: React.FC<{ spec: PropSpec; frame: number; seed?: number }> = ({ spec, frame, seed = 0 }) => {
+/** Movimento de prop: `keys: [{f, pos?, rotY?, scale?, ease?}]` (trajeto por keyframes) e
+ *  Nos keys, `crumple` (camisa) também interpola: a roupa vai ficando lisa.
+ *  `osc: {amp:[x,y,z], period, phase?, rotY?, from?, to?}` (vaivém periódico, ex.: o ferro deslizando no compasso do clip "iron"). */
+const animate = (spec: PropSpec, frame: number): PropSpec => {
+  if (!spec.keys?.length && !spec.osc) return spec;
+  let pos = (spec.pos ?? [0, 0, 0]) as number[], rotY = spec.rotY ?? 0, scale: any = spec.scale ?? 1, crumple = spec.crumple;
+  const K = spec.keys as any[] | undefined;
+  if (K?.length) {
+    const ks = [...K].sort((a, b) => a.f - b.f);
+    const at = (k: any) => ({ pos: k.pos ?? pos, rotY: k.rotY ?? rotY, scale: k.scale ?? scale, crumple: k.crumple ?? crumple });
+    if (frame <= ks[0].f) ({ pos, rotY, scale, crumple } = at(ks[0]));
+    else if (frame >= ks[ks.length - 1].f) ({ pos, rotY, scale, crumple } = at(ks[ks.length - 1]));
+    else {
+      const i = ks.findIndex((k, n) => n < ks.length - 1 && frame >= k.f && frame < ks[n + 1].f);
+      const a = at(ks[i]), b = at(ks[i + 1]);
+      const u = ease(ks[i + 1].ease ?? "inOut", (frame - ks[i].f) / Math.max(1, ks[i + 1].f - ks[i].f));
+      pos = a.pos.map((x: number, j: number) => x + (b.pos[j] - x) * u);
+      rotY = a.rotY + (b.rotY - a.rotY) * u;
+      scale = typeof a.scale === "number" && typeof b.scale === "number" ? a.scale + (b.scale - a.scale) * u : b.scale;
+      if (a.crumple != null && b.crumple != null) crumple = a.crumple + (b.crumple - a.crumple) * u;
+    }
+  }
+  const o = spec.osc;
+  if (o) {
+    // Janela opcional [from, to] (frames) com entrada/saída suave de 8 frames.
+    const env = Math.min(1, Math.max(0, (frame - (o.from ?? -1e9)) / 8), Math.max(0, ((o.to ?? 1e9) - frame) / 8));
+    const w = env * Math.sin(((frame + (o.phase ?? 0)) / Math.max(1, o.period ?? 24)) * Math.PI * 2);
+    const amp = o.amp ?? [0, 0, 0];
+    pos = pos.map((x: number, j: number) => x + (amp[j] ?? 0) * w);
+    rotY += (o.rotY ?? 0) * w;
+  }
+  return { ...spec, pos, rotY, scale, crumple };
+};
+
+export const Prop: React.FC<{ spec: PropSpec; frame: number; seed?: number }> = ({ spec: rawSpec, frame, seed = 0 }) => {
+  const spec = animate(rawSpec, frame);
   const pal = useContext(PaletteCtx);
   const style = useContext(StyleCtx);
   const isFlora = FLORA_KINDS.has(spec.kind);
@@ -121,6 +156,127 @@ export const Prop: React.FC<{ spec: PropSpec; frame: number; seed?: number }> = 
         ));
       };
       body = <group>{[0, 1, 2, 3, 4, 5, 6].map(strip)}</group>; break;
+    }
+    case "flatiron": {
+      // Sad iron: bloco de ferro fundido com cabo de madeira solta; origem na sola (y = 0).
+      const metal = col(0, "#5c6168"), metalHi = col(1, "#878e96"), wood = col(2, "#6e4a2a");
+      const back = spec.rotBack !== undefined ? spec.rotBack : -10; // degrau de trás, como os antigos
+      body = (<group>
+        {P({ geo: "box", size: [.16, .035, .3], pos: [0, .017, 0], rot: [back, 0, 0], color: metal }, metal)}
+        {P({ geo: "loft", sides: 5, sq: .8, rings: [[.03, .06, .12], [.07, .085, .13], [.12, .08, .11], [.15, .04, .05]], color: metalHi }, metalHi)}
+        {P({ geo: "box", size: [.018, .1, .03], pos: [0, .19, -.06], color: wood, tex: "planks" }, wood)}
+        {P({ geo: "box", size: [.11, .024, .032], pos: [0, .245, -.045], rot: [12, 0, 0], color: wood, tex: "planks" }, wood)}
+      </group>); break;
+    }
+    case "ironboard": {
+      // Prancha de ferro: tábua estreita sobre pernas com travessas; origem no chão.
+      const woodC = col(0, "#8a6b42"), padC = col(1, "#e8e0cc"), legC = col(2, "#4a5a70");
+      const leg = (sx: number, sz: number, i: number) => P({ geo: "cyl", size: [.03, .034, .78, 5], pos: [sx * .17, .39, sz * .5], rot: [sz * 6, 0, sx * 4], color: legC }, legC);
+      body = (<group>
+        {P({ geo: "box", size: [.44, .05, 1.3], pos: [0, .76, 0], color: woodC, tex: "planks" }, woodC)}
+        {P({ geo: "box", size: [.4, .03, 1.12], pos: [0, .79, 0], color: padC, tex: "cloth" }, padC)}
+        {leg(-1, -1, 0)}{leg(1, -1, 1)}{leg(-1, 1, 2)}{leg(1, 1, 3)}
+        {P({ geo: "box", size: [.3, .04, .06], pos: [0, .1, -.36], color: legC }, legC)}
+        {P({ geo: "box", size: [.3, .04, .06], pos: [0, .1, .36], color: legC }, legC)}
+      </group>); break;
+    }
+    case "steamiron": {
+      // Ferro elétrico moderno: caixa de alumínio com cabo e mostrador; origem na sola. steam desenha jatos brancos.
+      const baseC = col(0, "#c9ccd0"), accC = col(1, "#2266cc"), darkC = col(2, "#2a2f36");
+      const jets = spec.steam ? [0, 1, 2].map((i) => {
+        const rise = 0.35 + 0.2 * (((frame * 2 + i * 40) % 100) / 100);
+        return (
+          <mesh key={i} position={[-.05 + i * .05, .06 + rise * .45, 0]} scale={[.025, .001 + rise * .09, .025]}>
+            <coneGeometry args={[1, 1, 5]} /><Mat color="#f2f8ff" />
+          </mesh>
+        );
+      }) : null;
+      body = (<group>
+        {P({ geo: "box", size: [.16, .026, .27], pos: [0, .013, 0], color: baseC }, baseC)}
+        {P({ geo: "box", size: [.13, .06, .2], pos: [0, .055, .01], color: accC }, accC)}
+        {P({ geo: "box", size: [.035, .14, .03], pos: [0, .13, -.1], rot: [-16, 0, 0], color: darkC }, darkC)}
+        {P({ geo: "box", size: [.09, .026, .05], pos: [0, .19, -.015], rot: [-16, 0, 0], color: darkC }, darkC)}
+        {P({ geo: "cyl", size: [.025, .025, .03, 6], pos: [.05, .05, .09], rot: [90, 0, 0], color: "#e8b13a" }, "#e8b13a")}
+        {jets}
+      </group>); break;
+    }
+    case "eliron": {
+      // Ferro elétrico antigo (1882-1920): corpo maciço de ferro, cabo de madeira; cord = cordão preto; base = base aquecida (sem cordão).
+      const metal = col(0, "#4f555c"), hi = col(1, "#7b838c"), wood = col(2, "#6e4a2a");
+      // Cordão: polilinha de segmentos que sai da traseira do ferro, corre rente à superfície e cai até o chão (drop/fall em unidades locais).
+      const cd = spec.drop ?? 0.19, cf = spec.fall ?? 0.4;
+      const pts: [number, number][] = [[.07, -.15], [.04, -.2], [.015, -.27], [.015, -cd], [-.02, -cd - .03], [-cf + .03, -cd - .04], [-cf + .012, -cd - .12], [-cf + .012, -cd - .4]];
+      const cord = spec.cord ? pts.slice(0, -1).map(([y0, z0], i) => {
+        const [y1, z1] = pts[i + 1], dy = y1 - y0, dz = z1 - z0, len = Math.hypot(dy, dz);
+        const ang = Math.atan2(-dy, dz) * 180 / Math.PI; // rotação em x que leva o eixo z até o segmento
+        return <React.Fragment key={i}>{P({ geo: "box", size: [.022, .022, len + .012], pos: [0, (y0 + y1) / 2, (z0 + z1) / 2], rot: [ang, 0, 0], color: "#1c1c1c" }, "#1c1c1c")}</React.Fragment>;
+      }) : null;
+      const base = spec.base ? (<>
+        {P({ geo: "box", size: [.26, .03, .42], pos: [0, -.0, 0], color: "#2b2b2f" }, "#2b2b2f")}
+        <mesh position={[0, .018, .17]} scale={[.18, .01, .05]}><boxGeometry /><Mat color="#ff6a3a" emissive /></mesh>
+      </>) : null;
+      const y0 = spec.base ? .03 : 0;
+      body = (<group>
+        {base}
+        <group position={[0, y0, 0]}>
+          {P({ geo: "box", size: [.17, .03, .3], pos: [0, .015, 0], color: hi }, hi)}
+          {P({ geo: "box", size: [.15, .08, .24], pos: [0, .07, -.02], color: metal }, metal)}
+          {P({ geo: "box", size: [.1, .06, .1], pos: [0, .045, .16], rot: [0, 0, 0], color: metal }, metal)}
+          {P({ geo: "box", size: [.13, .02, .2], pos: [0, .12, -.02], color: hi }, hi)}
+          {P({ geo: "box", size: [.022, .12, .022], pos: [0, .18, -.11], color: wood, tex: "planks" }, wood)}
+          {P({ geo: "box", size: [.022, .12, .022], pos: [0, .18, .07], color: wood, tex: "planks" }, wood)}
+          {P({ geo: "box", size: [.04, .035, .24], pos: [0, .25, -.02], color: wood, tex: "planks" }, wood)}
+          {cord}
+        </group>
+      </group>);
+      break;
+    }
+    case "shirt": {
+      // Camisa/pano sobre a prancha: crumple = quantidade de amassados (0 = lisa); origem na superfície.
+      const cl = col(0, "#e9eef7"), sh = col(1, "#bcc7dc");
+      const bumps = Array.from({ length: Math.round((spec.crumple ?? 0) * 9) }, (_, i) => {
+        const a = Math.sin(i * 12.9) * .5, b = Math.cos(i * 7.7) * .5;
+        return P({ geo: "box", size: [.07, .05 + (i % 3) * .015, .06], pos: [a * .32, .04, b * .8], rot: [i * 25, i * 40, i * 15], color: sh }, sh);
+      });
+      body = (<group>
+        {P({ geo: "box", size: [.36, .012, .8], pos: [0, .008, 0], color: cl }, cl)}
+        {P({ geo: "box", size: [.12, .014, .24], pos: [.0, .01, -.4], color: sh }, sh)}
+        {bumps}
+      </group>); break;
+    }
+    case "stove": {
+      // Fogão a lenha do séc. XIX: caixa escura com porta, pé e chaminé; origem no chão.
+      const ironC = col(0, "#3a3f46"), pipeC = col(1, "#4a4f56"), emberC = col(2, "#ff8a3d");
+      body = (<group>
+        {P({ geo: "box", size: [.7, .5, .5], pos: [0, .32, 0], color: ironC }, ironC)}
+        {P({ geo: "box", size: [.78, .06, .58], pos: [0, .585, 0], color: pipeC }, pipeC)}
+        {P({ geo: "box", size: [.34, .24, .02], pos: [0, .3, .26], color: "#24282e" }, "#24282e")}
+        {P({ geo: "cyl", size: [.09, .09, .5, 6], pos: [.16, .85, -.05], color: pipeC }, pipeC)}
+        <mesh position={[0, .3, .272]} scale={[.2, .12, 1]}><icosahedronGeometry args={[1, 0]} /><Mat color={emberC} emissive /></mesh>
+        {P({ geo: "box", size: [.6, .04, .4], pos: [0, .1, 0], color: "#2a2530" }, "#2a2530")}
+      </group>); break;
+    }
+    case "bonds": {
+      // Cadeias de celulose (duas fileiras de nós) com pontes de hidrogênio cruzadas.
+      // heat: 0 = pontes intactas; 1 = pontes abertas (vermelhas e separadas). len: nós de cada cadeia.
+      const beadC = col(0, "#5f9be0"), barC = col(1, "#ffa040"), hotC = col(2, "#ff5d4d");
+      const n = spec.len ?? 6; const pitch = .34, half = ((n - 1) * pitch) / 2;
+      const jig = (i: number) => Math.sin(frame * 0.24 + i * 1.9) * (spec.heat ? 0.04 : 0.014);
+      const nodes = [];
+      for (let i = 0; i < n; i++) {
+        nodes.push(P({ geo: "box", size: [.17, .17, .17], pos: [i * pitch - half, 0, -.13], color: beadC }, beadC));
+        nodes.push(P({ geo: "box", size: [.17, .17, .17], pos: [i * pitch - half, 0, .13], color: beadC }, beadC));
+      }
+      for (let i = 0; i < n - 1; i++) {
+        const broken = !!spec.heat && (i + (spec.brokenOffset ?? 0)) % 3 === 1;
+        if (broken) {
+          nodes.push(P({ geo: "box", size: [.07, .07, .1], pos: [i * pitch + pitch / 2 - half, .02 + jig(i), -.08], rot: [18, 0, 12], color: hotC, emissive: true }, hotC));
+          nodes.push(P({ geo: "box", size: [.07, .07, .1], pos: [i * pitch + pitch / 2 - half, -.02 - jig(i), .08], rot: [-18, 0, -12], color: hotC, emissive: true }, hotC));
+        } else {
+          nodes.push(P({ geo: "box", size: [.06, .06, .26], pos: [i * pitch + pitch / 2 - half, jig(i), 0], color: barC, emissive: !!spec.heat }, barC));
+        }
+      }
+      body = <group>{nodes}</group>; break;
     }
     default:
       body = P({ geo: "box", size: [0.4, 0.4, 0.4], pos: [0, 0.2, 0] }, "#ff00ff");

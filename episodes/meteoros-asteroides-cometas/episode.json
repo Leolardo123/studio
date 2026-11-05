@@ -1293,5 +1293,13 @@
     }
    ]
   }
- ]
+ ],
+ "thumbnail": {
+  "text": "ESTRELA CADENTE|É *PEDRINHA*",
+  "badge": {
+   "value": "5.360 kg",
+   "label": "meteorito Bendegó"
+  },
+  "fromShot": "S1"
+ }
 }

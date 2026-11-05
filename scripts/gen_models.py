@@ -34,6 +34,11 @@ def body(o):
         add("torso", geo="box", size=[.33, .05, .24], pos=[0, 0.0, 0], color=o["belt"])
     if o.get("sash"):
         add("hips", geo="loft", sides=8, sq=.8, tex="cloth", color=o["sash"], rings=[[-.3, .25, .2], [-.1, .225, .175], [.08, .178, .132]])
+    if o.get("skirt"):
+        add("hips", geo="loft", sides=8, sq=.85, tex="cloth", color=o.get("skirtc") or top, rings=[[-.87, .22, .155], [-.6, .26, .185], [-.3, .29, .26], [-.02, .26, .22]])
+    if o.get("apron"):
+        add("hips", geo="box", size=[.3, .52, .025], pos=[0, -.53, .185], color=o.get("apronc") or "#e8e0cc", tex="cloth")
+        add("torso", geo="box", size=[.26, .26, .02], pos=[0, .16, .145], color=o.get("apronc") or "#e8e0cc", tex="cloth")
     if o.get("collar"):
         add("torso", geo="loft", sides=6, color=o["collar"], rings=[[.5, .12, .09], [.57, .1, .085]])
     add("torso", geo="loft", sides=6, tex="skin", color="$skin", rings=[[.5, .055, .055], [.6, .05, .05]])
@@ -50,6 +55,8 @@ def body(o):
     hair = o.get("hair")
     if hair:
         add("head", geo="loft", sides=7, sq=.9, color=hair, rings=[[.1, .12, .125, 0, -.03], [.2, .125, .135, 0, -.012], [.255, .092, .108, 0, -.008], [.295, .03, .04, 0, -.012]])
+    if o.get("bun"):
+        add("head", geo="ico", size=[.085, 0], pos=[0, .18, -.085], color=hair or "#2a1c12")
     if o.get("beard"):
         add("head", geo="loft", sides=6, color=o["beard"], rings=[[-.07, .03, .03, 0, .06], [.0, .085, .085, 0, .045], [.07, .105, .105, 0, .03]])
     hat = o.get("hat")
@@ -89,12 +96,18 @@ def body(o):
         add("handR", geo="box", size=[.032, .012, .76], pos=[0, -.08, .48], color="#d4d8de")
     if o.get("armor"):
         add("torso", geo="loft", sides=8, sq=.8, color="#8f96a0", rings=[[.03, .178, .13], [.3, .215, .146, 0, .012], [.46, .226, .136]])
+    if o.get("prop") == "iron":
+        add("handR", geo="box", size=[.15, .028, .3], pos=[-.02, -.11, .06], rot=[6, 0, 0], color=IRON_BASE)
+        add("handR", geo="loft", sides=5, sq=.8, rings=[[.02, .055, .1], [.06, .075, .115], [.1, .085, .11], [.13, .05, .06]], pos=[-.02, -.08, .06], color=IRON_TOP)
+        add("handR", geo="box", size=[.016, .09, .03], pos=[-.02, .0, .02], rot=[14, 0, 0], color="#3a2a1c")
+        add("handR", geo="box", size=[.1, .022, .032], pos=[-.02, .045, .005], rot=[6, 0, 0], color="#6e4a2a", tex="planks")
     return P
 
 
 # fase da perna: (coxa, canela, pé). Índice 0 = contato do calcanhar.
 WALK_LEG = [(-27, 5, 14), (-19, 24, -6), (-3, 9, -3), (13, 6, -9), (25, 20, -20), (18, 50, -10), (-14, 64, 9), (-31, 26, 12)]
 RUN_LEG = [(-40, 18, 10), (-24, 40, -8), (0, 22, -4), (24, 14, -18), (42, 30, -28), (30, 88, -12), (-16, 104, 8), (-46, 54, 12)]
+IRON_BASE, IRON_TOP = "#5c6168", "#787e86"
 
 
 def cycle(leg, lift, armk, fore, lean, twist):
@@ -155,6 +168,13 @@ def humanpose():
     b["cheer_b"] = {**b["cheer_a"], "armL": [-150, 0, -34], "armR": [-150, 0, 34], "@hips": [0, .025, 0], "legL": [-2, 0, 0], "shinL": [3, 0, 0], "legR": [-2, 0, 0], "shinR": [3, 0, 0]}
     b["carry_a"] = {**b["walk_0"], "armL": [-44, 0, -6], "armR": [-44, 0, 6], "foreL": [-62, 0, 14], "foreR": [-62, 0, -14], "torso": [-4, 0, 0]}
     b["carry_b"] = {**b["walk_4"], "armL": [-44, 0, -6], "armR": [-44, 0, 6], "foreL": [-62, 0, 14], "foreR": [-62, 0, -14], "torso": [-4, 0, 0]}
+    # passar roupa: braço que segura o ferro empurra e recolhe, tronco acompanha
+    b["iron_a"] = S(armR=[-38, 0, 20], foreR=[-10, 0, 0],
+                    **{"@armR": [0, 0, .1]}, torso=[10, 0, 4], head=[10, 14, 0],
+                    armL=[16, 0, -14], legL=[-14, 0, 0], shinL=[10, 0, 0], legR=[6, 0, 0], shinR=[4, 0, 0], **{"@hips": [0, -.04, 0]})
+    b["iron_b"] = S(armR=[-46, 0, 8], foreR=[-4, 0, 0],
+                    **{"@armR": [0, 0, .18]}, torso=[20, 0, -2], head=[12, 6, 0],
+                    armL=[16, 0, -14], legL=[-16, 0, 0], shinL=[12, 0, 0], footL=[-8, 0, 0], legR=[4, 0, 0], shinR=[2, 0, 0], **{"@hips": [0, -.07, .06]})
     b["slump"] = S(torso=[18, 0, 4], head=[30, 0, 6], armL=[10, 0, -2], armR=[8, 0, 2], foreL=[-6, 0, 0], foreR=[-6, 0, 0], legL=[-4, 0, 0], shinL=[10, 0, 0], legR=[-2, 0, 0], shinR=[10, 0, 0], **{"@hips": [0, -.03, 0]})
     return b
 
@@ -173,6 +193,7 @@ def clips():
         "cheer": loop("cheer_a", "cheer_b", step=10),
         "carry": loop("carry_a", "carry_b", step=16),
         "point": loop("point", "point2", step=30),
+        "iron": loop("iron_a", "iron_b", step=12),
         "collapse": {"loop": 0, "keys": [{"f": 0, "pose": "hit", "ease": "out"}, {"f": 12, "pose": "kneel", "ease": "inOut"}, {"f": 30, "pose": "kneel", "ease": "linear"}, {"f": 48, "pose": "fall", "ease": "in"}]},
     }
 
@@ -255,18 +276,83 @@ def ship():
     (BIBLE / "nau-victoria.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))
 
 
+def proporcional(parts):
+    """Aplica a linha do modelo de referência `ex/` (Proportional Low Poly Man): ombros largos e cintura fina (tronco em V),
+    tórax raso de lado, cabeça pequena (~7,5 cabeças de altura), membros longos e finos e facetas grandes (poucos lados).
+    Mede-se tudo em fração da altura (ver references/estilo-modelo.md); o esqueleto e as poses continuam os mesmos."""
+    TORSO = [[-.02, .165, .112], [.12, .14, .098], [.26, .185, .104, 0, .006], [.4, .222, .108], [.47, .225, .1], [.52, .12, .075]]
+    def scale(rings, kx, kz): return [[r[0], round(r[1] * kx, 4), round(r[2] * kz, 4), *r[3:]] for r in rings]
+    out = []
+    for q in parts:
+        q = json.loads(json.dumps(q))
+        j, rings = q["joint"], q.get("rings")
+        if q.get("geo") == "loft" and rings:
+            if j == "torso" and rings[0][0] < 0 and len(rings) == 5:      # o tronco principal
+                q["rings"], q["sides"] = TORSO, 6
+            elif j == "head":
+                q["rings"] = scale(rings, .86, .86); q["sides"] = min(q.get("sides", 7), 6)
+            elif j.startswith(("arm", "fore")):
+                q["rings"] = scale(rings, .88, .88); q["sides"] = 5
+            elif j.startswith(("leg", "shin")):
+                q["rings"] = scale(rings, .92, .9); q["sides"] = 5
+        if q.get("geo") == "box" and j == "head": # olhos, sobrancelhas, boca e orelhas acompanham a cabeça menor
+            q["pos"] = [round(c * .86, 4) for c in q["pos"]]; q["size"] = [round(c * .86, 4) for c in q["size"]]
+        out.append(q)
+    return out
+
+
+def meshchar(o):
+    """Humano a partir de uma malha real (ver scripts/meshbody.py): corpo dividido por junta e pintado por região;
+    rosto, chapéu, barba, saia do casaco e adereços continuam peças paramétricas, ajustadas à cabeça da malha."""
+    import meshbody
+    base = json.loads((BIBLE.parent / "models" / f"{o.get('base', 'homem-ex')}.base.json").read_text())
+    joints, parts, face = meshbody.build(base, o)
+    old = body(o)
+    top, chin, hw, zf = face["top"], face["chin"], face["half"], face["zf"]
+    ky, kw = (top - chin) / .275, hw / .12
+    def head_ring(r): return [round(chin + r[0] * ky, 4), round(r[1] * kw, 4), round(r[2] * kw, 4), *[round(c * kw, 4) for c in r[3:]]]
+    eye_y = chin + .56 * (top - chin)
+    for sx in (-1, 1):
+        ex = sx * hw * .48
+        parts.append({"joint": "head", "geo": "box", "size": [.036, .026, .012], "pos": [ex, eye_y, round(zf(eye_y) - .002, 4)], "color": "#f3ece0"})
+        parts.append({"joint": "head", "geo": "box", "size": [.019, .026, .014], "pos": [ex, eye_y, round(zf(eye_y) + .002, 4)], "color": "$eye", "blink": True})
+        parts.append({"joint": "head", "geo": "box", "size": [.05, .012, .014], "pos": [ex * 1.05, round(eye_y + .032, 4), round(zf(eye_y + .032), 4)], "color": o.get("brow", "#2a1c12")})
+        parts.append({"joint": "head", "geo": "box", "size": [.018, .045, .028], "pos": [sx * (hw + .004), round(eye_y - .02, 4), -.01], "color": "$skin"})
+    ny = eye_y - .05
+    parts.append({"joint": "head", "geo": "box", "size": [.024, .045, .03], "pos": [0, round(ny, 4), round(zf(ny) + .004, 4)], "color": "$skin"})
+    my = chin + .2 * (top - chin)
+    parts.append({"joint": "head", "geo": "box", "size": [.05, .009, .01], "pos": [0, round(my, 4), round(zf(my) + .001, 4)], "color": "#6b3a2c", "talk": True})
+    for q in old:
+        j, c = q["joint"], q.get("color")
+        if j == "head" and q.get("geo") == "loft" and (c == o.get("hatc") or c == o.get("beard")) and c:
+            q = json.loads(json.dumps(q)); q["rings"] = [head_ring(r) for r in q["rings"]]; parts.append(q)
+        elif j == "head" and q.get("geo") == "box" and c in (o.get("hatc"), o.get("trim")) and c:
+            q = json.loads(json.dumps(q)); q["pos"] = [round(q["pos"][0] * kw, 4), round(chin + q["pos"][1] * ky, 4), round(q["pos"][2] * kw, 4)]; parts.append(q)
+        elif j == "hips" and q.get("geo") == "loft" and q["rings"][0][0] < -.3:
+            q = json.loads(json.dumps(q)); q["rings"] = [[r[0], round(r[1] * .82, 4), round(r[2] * .82, 4)] for r in q["rings"]]; parts.append(q)
+        elif j in ("handR", "foreL") and q.get("color") != "$skin" and q.get("geo") in ("cyl", "cone", "box"):
+            parts.append(q)
+    return joints, parts
+
+
 HUMANS = {
     "marinheiro": dict(top="$jacket", pants="$pants", shoe="$shoe", hat="cap", hatc="$cap", belt="#3b2a1c", hair="#2a1c12"),
-    "capitao": dict(top="$coat", pants="$pants", shoe="$shoe", hat="tall", hatc="$hat", coat=True, trim="$trim", beard="$beard", hair="$beard", brow="$beard", boots=True, collar="#d8d0c0", armor=False, prop="sword"),
+    "capitao": dict(top="$coat", pants="$pants", shoe="$shoe", hat="tall", hatc="$hat", coat=True, trim="$trim", beard="$beard", hair="$beard", brow="$beard", boots=True, collar="#d8d0c0", armor=False, prop="sword", shape="prop"),
     "explorador": dict(top="$jacket", pants="$pants", shoe="$shoe", hat="wide", hatc="$hat", belt="#3b2a1c", hair="#4a2f1c", boots=True),
     "enrique": dict(top="$jacket", pants="$pants", shoe="$shoe", hat="wrap", hatc="$wrap", short=True, sash="$wrap", barefoot=True),
     "guerreiro-mactan": dict(top="$skin", pants="$pants", shoe="$shoe", hat="band", hatc="$band", bare=True, sash="$band", hair="#14100c", barefoot=True, baredlegs=True, prop="spear"),
+    "lavadeira": dict(top="$dress", pants="$dress", shoe="$shoe", hair="#241811", bun=True, skirt=True),
+    "homem-proporcional": dict(top="$shirt", pants="$pants", shoe="$shoe", belt="#3b2a1c", hair="$hair", short=True, shape="mesh", base="homem-ex"),
 }
 NEW = {
+    "homem-proporcional": {"name": "Homem proporcional", "kind": "biped", "description": "Personagem de referência de estilo (original; proporções medidas no modelo `ex/`): ombros largos, cintura fina, cabeça pequena, membros longos e finos, facetas grandes. Camiseta azul-acinzentada de manga curta, calça escura, tênis escuros, cabelo castanho curto. Serve de base para humanos novos em `shape: prop`.",
+                           "palette": {"skin": "#d9a679", "shirt": "#4f6f8f", "pants": "#2c303a", "shoe": "#1c1c22", "hair": "#4a2f1c", "eye": "#161212"}},
     "enrique": {"name": "Enrique", "kind": "biped", "description": "Intérprete de Malaca, representação genérica sem retrato conhecido: pele morena, turbante e faixa cor de açafrão, túnica curta azul-escura, descalço. Cores e turbante NÃO mudam entre episódios.",
                 "palette": {"skin": "#9a6a42", "jacket": "#27405e", "pants": "#3a2c22", "shoe": "#2b2118", "wrap": "#d99a2b", "eye": "#161212"}},
     "guerreiro-mactan": {"name": "Guerreiro de Mactan", "kind": "biped", "description": "Guerreiro visaia genérico do séc. XVI: torso nu, tanga e faixa vermelhas, lança de ferro, descalço. Cores e lança NÃO mudam entre episódios.",
                          "palette": {"skin": "#8a5a36", "pants": "#6b2a22", "shoe": "#2b2118", "band": "#b5362a", "eye": "#161212"}},
+    "lavadeira": {"name": "Lavadeira", "kind": "biped", "description": "Agente genérico de roupa lavada e passada, do séc. XIX em diante: vestido longo verde-petróleo, avental claro de duas peças, cabelo escuro num coque, sem chapéu. Vestido, avental, coque e cores NÃO mudam entre episódios; em close, pele tom #c98d5e.",
+                  "palette": {"skin": "#c98d5e", "dress": "#2e6b62", "apron": "#e8e0cc", "shoe": "#2b2118", "eye": "#161212"}},
 }
 
 
@@ -276,7 +362,11 @@ def main():
     for cid, o in HUMANS.items():
         f = BIBLE / f"{cid}.json"
         d = json.loads(f.read_text()) if f.exists() else {"id": cid, **NEW[cid]}
-        d.update(joints=joints, parts=body(o), poses=poses, clips=cl)
+        if o.get("shape") == "mesh": jt, parts = meshchar(o)
+        else:
+            jt, parts = joints, body(o)
+            if o.get("shape") == "prop": parts = proporcional(parts)
+        d.update(joints=jt, parts=parts, poses=poses, clips=cl)
         f.write_text(json.dumps(d, ensure_ascii=False, indent=1))
         print(cid, len(d["parts"]), "peças")
     ship()

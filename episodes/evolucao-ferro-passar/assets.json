@@ -1,0 +1,192 @@
+{
+ "sadirons": {
+  "file": "sadirons.jpg",
+  "width": 1500,
+  "height": 1063,
+  "credit": "autor desconhecido · CC BY 2.0 · Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "author": "autor desconhecido",
+  "title": "Mrs Potts sad irons, ca 1899.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mrs_Potts_sad_irons,_ca_1899.jpg"
+ },
+ "kenrick": {
+  "file": "kenrick.jpg",
+  "width": 1458,
+  "height": 1314,
+  "credit": "Archibald Kenrick & Sons · CC BY 4.0 · Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "author": "Archibald Kenrick & Sons",
+  "title": "Iron, flat (AM 66287-2).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Iron,_flat_(AM_66287-2).jpg"
+ },
+ "brasa": {
+  "file": "brasa.jpg",
+  "width": 1920,
+  "height": 1280,
+  "credit": "Jan von Erpecom Photo · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "author": "Jan von Erpecom Photo",
+  "title": "Antique brass charcoal iron.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Antique_brass_charcoal_iron.JPG"
+ },
+ "philips": {
+  "file": "philips.jpg",
+  "width": 1920,
+  "height": 1305,
+  "credit": "Peter Häll · CC0 · Wikimedia Commons",
+  "license": "CC0",
+  "author": "Peter Häll",
+  "title": "Philips steam iron model HD 1256 A.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Philips_steam_iron_model_HD_1256_A.jpg"
+ },
+ "vapor": {
+  "file": "vapor.jpg",
+  "width": 1920,
+  "height": 1275,
+  "credit": "Colin · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "author": "Colin",
+  "title": "Electric steam iron.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Electric_steam_iron.jpg"
+ },
+ "ge1": {
+  "file": "ge1.jpg",
+  "width": 1920,
+  "height": 1086,
+  "credit": "General Electric Company · CC BY 4.0 · Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "author": "General Electric Company",
+  "title": "Iron, electric (AM 1999.67.2-1).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Iron,_electric_(AM_1999.67.2-1).jpg"
+ },
+ "ge2": {
+  "file": "ge2.jpg",
+  "width": 1920,
+  "height": 1004,
+  "credit": "General Electric Company · CC BY 4.0 · Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "author": "General Electric Company",
+  "title": "Iron, electric (AM 1999.67.2-2).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Iron,_electric_(AM_1999.67.2-2).jpg"
+ },
+ "ge3": {
+  "file": "ge3.jpg",
+  "width": 1636,
+  "height": 1480,
+  "credit": "General Electric Company · CC BY 4.0 · Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "author": "General Electric Company",
+  "title": "Iron, electric (AM 1999.67.2-3).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Iron,_electric_(AM_1999.67.2-3).jpg"
+ },
+ "cellulose": {
+  "file": "cellulose.png",
+  "width": 1920,
+  "height": 1188,
+  "credit": "Eunice Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "author": "Eunice Laurent",
+  "title": "Cellulose structure.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Cellulose_structure.png"
+ },
+ "cellmodel": {
+  "file": "cellmodel.jpg",
+  "width": 1070,
+  "height": 419,
+  "credit": "CeresVesta (talk) (Uploads) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "author": "CeresVesta (talk) (Uploads)",
+  "title": "Cellulose spacefilling model.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cellulose_spacefilling_model.jpg"
+ },
+ "algodao": {
+  "file": "algodao.jpg",
+  "width": 1920,
+  "height": 2880,
+  "credit": "Alabama Extension · CC0 · Wikimedia Commons",
+  "license": "CC0",
+  "author": "Alabama Extension",
+  "title": "COTTON open boll bloom (48948371196).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:COTTON_open_boll_bloom_(48948371196).jpg"
+ },
+ "passando": {
+  "file": "passando.jpg",
+  "width": 1920,
+  "height": 2494,
+  "credit": "Palmer, Alfred T., photographer. · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "author": "Palmer, Alfred T., photographer.",
+  "title": "Ironing (cropped).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ironing_(cropped).jpg"
+ },
+ "camisa": {
+  "file": "camisa.jpg",
+  "width": 1920,
+  "height": 2885,
+  "credit": "Colin · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "author": "Colin",
+  "title": "Ironing a shirt.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ironing_a_shirt.jpg"
+ },
+ "trama": {
+  "file": "trama.jpg",
+  "width": 1249,
+  "height": 818,
+  "credit": "autor desconhecido · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "author": "autor desconhecido",
+  "title": "Köperbindung Fischgrat.jpeg",
+  "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6perbindung_Fischgrat.jpeg"
+ },
+ "potts2": {
+  "file": "potts2.jpg",
+  "width": 1920,
+  "height": 1589,
+  "credit": "Helge Klaus Rieder · CC0 · Wikimedia Commons",
+  "license": "CC0",
+  "author": "Helge Klaus Rieder",
+  "title": "Blockeisen mit ausklinkbarem Holzgriff.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Blockeisen_mit_ausklinkbarem_Holzgriff.jpg"
+ },
+ "hotpoint": {
+  "file": "hotpoint.jpg",
+  "width": 1920,
+  "height": 2643,
+  "credit": "Internet Archive Book Images · No restrictions · Wikimedia Commons",
+  "license": "No restrictions",
+  "author": "Internet Archive Book Images",
+  "title": "Hotpoint - electrical christmas gifts, 1920.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hotpoint_-_electrical_christmas_gifts,_1920.jpg"
+ },
+ "renfrew": {
+  "file": "renfrew.jpg",
+  "width": 1348,
+  "height": 1600,
+  "credit": "Renfrew Electric and Refrigeration Co. Ltd. · CC BY 4.0 · Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "author": "Renfrew Electric and Refrigeration Co. Ltd.",
+  "title": "Iron, electric (AM 650822-1).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Iron,_electric_(AM_650822-1).jpg"
+ },
+ "benin": {
+  "file": "benin.jpg",
+  "width": 1920,
+  "height": 1280,
+  "credit": "Adam Jones, Ph.D. · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "author": "Adam Jones, Ph.D.",
+  "title": "Still Life with Antique Iron on Street - Abomey - Benin.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Antique_Iron_on_Street_-_Abomey_-_Benin.jpg"
+ },
+ "health": {
+  "file": "health.jpg",
+  "width": 1920,
+  "height": 1815,
+  "credit": "Internet Archive Book Images · No restrictions · Wikimedia Commons",
+  "license": "No restrictions",
+  "author": "Internet Archive Book Images",
+  "title": "Health in home and town (1912) (14784770665).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Health_in_home_and_town_(1912)_(14784770665).jpg"
+ }
+}

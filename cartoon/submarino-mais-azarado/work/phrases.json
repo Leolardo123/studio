@@ -1,0 +1,168 @@
+{
+ "duration": 49.087,
+ "fps": 30,
+ "total": 1497,
+ "phrases": [
+  {
+   "text": "Em mil novecentos e quarenta e cinco,",
+   "s": 0.0,
+   "e": 2.078,
+   "f0": 0,
+   "f1": 62
+  },
+  {
+   "text": "um submarino alemão foi afundado pela própria tripulação.",
+   "s": 2.264,
+   "e": 6.177,
+   "f0": 67,
+   "f1": 185
+  },
+  {
+   "text": "O motivo?",
+   "s": 6.327,
+   "e": 6.989,
+   "f0": 189,
+   "f1": 209
+  },
+  {
+   "text": "Um vaso sanitário.",
+   "s": 7.535,
+   "e": 8.742,
+   "f0": 226,
+   "f1": 262
+  },
+  {
+   "text": "Era o U-1206,",
+   "s": 9.033,
+   "e": 11.447,
+   "f0": 270,
+   "f1": 343
+  },
+  {
+   "text": "novinho,",
+   "s": 11.668,
+   "e": 12.388,
+   "f0": 350,
+   "f1": 371
+  },
+  {
+   "text": "na primeira patrulha,",
+   "s": 12.539,
+   "e": 13.851,
+   "f0": 376,
+   "f1": 415
+  },
+  {
+   "text": "com um banheiro de última geração.",
+   "s": 14.153,
+   "e": 16.463,
+   "f0": 424,
+   "f1": 493
+  },
+  {
+   "text": "Pelo relato mais famoso,",
+   "s": 16.916,
+   "e": 18.506,
+   "f0": 507,
+   "f1": 555
+  },
+  {
+   "text": "o capitão não sabia usar a descarga,",
+   "s": 18.634,
+   "e": 20.921,
+   "f0": 559,
+   "f1": 627
+  },
+  {
+   "text": "e errou uma válvula.",
+   "s": 20.956,
+   "e": 22.511,
+   "f0": 628,
+   "f1": 675
+  },
+  {
+   "text": "A água do mar entrou,",
+   "s": 22.929,
+   "e": 24.276,
+   "f0": 687,
+   "f1": 728
+  },
+  {
+   "text": "chegou às baterias,",
+   "s": 24.299,
+   "e": 25.681,
+   "f0": 728,
+   "f1": 770
+  },
+  {
+   "text": "e o submarino começou a soltar gás tóxico.",
+   "s": 25.739,
+   "e": 29.036,
+   "f0": 772,
+   "f1": 871
+  },
+  {
+   "text": "Sem saída,",
+   "s": 29.35,
+   "e": 30.302,
+   "f0": 880,
+   "f1": 909
+  },
+  {
+   "text": "ele subiu à superfície,",
+   "s": 30.418,
+   "e": 31.95,
+   "f0": 912,
+   "f1": 958
+  },
+  {
+   "text": "bem diante das patrulhas britânicas.",
+   "s": 31.997,
+   "e": 34.447,
+   "f0": 959,
+   "f1": 1033
+  },
+  {
+   "text": "O capitão mandou afundar o submarino.",
+   "s": 34.714,
+   "e": 37.164,
+   "f0": 1041,
+   "f1": 1114
+  },
+  {
+   "text": "Quarenta e seis homens foram capturados.",
+   "s": 37.396,
+   "e": 39.764,
+   "f0": 1121,
+   "f1": 1192
+  },
+  {
+   "text": "Os historiadores discordam:",
+   "s": 39.904,
+   "e": 41.587,
+   "f0": 1197,
+   "f1": 1247
+  },
+  {
+   "text": "o relatório dele fala só de um vazamento.",
+   "s": 41.75,
+   "e": 44.269,
+   "f0": 1252,
+   "f1": 1328
+  },
+  {
+   "text": "Seja qual for a versão,",
+   "s": 44.466,
+   "e": 45.906,
+   "f0": 1333,
+   "f1": 1377
+  },
+  {
+   "text": "poucos submarinos tiveram um dia pior.",
+   "s": 46.045,
+   "e": 49.087,
+   "f0": 1381,
+   "f1": 1472
+  }
+ ]
+}

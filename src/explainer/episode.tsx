@@ -62,7 +62,7 @@ const ProgressBar: React.FC<{ look: any }> = ({ look }) => {
 };
 
 /** Episódio no modo explicativo (engine: "explainer"): shots = cenas 2D com camadas, voz e legendas. */
-export const ExplainerEpisode: React.FC<{ slug: string }> = ({ slug }) => {
+export const ExplainerEpisode: React.FC<{ slug: string; noCaptions?: boolean }> = ({ slug, noCaptions }) => {
   const ep: any = (data as any).episodes[slug];
   const look = (data as any).bible.looks?.[ep.episode.look] ?? {};
   const assets = ep.assets ?? {};
@@ -85,7 +85,7 @@ export const ExplainerEpisode: React.FC<{ slug: string }> = ({ slug }) => {
           );
         })}
         <Grain look={look} />
-        <Captions words={ep.words.words} look={look} />
+        {!noCaptions && <Captions words={ep.words.words} look={look} />}
         {au.voice && <Audio src={staticFile(`${slug}/${au.voice}`)} />}
         {au.music && <Audio src={staticFile(`${slug}/${au.music}`)} volume={au.musicVolume ?? 0.12} />}
       </AbsoluteFill>

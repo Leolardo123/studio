@@ -1,0 +1,156 @@
+{
+ "slug": "submarino-mais-azarado",
+ "engine": "cartoon",
+ "topic": "O submarino mais azarado da segunda guerra mundial",
+ "lang": "pt-BR",
+ "length": "curto",
+ "format": "vertical",
+ "title": "O submarino que afundou por causa de um vaso sanitário",
+ "hook": "Em 1945, um submarino alemão foi afundado pela própria tripulação. O motivo? Um vaso sanitário.",
+ "voice": {
+  "id": "pNInz6obpgDQGcFmaJgB"
+ },
+ "script": [
+  {
+   "beat": "gancho",
+   "text": "Em mil novecentos e quarenta e cinco, um submarino alemão foi afundado pela própria tripulação. O motivo? Um vaso sanitário."
+  },
+  {
+   "beat": "cenario",
+   "text": "Era o U-1206, novinho, na primeira patrulha, com um banheiro de última geração."
+  },
+  {
+   "beat": "virada",
+   "text": "Pelo relato mais famoso, o capitão não sabia usar a descarga, e errou uma válvula."
+  },
+  {
+   "beat": "dado",
+   "text": "A água do mar entrou, chegou às baterias, e o submarino começou a soltar gás tóxico."
+  },
+  {
+   "beat": "contraste",
+   "text": "Sem saída, ele subiu à superfície, bem diante das patrulhas britânicas."
+  },
+  {
+   "beat": "explicacao",
+   "text": "O capitão mandou afundar o submarino. Quarenta e seis homens foram capturados."
+  },
+  {
+   "beat": "honesto",
+   "text": "Os historiadores discordam: o relatório dele fala só de um vazamento."
+  },
+  {
+   "beat": "fecho",
+   "text": "Seja qual for a versão, poucos submarinos tiveram um dia pior."
+  }
+ ],
+ "science": [
+  {
+   "claim": "O U-1206 foi perdido em 14 de abril de 1945, na primeira patrulha, perto de Peterhead (Escócia), comandado por Karl-Adolf Schlitt; a tripulação afundou o barco após ele emergir sob ataque de patrulhas britânicas.",
+   "source": "Wikipedia, 'German submarine U-1206'; uboat.net, 'U-1206'"
+  },
+  {
+   "claim": "46 tripulantes sobreviveram e foram capturados.",
+   "source": "Wikipedia, 'German submarine U-1206'; uboat.net",
+   "note": "Mortos: 1 a 3 dependendo da fonte (um morto por doença, três afogados ao abandonar o barco, segundo a Wikipedia)."
+  },
+  {
+   "claim": "A versão do vaso sanitário (operação errada, água do mar chegando às baterias e liberando gás) é o relato popular; o relatório do próprio comandante cita um vazamento visto na sala de máquinas.",
+   "source": "uboat.net, 'U-1206'; Air Force Times (cita o relatório de Schlitt)",
+   "note": "Causa disputada; o roteiro diz 'pelo relato mais famoso'."
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook",
+   "from": 0,
+   "to": 66,
+   "note": "MCU do capitão na torre do submarino, céu cinza de 1945; carimbo 1945",
+   "light": "dusk-gray"
+  },
+  {
+   "id": "scuttle-wide",
+   "from": 67,
+   "to": 188,
+   "note": "plano aberto: submarino afundando, tripulação em botes acenando bandeira branca",
+   "light": "gray"
+  },
+  {
+   "id": "motivo",
+   "from": 189,
+   "to": 262,
+   "note": "insert: vaso sanitário brilhando num feixe de luz, golpe grave de música (sting)",
+   "light": "night"
+  },
+  {
+   "id": "u1206",
+   "from": 270,
+   "to": 423,
+   "note": "U-1206 novinho saindo do porto ao amanhecer, tripulação animada, 'primeira patrulha'",
+   "light": "golden"
+  },
+  {
+   "id": "banheiro",
+   "from": 424,
+   "to": 506,
+   "note": "interior: cabine do banheiro de última geração, válvulas e canos",
+   "light": "interior"
+  },
+  {
+   "id": "capitao",
+   "from": 507,
+   "to": 627,
+   "note": "dois-shot: capitão confuso com o manual e o engenheiro ao lado; capitão toca a descarga",
+   "light": "interior"
+  },
+  {
+   "id": "valvula",
+   "from": 628,
+   "to": 686,
+   "note": "close na válvula girada errada, vapor, tremor de câmera",
+   "light": "interior"
+  },
+  {
+   "id": "agua",
+   "from": 687,
+   "to": 770,
+   "note": "água do mar jorrando, sobe até as baterias; luz piscando",
+   "light": "interior-red"
+  },
+  {
+   "id": "gas",
+   "from": 771,
+   "to": 879,
+   "note": "nuvem de gás verde, tripulação tossindo em pânico",
+   "light": "interior-green"
+  },
+  {
+   "id": "superficie",
+   "from": 880,
+   "to": 1040,
+   "note": "submarino emerge diante de navios e aviões britânicos, luz do dia, flash",
+   "light": "day"
+  },
+  {
+   "id": "rendicao",
+   "from": 1041,
+   "to": 1192,
+   "note": "capitão manda afundar; 46 homens saem com mãos para cima (contador 46)",
+   "light": "day"
+  },
+  {
+   "id": "historiadores",
+   "from": 1193,
+   "to": 1332,
+   "note": "papel do relatório com a palavra 'vazamento'; historiadores coçando a cabeça",
+   "light": "night"
+  },
+  {
+   "id": "fecho",
+   "from": 1333,
+   "to": 1496,
+   "note": "submarino afundando num redemoinho de descarga, bolhas; último plano na última palavra",
+   "light": "golden"
+  }
+ ]
+}

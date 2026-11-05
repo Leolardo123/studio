@@ -119,21 +119,127 @@ def probe(path, entry):
     return subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", entry, "-of", "csv=p=0", str(path)]).decode().strip()
 
 
+def _video_info(path):
+    """(largura, altura, duração em s) do 1º stream de vídeo, ou None se ilegível."""
+    try:
+        wh = probe(path, "stream=width,height").splitlines()[0].split(",")
+        return int(wh[0]), int(wh[1]), float(probe(path, "format=duration"))
+    except Exception:
+        return None
+
+
+def drop_raw(raw, final):
+    """O final é o raw com o áudio masterizado (vídeo copiado sem recodificar): depois de conferir o final, o raw é duplicado.
+    Só remove se o final existe e bate com o raw (resolução e duração). KEEP_RAW=1 mantém o arquivo. Devolve True se removeu."""
+    if os.environ.get("KEEP_RAW", "").lower() in ("1", "true", "yes", "sim"):
+        print("raw.mp4 mantido (KEEP_RAW).")
+        return False
+    try:
+        if not (raw.exists() and final.exists() and final.stat().st_size > 0.5 * raw.stat().st_size):
+            print("raw.mp4 mantido: o final parece incompleto.")
+            return False
+        a, b = _video_info(raw), _video_info(final)
+        if not a or not b or a[:2] != b[:2] or abs(a[2] - b[2]) > 0.5:
+            print(f"raw.mp4 mantido: o final não confere com o raw ({a} x {b}).")
+            return False
+        size = raw.stat().st_size
+        raw.unlink()
+        print(f"raw.mp4 removido ({size / 1e6:.1f} MB): o vídeo está no final. Use KEEP_RAW=1 para mantê-lo.")
+        return True
+    except Exception as e:  # nunca derruba o render por causa da limpeza
+        print("raw.mp4 mantido:", e)
+        return False
+
+
+def build_cartoon(slug, draft, raw):
+    """Motor de cartoon (cartoon/<slug>): áudio (stems sintetizados + mix a 50% da voz) -> quadros -> encode -> raw.mp4 / draft.mp4."""
+    proj = ROOT / "cartoon" / slug
+    v = subprocess.run(["node", "scripts/scenes_validate.mjs", slug], cwd=ROOT, capture_output=True, text=True)
+    if v.returncode != 0:  # falha cedo, com a lista de problemas, em vez de um render quebrado
+        sys.exit(v.stderr.strip() or "cenas inválidas")
+    if not (proj / "web" / "story.js").exists():
+        sys.exit(f"Sem cartoon/{slug}/web/story.js: rode python scripts/cartoon_new.py {slug}")
+    timing = json.loads((proj / "timing.json").read_text())
+    total, fps = timing["total"], timing["fps"]
+    voice = ROOT / "public" / slug / "voice.wav"
+    if not voice.exists():
+        sys.exit("Sem voz: rode python scripts/voice.py " + slug)
+    write_progress(slug, stage="audio", label="Montando o áudio (música e SFX a 50% da voz)", pct=0, state="running", draft=draft)
+    env = {**os.environ, "VOICE": str(voice)}
+    mus = load_episode(slug).get("music")   # trilha escolhida na biblioteca (library/music/...): substitui a música sintética
+    if mus and (ROOT / mus).exists():
+        env["MUSIC_FILE"] = str(ROOT / mus)
+    subprocess.run([sys.executable, "audio.py"], cwd=proj, env=env, check=True)
+    mixpy = ROOT / "cartoon" / "kit" / "tools" / "mix.py"
+    subprocess.run([sys.executable, str(mixpy), str(voice), "music.wav", "sfx.wav", "--out", "mix_raw.wav"], cwd=proj, check=True)
+    frames = out_dir(slug) / ("frames-draft" if draft else "frames")
+    if draft or not os.environ.get("RESUME") and not frames.exists():
+        shutil.rmtree(frames, ignore_errors=True)
+    frames.mkdir(parents=True, exist_ok=True)
+    only = os.environ.get("SCENES", "")
+    if draft:   # rascunho: sempre completo e sem cache
+        cmd = ["node", "scripts/cartoon_render.mjs", slug, "frames", f"0-{total - 1}", "--out", str(frames), "--q", "0.8"]
+        run_render(cmd, slug, True)
+    else:       # final: só as cenas que mudaram (impressão digital de 5 quadros por cena) ou as pedidas em SCENES / --full
+        write_progress(slug, stage="bundle", label="Conferindo quais cenas mudaram", pct=0, state="running", draft=False)
+        dcmd = ["node", "scripts/cartoon_render.mjs", slug, "delta", "--out", str(frames)]
+        if only:
+            dcmd += ["--scenes", only]
+        if os.environ.get("FULL_RENDER"):
+            dcmd += ["--full"]
+        d = subprocess.run(dcmd, cwd=ROOT, capture_output=True, text=True)
+        plan = next((json.loads(l[5:]) for l in d.stdout.splitlines() if l.startswith("PLAN ")), None)
+        if d.returncode != 0 or not plan:
+            sys.exit("Falha ao conferir as cenas: " + (d.stderr or d.stdout)[-400:])
+        print(f"cenas a renderizar: {len(plan['dirty'])} ({plan['frames']}/{plan['total']} quadros) " + ", ".join(f"{k}:{v}" for k, v in plan["why"].items()), flush=True)
+        if plan["ranges"]:
+            run_render(["node", "scripts/cartoon_render.mjs", slug, "frames", plan["ranges"], "--out", str(frames), "--q", "0.95"], slug, False)
+        nxt = frames / "manifest.next.json"
+        if nxt.exists():
+            os.replace(nxt, frames / "manifest.json")
+        (proj / "work" / "dirty.json").write_text("[]")
+    write_progress(slug, stage="encode", label="Codificando o vídeo", pct=100, state="running", draft=draft)
+    vf = ["-vf", "scale=540:-2"] if draft else []
+    run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", str(frames / "f%05d.jpg"), "-i", str(proj / "mix_raw.wav"),
+         "-map", "0:v:0", "-map", "1:a:0", "-c:v", "libx264", "-preset", "veryfast" if draft else "slow", "-crf", "30" if draft else "17", "-pix_fmt", "yuv420p", *vf,
+         "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(raw)])
+    if draft or os.environ.get("CLEAN_FRAMES"):   # o cache de quadros do final fica (re-render parcial); CLEAN_FRAMES=1 apaga
+        shutil.rmtree(frames, ignore_errors=True)
+
+
+def refresh_scenes(slug):
+    """Mantém episodes/<slug>/scenes.json (usado pelo painel Cenas) em dia; nunca derruba o render."""
+    try:
+        subprocess.run(["node", "scripts/scenes_index.mjs", slug], cwd=ROOT, capture_output=True, timeout=120)
+    except Exception:
+        pass
+
+
 def main():
     slug, draft = sys.argv[1], "--draft" in sys.argv
+    if "--scenes" in sys.argv:          # re-render só destas cenas (cartoon): --scenes id1,id2
+        os.environ["SCENES"] = sys.argv[sys.argv.index("--scenes") + 1]
+    if "--full" in sys.argv:
+        os.environ["FULL_RENDER"] = "1"
     cfg, ep = load_config(), load_episode(slug)
     out = out_dir(slug)
-    run(["node", "scripts/sync.mjs"])
+    cartoon = ep.get("engine") == "cartoon"
+    if not cartoon:
+        run(["node", "scripts/sync.mjs"])
     gl = pick_gl()
     print("modo gl:", gl)
     raw = out / ("draft.mp4" if draft else "raw.mp4")
-    cmd = ["npx", "remotion", "render", "src/index.ts", slug, str(raw), "--props", json.dumps({"slug": slug}), "--codec", "h264", "--crf", "20" if not draft else "30", "--gl", gl]
-    if os.environ.get("REMOTION_CONCURRENCY"):
-        cmd += ["--concurrency", os.environ["REMOTION_CONCURRENCY"]]
+    if cartoon:
+        build_cartoon(slug, draft, raw)
+    else:
+        cmd = ["npx", "remotion", "render", "src/index.ts", slug, str(raw), "--props", json.dumps({"slug": slug}), "--codec", "h264", "--crf", "20" if not draft else "30", "--gl", gl]
+        if os.environ.get("REMOTION_CONCURRENCY"):
+            cmd += ["--concurrency", os.environ["REMOTION_CONCURRENCY"]]
+        if draft:
+            cmd += ["--scale", "0.5"]
+        run_render(cmd, slug, draft)
     if draft:
-        cmd += ["--scale", "0.5"]
-    run_render(cmd, slug, draft)
-    if draft:
+        refresh_scenes(slug)
         write_progress(slug, stage="done", label="Rascunho pronto", pct=100, state="done", draft=True, file=str(raw))
         print("rascunho:", raw)
         return
@@ -156,7 +262,9 @@ def main():
         "loudness_lufs": float(k["input_i"]), "true_peak_db": float(k["input_tp"]),
         "elevenlabs_credits": json.loads(costs.read_text())["total_credits"] if costs.exists() else 0,
     }
+    report["raw_removed"] = drop_raw(raw, final)
     (out / "report.json").write_text(json.dumps(report, indent=2))
+    refresh_scenes(slug)
     write_progress(slug, stage="done", label="Vídeo final pronto", pct=100, state="done", draft=False, file=str(final))
     print(json.dumps(report, indent=2))
 

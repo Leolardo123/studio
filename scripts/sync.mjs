@@ -33,6 +33,7 @@ if (exists(epDir)) {
     const d = path.join(epDir, slug);
     if (!fs.statSync(d).isDirectory() || !exists(path.join(d, "episode.json"))) continue;
     const e = { episode: readJSON(path.join(d, "episode.json")) };
+    if (e.episode.engine === "cartoon" || e.episode.engine === "imported") continue;  // motores próprios: não entram no Remotion
     if (exists(path.join(d, "words.json"))) e.words = readJSON(path.join(d, "words.json"));
     if (exists(path.join(d, "assets.json"))) e.assets = readJSON(path.join(d, "assets.json"));
     if (exists(path.join(d, "timeline.json"))) e.timeline = readJSON(path.join(d, "timeline.json"));

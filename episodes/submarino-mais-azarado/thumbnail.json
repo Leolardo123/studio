@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "background": {
+  "type": "frame",
+  "at": 1,
+  "zoom": 1.15,
+  "brightness": 0.7,
+  "contrast": 1.2,
+  "saturate": 0.85,
+  "dim": 0.2,
+  "vignette": 0.7,
+  "blur": 1
+ },
+ "layers": [
+  {
+   "id": "titulo",
+   "type": "text",
+   "text": "O SUBMARINO MAIS AZARADO",
+   "x": 0.5017317708333333,
+   "y": 0.6846819793162043,
+   "w": 0.85,
+   "size": 0.1,
+   "font": "Playfair Display",
+   "weight": 900,
+   "fill": "#db1f1f",
+   "accent": "#f97316",
+   "shadow": {
+    "color": "rgba(0,0,0,.8)",
+    "blur": 0.2
+   },
+   "upper": true,
+   "z": 10
+  }
+ ],
+ "variants": {
+  "portrait": {
+   "overrides": {}
+  },
+  "landscape": {
+   "overrides": {
+    "titulo": {
+     "size": 0.13,
+     "x": 0.5040748123827392,
+     "y": 0.6857932040858872
+    },
+    "selo": {
+     "x": 0.9,
+     "y": 0.2,
+     "size": 0.26
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}</style></head>
+<body><canvas id="c"></canvas>
+<script src="compose.js"></script>
+<script>
+// Página de render do Estúdio de Miniaturas (usada por scripts/thumb_studio.mjs). window.setup(init) -> window.renderThumb(orient, q)
+const load = (src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => no(new Error("imagem não carregou: " + src)); i.src = src; });
+window.setup = async (init) => {
+  window.__spec = init.spec; window.__res = { bg: null, images: {} };
+  for (const f of init.fonts) { const ff = new FontFace(f.name, `url(${f.url})`, { weight: String(f.weight) }); await ff.load(); document.fonts.add(ff); }
+  if (init.bg) window.__res.bg = await load(init.bg);
+  for (const [src, url] of Object.entries(init.images || {})) window.__res.images[src] = await load(url).catch(() => null);
+  window.ready = true;
+};
+window.renderThumb = (orient, q) => { const c = document.getElementById("c"); const r = ThumbCompose.render(c, window.__spec, orient, window.__res); return { data: c.toDataURL("image/jpeg", q), warnings: r.warnings }; };
+</script></body></html>

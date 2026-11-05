@@ -1,0 +1,43 @@
+{
+ "name": "Limpo",
+ "description": "Minimalista: título pequeno no canto inferior, sem selo, só o quadro em destaque.",
+ "background": {
+  "zoom": 1.0,
+  "brightness": 1,
+  "contrast": 1.05,
+  "saturate": 1.05,
+  "dim": 0.0,
+  "vignette": 0.25
+ },
+ "layers": [
+  {
+   "id": "titulo",
+   "type": "text",
+   "text": "Seu título aqui",
+   "x": 0.5,
+   "y": 0.9,
+   "w": 0.9,
+   "size": 0.07,
+   "font": "Space Grotesk",
+   "weight": 700,
+   "fill": "#ffffff",
+   "accent": "#5eead4",
+   "shadow": {
+    "color": "rgba(0,0,0,.7)",
+    "blur": 0.18
+   },
+   "align": "center",
+   "z": 10
+  }
+ ],
+ "variants": {
+  "landscape": {
+   "overrides": {
+    "titulo": {
+     "size": 0.09,
+     "y": 0.88
+    }
+   }
+  }
+ }
+}
