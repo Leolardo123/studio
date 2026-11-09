@@ -1,0 +1,19 @@
+{
+ "id": "zztest-hero",
+ "name": "Hero",
+ "description": "Personagem do episódio zztest.",
+ "palette": {
+  "skin": "#f5c9a0",
+  "body": "#d94a3c",
+  "legs": "#2f3f8f",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:zztest",
+ "def": {
+  "skin": "#f5c9a0",
+  "body": "#d94a3c",
+  "legs": "#2f3f8f",
+  "hat": "cap",
+  "accent": "#ffd93b"
+ }
+}

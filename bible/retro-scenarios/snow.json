@@ -1,0 +1,16 @@
+{
+ "id": "snow",
+ "name": "Neve",
+ "description": "Planície nevada com pinheiros e céu azulado.",
+ "palette": {
+  "sky": "#6a88c8",
+  "horizon": "#dfe9fb",
+  "fog": "#dfe9fb",
+  "light": "#e8f0ff"
+ },
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "snow"
+ }
+}

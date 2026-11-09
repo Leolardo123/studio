@@ -1,0 +1,16 @@
+{
+ "id": "arcade",
+ "name": "Arcade neon",
+ "description": "Grade neon roxa, cristais, moedas e pilares.",
+ "palette": {
+  "sky": "#12002a",
+  "horizon": "#5a0a6a",
+  "fog": "#3a0a5a",
+  "light": "#ffb0ff"
+ },
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "arcade"
+ }
+}

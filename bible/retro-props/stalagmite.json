@@ -1,0 +1,10 @@
+{
+ "id": "stalagmite",
+ "name": "Estalagmite",
+ "description": "Pico de rocha para cavernas.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "stalagmite",
+ "options": {}
+}

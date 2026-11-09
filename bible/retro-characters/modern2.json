@@ -1,0 +1,21 @@
+{
+ "id": "modern2",
+ "name": "Modern2",
+ "description": "Personagem low poly do episódio evolucao-da-comunicacao-retro: chapéu/cabelo hair, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#d9a074",
+  "body": "#c84a8a",
+  "legs": "#2a2a40",
+  "hair": "#1a1410",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:evolucao-da-comunicacao-retro",
+ "def": {
+  "skin": "#d9a074",
+  "body": "#c84a8a",
+  "legs": "#2a2a40",
+  "hat": "hair",
+  "hair": "#1a1410",
+  "accent": "#ffd93b"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "id": "house",
+ "name": "Casa",
+ "description": "Casa de tijolos com telhado e janelas acesas.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "house",
+ "options": {}
+}

@@ -1,0 +1,10 @@
+{
+ "id": "flower",
+ "name": "Flor",
+ "description": "Flor pequena de pétalas coloridas.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "flower",
+ "options": {}
+}

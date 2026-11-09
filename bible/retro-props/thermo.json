@@ -1,0 +1,10 @@
+{
+ "id": "thermo",
+ "name": "Termômetro",
+ "description": "Termômetro gigante cujo nível sobe (parâmetro fill, cor configurável).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "thermo",
+ "options": {}
+}

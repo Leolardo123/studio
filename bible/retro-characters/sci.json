@@ -1,0 +1,22 @@
+{
+ "id": "sci",
+ "name": "Sci",
+ "description": "Personagem low poly do episódio exemplo-explicativo-retro: chapéu/cabelo hair, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#f5c9a0",
+  "body": "#eef0f8",
+  "legs": "#3a3f5a",
+  "hair": "#6a6a74",
+  "accent": "#c0c0d0"
+ },
+ "source": "episodio:exemplo-explicativo-retro",
+ "def": {
+  "skin": "#f5c9a0",
+  "body": "#eef0f8",
+  "legs": "#3a3f5a",
+  "hat": "hair",
+  "hair": "#6a6a74",
+  "accent": "#c0c0d0",
+  "scale": 1
+ }
+}

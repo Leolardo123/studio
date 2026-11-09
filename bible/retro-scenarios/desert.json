@@ -1,0 +1,16 @@
+{
+ "id": "desert",
+ "name": "Deserto",
+ "description": "Areia dourada, cactos e rochas sob céu alaranjado.",
+ "palette": {
+  "sky": "#ff9a4a",
+  "horizon": "#ffe0a0",
+  "fog": "#ffe0a0",
+  "light": "#ffd9a0"
+ },
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "desert"
+ }
+}

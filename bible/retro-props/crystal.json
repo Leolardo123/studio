@@ -1,0 +1,10 @@
+{
+ "id": "crystal",
+ "name": "Cristal",
+ "description": "Cristal brilhante (cor configurável).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "crystal",
+ "options": {}
+}

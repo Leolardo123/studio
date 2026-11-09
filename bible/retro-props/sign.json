@@ -1,0 +1,10 @@
+{
+ "id": "sign",
+ "name": "Placa",
+ "description": "Placa de madeira.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "sign",
+ "options": {}
+}

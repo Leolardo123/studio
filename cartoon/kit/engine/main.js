@@ -1,6 +1,7 @@
 import * as THREE from './lib/three.module.js';
 import * as T from './toon.js';
 import * as P from './paint.js';
+import * as STORY from './story.js';
 import { SHOTS, TOTAL, shotAt, camAt, dofAt, LIGHTS, lightFor, actorsAt, worldAt, fxAt } from './story.js';
 
 const W = 1080, H = 1920;
@@ -301,19 +302,38 @@ const inkScene = fs(new THREE.ShaderMaterial({ uniforms: inkU, vertexShader: `va
     vec2 q = vUv-.5; c *= 1. - vig*dot(q*vec2(1.,.75), q*vec2(1.,.75))*2.2;
     c = mix(c, vec3(1.), flash);
     gl_FragColor = vec4(c,1.); }` }));
-const dofU = { src: { value: rtInk.texture }, nd: { value: rtNd.texture }, res: { value: new THREE.Vector2(W, H) }, focus: { value: 5 }, cinf: { value: 0 }, near: { value: 1 } };
+const FILM = { on: false, grain: 0.05, weave: 0.4, vig: 0.2, warm: 0.5, fade: 0.5, dust: 0.5, ...(STORY.FILM || {}) };   // look "filme anos 70" (skill cartoon-anos-70); desligado por padrão
+const dofU = { src: { value: rtInk.texture }, nd: { value: rtNd.texture }, res: { value: new THREE.Vector2(W, H) }, focus: { value: 5 }, cinf: { value: 0 }, near: { value: 1 },
+  fOn: { value: FILM.on ? 1 : 0 }, fFrame: { value: 0 }, fGrain: { value: FILM.grain }, fWeave: { value: FILM.weave }, fVig: { value: FILM.vig }, fWarm: { value: FILM.warm }, fFade: { value: FILM.fade }, fDust: { value: FILM.dust } };
 const dofScene = fs(new THREE.ShaderMaterial({ uniforms: dofU, vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.,1.); }`,
-  fragmentShader: `uniform sampler2D src, nd; uniform vec2 res; uniform float focus, cinf, near; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D src, nd; uniform vec2 res; uniform float focus, cinf, near, fOn, fFrame, fGrain, fWeave, fVig, fWarm, fFade, fDust; varying vec2 vUv;
   float coc(vec2 uv){ float d = texture2D(nd, uv).a; if (d <= 0.) d = 2000.; float k = 1. - focus/d; return k > 0. ? cinf*k : min(-k*cinf*near, cinf*1.4); }
+  float h21(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
+  vec4 film(vec4 o){   // o = cor já em sRGB; tudo função só do quadro (render parcial determinístico)
+    if (fOn < .5) return o;
+    vec3 c = o.rgb; float l = dot(c, vec3(.299,.587,.114));
+    c = mix(vec3(l), c, 1. - .22*fWarm);                                   // cor um pouco desbotada
+    c *= mix(vec3(1.), vec3(1.07, 1.0, .88), fWarm);                        // tom quente de filme antigo
+    c = mix(c, c*(1. - .06*fFade) + .035*fFade, 1.);                        // pretos levantados (filme desbotado)
+    float fr = floor(fFrame);
+    c += (h21(gl_FragCoord.xy + fr*37.) - .5) * fGrain * (1.1 - l*.6);      // grão
+    c *= 1. + (h21(vec2(fr, 3.)) - .5) * .05;                               // leve oscilação de brilho do projetor
+    float sx = h21(vec2(floor(fr/2.), 9.)), on = step(1. - .10*fDust, h21(vec2(floor(fr/2.), 5.)));
+    c = mix(c, vec3(.85,.82,.72), on * (1. - smoothstep(0., .0016, abs(vUv.x - sx))) * .35);   // risco vertical raro
+    vec2 q = vUv - .5; c *= 1. - fVig * dot(q, q) * 2.2;                    // vinheta suave
+    return vec4(c, 1.);
+  }
   void main(){
-    float c0 = coc(vUv);
-    if (cinf < .5 || c0 < .6) { gl_FragColor = linearToOutputTexel(vec4(texture2D(src, vUv).rgb, 1.)); return; }
+    vec2 uv = vUv;
+    if (fOn > .5) { float t = fFrame; uv += vec2(sin(t*1.7) + .6*sin(t*.37), .8*sin(t*2.3 + 1.)) * fWeave / res; }   // gate weave
+    float c0 = coc(uv);
+    if (cinf < .5 || c0 < .6) { gl_FragColor = film(linearToOutputTexel(vec4(texture2D(src, uv).rgb, 1.))); return; }
     vec3 acc = vec3(0.); float wsum = 0.;
     for (int i=0;i<48;i++){ float fi = float(i); float r = sqrt((fi+.5)/48.); float a = fi*2.39996;
-      vec2 o = vec2(cos(a), sin(a))*r*c0/res; float cs = coc(vUv+o);
+      vec2 o = vec2(cos(a), sin(a))*r*c0/res; float cs = coc(uv+o);
       float w = smoothstep(r*c0-1.5, r*c0+.5, cs + .5);
-      acc += texture2D(src, vUv+o).rgb*w; wsum += w; }
-    gl_FragColor = linearToOutputTexel(vec4(acc/max(wsum,1e-3), 1.)); }` }));
+      acc += texture2D(src, uv+o).rgb*w; wsum += w; }
+    gl_FragColor = film(linearToOutputTexel(vec4(acc/max(wsum,1e-3), 1.))); }` }));
 // final copy with sRGB handled by the renderer output (we render to screen with linear->sRGB in the shader chunk)
 dofScene.children[0].material.toneMapped = false;
 
@@ -421,7 +441,7 @@ window.renderFrame = (f) => {
   inkU.px.value = 2.5; inkU.flash.value = window.DEBUG_E ? -1 : (C.flash || 0); inkU.vig.value = L.vig ?? 0.22;
   renderer.setRenderTarget(rtInk); renderer.render(inkScene, fsCam);
   // lens
-  dofU.focus.value = D.focus; dofU.cinf.value = D.cinf; dofU.near.value = D.near ?? 1;
+  dofU.fFrame.value = f; dofU.focus.value = D.focus; dofU.cinf.value = D.cinf; dofU.near.value = D.near ?? 1;
   renderer.setRenderTarget(null); renderer.render(dofScene, fsCam);
   return true;
 };

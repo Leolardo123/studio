@@ -1,0 +1,10 @@
+{
+ "id": "pine",
+ "name": "Pinheiro",
+ "description": "Pinheiro de cones empilhados.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "pine",
+ "options": {}
+}

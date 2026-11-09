@@ -1,0 +1,10 @@
+{
+ "id": "crate",
+ "name": "Caixote",
+ "description": "Caixa de madeira.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "crate",
+ "options": {}
+}

@@ -1,0 +1,10 @@
+{
+ "id": "server",
+ "name": "Servidor (rack)",
+ "description": "Racks de data center com gavetas de disco, switch, LEDs que piscam e cabos coloridos (n = nº de racks, 1–3).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "server",
+ "options": {}
+}

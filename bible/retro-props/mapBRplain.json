@@ -1,0 +1,10 @@
+{
+ "id": "mapBRplain",
+ "name": "Mapa do Brasil (limpo)",
+ "description": "O mesmo mapa sem a espiral, com mar extenso em volta; use junto de um furacão.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "mapBRplain",
+ "options": {}
+}

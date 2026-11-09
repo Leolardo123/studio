@@ -36,7 +36,17 @@
     "similarity": 0.75,
     "style": 0.3,
     "speed": 1.05,
-    "creditsPerChar": 1.0
+    "creditsPerChar": 1.0,
+    "providers": {
+      "elevenlabs": {
+        "creditsPerChar": 1.0
+      },
+      "cartesia": {
+        "creditsPerChar": 1.0,
+        "model": "sonic-3",
+        "version": "2026-03-01"
+      }
+    }
   },
   "loudnessLUFS": -14,
   "truePeakdB": -1,

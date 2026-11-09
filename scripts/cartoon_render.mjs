@@ -17,7 +17,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const [slug, mode = "frames", spec = ""] = process.argv.slice(2);
 const opt = (k, d) => { const i = process.argv.indexOf("--" + k); return i > 0 ? process.argv[i + 1] : d; };
 if (!slug) { console.error("Uso: node scripts/cartoon_render.mjs <slug> frames|list|shots [spec] --out <dir>"); process.exit(1); }
-const web = path.join(ROOT, "cartoon", slug, "web");
+const web = path.join(ROOT, fs.existsSync(path.join(ROOT, "retro", slug, "web")) ? "retro" : "cartoon", slug, "web");
 if (!fs.existsSync(path.join(web, "story.js"))) { console.error(`Sem ${web}/story.js: rode python scripts/cartoon_new.py ${slug}`); process.exit(1); }
 const out = path.resolve(opt("out", path.join(ROOT, "out", slug, "frames")));
 const quality = +opt("q", "0.95");
@@ -61,7 +61,7 @@ const srv = http.createServer((q, s) => {
   fs.createReadStream(p).pipe(s);
 }).listen(0);
 await new Promise((r) => srv.on("listening", r));
-const url = `http://127.0.0.1:${srv.address().port}/index.html`;
+const url = `http://127.0.0.1:${srv.address().port}/index.html${process.env.NOCAP ? "?nocap=1" : ""}`;
 
 const browser = await openBrowser("chrome", { browserExecutable: null, chromiumOptions: { gl }, forceDeviceScaleFactor: 1, viewport: { width: 1080, height: 1920, deviceScaleFactor: 1 }, indent: false, logLevel: "error" });
 const pages = [];

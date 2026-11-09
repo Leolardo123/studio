@@ -4,7 +4,7 @@
 Uso: python scripts/master.py <slug> [--draft]   (--draft: 540p rápido, sem masterização)
 """
 import json, os, re, shutil, signal, subprocess, sys, threading, time
-from common import ROOT, load_config, load_episode, out_dir
+from common import ROOT, episode_dir, load_config, load_episode, out_dir
 from gpu import pick_gl
 
 
@@ -151,27 +151,24 @@ def drop_raw(raw, final):
         return False
 
 
-def build_cartoon(slug, draft, raw):
+def build_cartoon(slug, draft, raw, kind="cartoon"):
     """Motor de cartoon (cartoon/<slug>): áudio (stems sintetizados + mix a 50% da voz) -> quadros -> encode -> raw.mp4 / draft.mp4."""
-    proj = ROOT / "cartoon" / slug
+    proj = ROOT / kind / slug
     v = subprocess.run(["node", "scripts/scenes_validate.mjs", slug], cwd=ROOT, capture_output=True, text=True)
     if v.returncode != 0:  # falha cedo, com a lista de problemas, em vez de um render quebrado
         sys.exit(v.stderr.strip() or "cenas inválidas")
     if not (proj / "web" / "story.js").exists():
-        sys.exit(f"Sem cartoon/{slug}/web/story.js: rode python scripts/cartoon_new.py {slug}")
+        sys.exit(f"Sem {kind}/{slug}/web/story.js: rode python scripts/{'retro_new' if kind == 'retro' else 'cartoon_new'}.py {slug}")
     timing = json.loads((proj / "timing.json").read_text())
     total, fps = timing["total"], timing["fps"]
     voice = ROOT / "public" / slug / "voice.wav"
     if not voice.exists():
         sys.exit("Sem voz: rode python scripts/voice.py " + slug)
+    if kind == "retro":   # personagens, cenários e modelos do story.js vão para a bible (aba Assets)
+        subprocess.run(["node", "scripts/retro_bible.mjs", "save", slug], cwd=ROOT, capture_output=True, timeout=120)
     write_progress(slug, stage="audio", label="Montando o áudio (música e SFX a 50% da voz)", pct=0, state="running", draft=draft)
-    env = {**os.environ, "VOICE": str(voice)}
-    mus = load_episode(slug).get("music")   # trilha escolhida na biblioteca (library/music/...): substitui a música sintética
-    if mus and (ROOT / mus).exists():
-        env["MUSIC_FILE"] = str(ROOT / mus)
-    subprocess.run([sys.executable, "audio.py"], cwd=proj, env=env, check=True)
-    mixpy = ROOT / "cartoon" / "kit" / "tools" / "mix.py"
-    subprocess.run([sys.executable, str(mixpy), str(voice), "music.wav", "sfx.wav", "--out", "mix_raw.wav"], cwd=proj, check=True)
+    # áudio em 3 camadas (narração / música / efeitos): stems em out/<slug>/audio e mix.json aplicado por scripts/audio_mix.py
+    run([sys.executable, "scripts/audio_mix.py", slug] + (["--remix"] if os.environ.get("REMIX_ONLY") else []))
     frames = out_dir(slug) / ("frames-draft" if draft else "frames")
     if draft or not os.environ.get("RESUME") and not frames.exists():
         shutil.rmtree(frames, ignore_errors=True)
@@ -201,9 +198,9 @@ def build_cartoon(slug, draft, raw):
     write_progress(slug, stage="encode", label="Codificando o vídeo", pct=100, state="running", draft=draft)
     vf = ["-vf", "scale=540:-2"] if draft else []
     run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", str(frames / "f%05d.jpg"), "-i", str(proj / "mix_raw.wav"),
-         "-map", "0:v:0", "-map", "1:a:0", "-c:v", "libx264", "-preset", "veryfast" if draft else "slow", "-crf", "30" if draft else "17", "-pix_fmt", "yuv420p", *vf,
+         "-map", "0:v:0", "-map", "1:a:0", "-c:v", "libx264", "-preset", "veryfast" if draft else "slow", "-crf", "30" if draft else ("24" if kind == "retro" else "17"), "-pix_fmt", "yuv420p", *vf,
          "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(raw)])
-    if draft or os.environ.get("CLEAN_FRAMES"):   # o cache de quadros do final fica (re-render parcial); CLEAN_FRAMES=1 apaga
+    if draft or os.environ.get("CLEAN_FRAMES") or (kind == "retro" and not os.environ.get("KEEP_FRAMES")):   # o cache de quadros (~2 GB no retro) só fica com KEEP_FRAMES=1; sem ele cada render final refaz tudo
         shutil.rmtree(frames, ignore_errors=True)
 
 
@@ -223,21 +220,29 @@ def main():
         os.environ["FULL_RENDER"] = "1"
     cfg, ep = load_config(), load_episode(slug)
     out = out_dir(slug)
-    cartoon = ep.get("engine") == "cartoon"
+    cartoon = ep.get("engine") in ("cartoon", "retro")
     if not cartoon:
         run(["node", "scripts/sync.mjs"])
     gl = pick_gl()
     print("modo gl:", gl)
     raw = out / ("draft.mp4" if draft else "raw.mp4")
     if cartoon:
-        build_cartoon(slug, draft, raw)
+        build_cartoon(slug, draft, raw, ep.get("engine"))
     else:
         cmd = ["npx", "remotion", "render", "src/index.ts", slug, str(raw), "--props", json.dumps({"slug": slug}), "--codec", "h264", "--crf", "20" if not draft else "30", "--gl", gl]
         if os.environ.get("REMOTION_CONCURRENCY"):
             cmd += ["--concurrency", os.environ["REMOTION_CONCURRENCY"]]
         if draft:
             cmd += ["--scale", "0.5"]
+        use_stems = (episode_dir(slug) / "mix.json").exists()   # o usuário mexeu nas 3 camadas: renderiza sem áudio e mixa por fora (senão o Remotion segue mixando sozinho)
+        if use_stems:
+            run([sys.executable, "scripts/audio_mix.py", slug])
+            silent = out / "video_silent.mp4"
+            cmd[cmd.index(str(raw))] = str(silent); cmd += ["--muted"]
         run_render(cmd, slug, draft)
+        if use_stems:
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(out / "mix_raw.wav"), "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(raw)])
+            silent.unlink(missing_ok=True)
     if draft:
         refresh_scenes(slug)
         write_progress(slug, stage="done", label="Rascunho pronto", pct=100, state="done", draft=True, file=str(raw))

@@ -1,0 +1,10 @@
+{
+ "id": "laptop",
+ "name": "Notebook",
+ "description": "Notebook aberto com teclado e chamada de vídeo na tela.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "laptop",
+ "options": {}
+}

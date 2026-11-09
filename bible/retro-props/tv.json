@@ -1,0 +1,10 @@
+{
+ "id": "tv",
+ "name": "TV de tubo",
+ "description": "Televisor de madeira com antena em V; h=0 chuvisco animado, h=1 transmissão ao vivo.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "tv",
+ "options": {}
+}

@@ -1,0 +1,10 @@
+{
+ "id": "radio",
+ "name": "Rádio antigo",
+ "description": "Rádio de madeira com alto-falante, mostrador de sintonia e botões.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "radio",
+ "options": {}
+}

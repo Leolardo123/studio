@@ -1,0 +1,10 @@
+{
+ "id": "tree",
+ "name": "Árvore",
+ "description": "Árvore low poly com copa de folhas em pixel art.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "tree",
+ "options": {}
+}

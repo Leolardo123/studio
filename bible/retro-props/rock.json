@@ -1,0 +1,10 @@
+{
+ "id": "rock",
+ "name": "Pedra",
+ "description": "Rocha facetada com textura de pedra pixelada.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "rock",
+ "options": {}
+}

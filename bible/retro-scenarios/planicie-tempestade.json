@@ -1,0 +1,55 @@
+{
+ "id": "planicie-tempestade",
+ "name": "Planície em tempestade",
+ "description": "Campo aberto sob céu verde-acinzentado de supercélula.",
+ "palette": {
+  "sky": "#4a5a50",
+  "horizon": "#a8b0a0",
+  "fog": "#a0a898",
+  "light": "#e0e8d8"
+ },
+ "source": "episodio:maior-tornado-da-terra",
+ "env": {
+  "name": "Planície em tempestade",
+  "description": "Campo aberto sob céu verde-acinzentado de supercélula.",
+  "preset": "meadow",
+  "sky": [
+   "#4a5a50",
+   "#a8b0a0"
+  ],
+  "fog": [
+   "#a0a898",
+   16,
+   70
+  ],
+  "light": {
+   "amb": 0.95,
+   "sun": 0.9,
+   "dir": [
+    3,
+    6,
+    4
+   ],
+   "col": "#e0e8d8"
+  },
+  "scatter": [
+   {
+    "type": "bush",
+    "n": 14,
+    "r0": 4,
+    "r1": 30
+   },
+   {
+    "type": "cloud",
+    "n": 8,
+    "r0": 20,
+    "r1": 50,
+    "y": [
+     10,
+     18
+    ],
+    "color": "#8a948a"
+   }
+  ]
+ }
+}

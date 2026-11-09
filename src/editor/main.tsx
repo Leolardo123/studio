@@ -215,7 +215,9 @@ const App: React.FC = () => {
   };
   const ticks: number[] = []; for (let t = 0; t <= total / fps; t += zoom < 0.4 ? 10 : zoom < 1.2 ? 5 : 1) ticks.push(t);
 
-  const assetIds = ["placeholder", ...Object.keys(fresh.assets || {})];
+  const isVid = (a: any) => /\.(mp4|webm|mov|m4v)$/i.test(a?.file || "");
+  const assetIds = ["placeholder", ...Object.keys(fresh.assets || {}).filter((k) => !isVid(fresh.assets[k]))];
+  const clipIds = Object.keys(fresh.assets || {}).filter((k) => isVid(fresh.assets[k]));
   const styleIds = Object.keys(fresh.bible.styles || {});
 
   const field = (label: string, el: React.ReactNode) => <label className="f"><span>{label}</span>{el}</label>;
@@ -241,6 +243,15 @@ const App: React.FC = () => {
         {(cur.overlays || []).map((o: any, oi: number) => {
           const set = (k: string, v: any) => upd((s) => { s.overlays[oi][k] = v; });
           if (o.type === "photo") return <div key={oi}>{field("Foto sobreposta", <select value={o.src} onChange={(e) => set("src", e.target.value)}>{assetIds.map((i) => <option key={i}>{i}</option>)}</select>)}</div>;
+          if (o.type === "clip") {
+            const num = (k: string, label: string, step = 0.1) => field(label, <input type="number" step={step} value={o[k] ?? ""} onChange={(e) => set(k, e.target.value === "" ? undefined : +e.target.value)} />);
+            return <div key={oi}>
+              {field("Clipe sobreposto", <select value={o.src} onChange={(e) => set("src", e.target.value)}>{!clipIds.includes(o.src) && <option value={o.src}>{o.src}</option>}{clipIds.map((i) => <option key={i}>{i}</option>)}</select>)}
+              {num("startAt", "Começa no clipe em (s)")}{num("endAt", "Termina no clipe em (s)")}{num("in", "Entra no shot em (s)")}{num("out", "Sai do shot em (s)")}
+              {num("w", "Largura (%)", 1)}{num("x", "Posição X (%)", 1)}{num("y", "Posição Y (%)", 1)}
+              <label className="f"><span>Com som</span><input type="checkbox" checked={o.muted === false} onChange={(e) => set("muted", !e.target.checked)} /></label>
+            </div>;
+          }
           return <div key={oi}>{field(o.type === "stat" ? "Número (overlay)" : "Texto (overlay)", <input value={o.type === "stat" ? o.value ?? "" : o.text ?? o.label ?? ""} onChange={(e) => set(o.type === "stat" ? "value" : o.text !== undefined ? "text" : "label", e.target.value)} />)}</div>;
         })}
       </div>
@@ -319,4 +330,44 @@ const App: React.FC = () => {
   );
 };
 
-createRoot(document.getElementById("root")!).render(<App />);
+/* ---- modo prévia (?mode=preview): só o Player, controlado pelo editor universal por postMessage ----
+   {type:"seek",frame} · {type:"cuts",ends:[fim de cada shot]} · o host responde {type:"preview-ready"} e {type:"frame",frame}. O áudio é mudo aqui (o editor toca as 3 faixas). */
+const PreviewHost: React.FC = () => {
+  const [fresh, setFresh] = useState<any>(null);
+  const [doc, setDoc] = useState<Doc | null>(null);
+  const player = useRef<PlayerRef>(null);
+  useEffect(() => { api(`/api/episode/${SLUG}`).then((j) => { setFresh(j); setDoc({ episode: j.episode, timeline: j.timeline }); }).catch(() => {}); }, []);
+  useEffect(() => {
+    const on = (e: MessageEvent) => {
+      const m: any = e.data || {};
+      if (m.type === "seek") player.current?.seekTo(Math.max(0, Math.round(m.frame)));
+      else if (m.type === "cuts" && Array.isArray(m.ends)) setDoc((d) => {
+        if (!d) return d; const n = clone(d), S: Shot[] = n.timeline.shots; let from = 0;
+        S.forEach((s, i) => { const end = i === S.length - 1 ? n.timeline.durationInFrames : m.ends[i] + 1; s.from = from; s.dur = Math.max(1, end - from); from = end; });
+        return n;
+      });
+    };
+    window.addEventListener("message", on);
+    try { window.parent.postMessage({ type: "preview-ready" }, "*"); } catch {}
+    return () => window.removeEventListener("message", on);
+  }, []);
+  useEffect(() => {
+    const p = player.current; if (!p) return;
+    const onF = (e: any) => { try { window.parent.postMessage({ type: "frame", frame: e.detail.frame }, "*"); } catch {} };
+    p.addEventListener("frameupdate", onF); return () => p.removeEventListener("frameupdate", onF);
+  }, [fresh]);
+  const inputProps = useMemo(() => ({ slug: SLUG, rev: Math.random() }), [doc]);
+  if (!doc || !fresh) return <div className="boot">Carregando prévia…</div>;
+  inject(SLUG, fresh, doc);
+  const tl = doc.timeline;
+  return (
+    <div style={{ width: "100vw", height: "100vh", background: "#000", display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <div style={{ aspectRatio: `${tl.width}/${tl.height}`, height: "100%", maxWidth: "100%" }}>
+        <Player ref={player} component={Episode as any} inputProps={inputProps} durationInFrames={tl.durationInFrames} fps={tl.fps} compositionWidth={tl.width} compositionHeight={tl.height}
+          style={{ width: "100%", height: "100%" }} acknowledgeRemotionLicense initiallyMuted controls={false} clickToPlay={false} />
+      </div>
+    </div>
+  );
+};
+
+createRoot(document.getElementById("root")!).render(q.get("mode") === "preview" ? <PreviewHost /> : <App />);

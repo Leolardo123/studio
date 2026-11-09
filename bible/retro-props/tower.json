@@ -1,0 +1,10 @@
+{
+ "id": "tower",
+ "name": "Torre",
+ "description": "Torre de pedra com telhado cônico.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "tower",
+ "options": {}
+}

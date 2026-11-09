@@ -33,7 +33,7 @@ if (exists(epDir)) {
     const d = path.join(epDir, slug);
     if (!fs.statSync(d).isDirectory() || !exists(path.join(d, "episode.json"))) continue;
     const e = { episode: readJSON(path.join(d, "episode.json")) };
-    if (e.episode.engine === "cartoon" || e.episode.engine === "imported") continue;  // motores próprios: não entram no Remotion
+    if (e.episode.engine === "cartoon" || e.episode.engine === "retro" || e.episode.engine === "imported") continue;  // motores próprios: não entram no Remotion
     if (exists(path.join(d, "words.json"))) e.words = readJSON(path.join(d, "words.json"));
     if (exists(path.join(d, "assets.json"))) e.assets = readJSON(path.join(d, "assets.json"));
     if (exists(path.join(d, "timeline.json"))) e.timeline = readJSON(path.join(d, "timeline.json"));
@@ -64,7 +64,7 @@ for (const [slug, e] of Object.entries(episodes)) {
   // Modo misto: shots com engine "explainer" (cenas 2D) e overlays "photo" em shots 3D usam look + assets.json.
   const known = new Set(Object.keys(e.assets ?? {}).concat(["placeholder"]));
   const warnImg = (s, src) => { if (src && !known.has(src)) warnings.push(`${slug}/${s.id}: imagem "${src}" sem arquivo (rode: python scripts/fetch_assets.py ${slug})`); };
-  const needsLook = (ep.shots ?? []).some((s) => s.engine === "explainer" || (s.overlays ?? []).some((o) => o.type === "photo"));
+  const needsLook = (ep.shots ?? []).some((s) => s.engine === "explainer" || (s.overlays ?? []).some((o) => o.type === "photo" || o.type === "clip"));
   if (needsLook && ep.look && !bible.looks[ep.look]) problems.push(`${slug}: look "${ep.look}" não existe em bible/looks`);
   if (needsLook && !ep.look) warnings.push(`${slug}: tem cenas explicativas/fotos mas sem "look" no episódio (usando padrão)`);
   for (const s of ep.shots ?? []) {
@@ -72,7 +72,7 @@ for (const [slug, e] of Object.entries(episodes)) {
       for (const L of s.layers ?? []) warnImg(s, L.src);
       continue;
     }
-    for (const o of s.overlays ?? []) if (o.type === "photo") warnImg(s, o.src);
+    for (const o of s.overlays ?? []) if (o.type === "photo" || o.type === "clip") warnImg(s, o.src);
     if (s.style && !bible.styles[s.style]) problems.push(`${slug}/${s.id}: estilo "${s.style}" não existe`);
     if (s.scenario && !bible.scenarios[s.scenario]) problems.push(`${slug}/${s.id}: cenário "${s.scenario}" não existe`);
     for (const a of s.actors ?? []) if (!bible.characters[a.char]) problems.push(`${slug}/${s.id}: personagem "${a.char}" não existe em bible/characters`);

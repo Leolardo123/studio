@@ -1,0 +1,21 @@
+{
+ "id": "friend",
+ "name": "Friend",
+ "description": "Personagem low poly do episódio evolucao-da-comunicacao-retro: chapéu/cabelo hair, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#c99067",
+  "body": "#6a8a4a",
+  "legs": "#4a3a2a",
+  "hair": "#1a1410",
+  "accent": "#d9b060"
+ },
+ "source": "episodio:evolucao-da-comunicacao-retro",
+ "def": {
+  "skin": "#c99067",
+  "body": "#6a8a4a",
+  "legs": "#4a3a2a",
+  "hat": "hair",
+  "hair": "#1a1410",
+  "accent": "#d9b060"
+ }
+}

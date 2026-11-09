@@ -1,0 +1,22 @@
+{
+ "id": "scib",
+ "name": "SciB",
+ "description": "Personagem low poly do episódio exemplo-explicativo-retro: chapéu/cabelo hair, cabeça box, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#d9a074",
+  "body": "#7a5aa0",
+  "legs": "#2a2a40",
+  "hair": "#2a1a10",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:exemplo-explicativo-retro",
+ "def": {
+  "skin": "#d9a074",
+  "body": "#7a5aa0",
+  "legs": "#2a2a40",
+  "hat": "hair",
+  "hair": "#2a1a10",
+  "accent": "#ffd93b",
+  "head": "box"
+ }
+}

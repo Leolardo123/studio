@@ -3,9 +3,10 @@
  "engine": "lowpoly",
  "fps": 30,
  "total": 1696,
- "generated": "2026-11-04T20:28:06.166Z",
+ "generated": "2026-11-05T20:31:48.101Z",
  "valid": true,
  "errors": [],
+ "warnings": [],
  "scenes": [
   {
    "id": "S1",

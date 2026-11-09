@@ -1,0 +1,10 @@
+{
+ "id": "fence",
+ "name": "Cerca",
+ "description": "Trecho de cerca de madeira.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "fence",
+ "options": {}
+}

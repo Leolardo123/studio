@@ -1,0 +1,10 @@
+{
+ "id": "snowpine",
+ "name": "Pinheiro nevado",
+ "description": "Pinheiro com neve nos galhos.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "snowpine",
+ "options": {}
+}

@@ -1,0 +1,10 @@
+{
+ "id": "smartphone",
+ "name": "Smartphone",
+ "description": "Celular de tela cheia com relógio, notificações e apps, flutuando sobre uma base de holograma.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "smartphone",
+ "options": {}
+}

@@ -1,0 +1,22 @@
+{
+ "id": "zztest-wiz",
+ "name": "Wiz",
+ "description": "Personagem do episódio zztest.",
+ "palette": {
+  "skin": "#e8b88a",
+  "body": "#5a3fa8",
+  "legs": "#2a1f5a",
+  "accent": "#7a5aff"
+ },
+ "source": "episodio:zztest",
+ "def": {
+  "skin": "#e8b88a",
+  "body": "#5a3fa8",
+  "legs": "#2a1f5a",
+  "hat": "cone",
+  "accent": "#7a5aff",
+  "head": "tall",
+  "torso": "cone",
+  "scale": 1.1
+ }
+}

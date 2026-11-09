@@ -1,0 +1,10 @@
+{
+ "id": "hurricane",
+ "name": "Furacão (partículas)",
+ "description": "Ciclone tropical em espiral com olho e parede do olho, visto melhor de cima. Parâmetros: power, dir (-1 = horário, hemisfério sul), tilt, lift.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "hurricane",
+ "options": {}
+}

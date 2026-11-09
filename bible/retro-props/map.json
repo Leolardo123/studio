@@ -1,0 +1,10 @@
+{
+ "id": "map",
+ "name": "Mapa pixelado",
+ "description": "Mapa-múndi estilizado em pixel art, deitado no chão (continentes verde e amarelo sobre o mar).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "map",
+ "options": {}
+}

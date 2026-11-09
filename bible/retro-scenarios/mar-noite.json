@@ -1,0 +1,43 @@
+{
+ "id": "mar-noite",
+ "name": "Mar aberto (noite)",
+ "description": "Oceano escuro sob céu noturno.",
+ "palette": {
+  "sky": "#05051a",
+  "horizon": "#2a3a7a",
+  "fog": "#1a2a60"
+ },
+ "source": "episodio:exemplo-explicativo-retro",
+ "env": {
+  "name": "Mar aberto (noite)",
+  "description": "Oceano escuro sob céu noturno.",
+  "preset": "night",
+  "ground": {
+   "tex": "water",
+   "tile": 40,
+   "size": 160
+  },
+  "sky": [
+   "#05051a",
+   "#2a3a7a"
+  ],
+  "fog": [
+   "#1a2a60",
+   14,
+   60
+  ],
+  "scatter": [
+   {
+    "type": "cloud",
+    "n": 6,
+    "r0": 20,
+    "r1": 50,
+    "y": [
+     10,
+     16
+    ],
+    "color": "#8a9ad8"
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "mar-dia",
+ "name": "Mar aberto (dia)",
+ "description": "Oceano de pixels azuis sob céu claro, com nuvens.",
+ "palette": {
+  "sky": "#4aa8ff",
+  "horizon": "#bfe8ff",
+  "fog": "#bfe8ff"
+ },
+ "source": "episodio:exemplo-explicativo-retro",
+ "env": {
+  "name": "Mar aberto (dia)",
+  "description": "Oceano de pixels azuis sob céu claro, com nuvens.",
+  "preset": "meadow",
+  "ground": {
+   "tex": "water",
+   "tile": 40,
+   "size": 160
+  },
+  "sky": [
+   "#4aa8ff",
+   "#bfe8ff"
+  ],
+  "fog": [
+   "#bfe8ff",
+   20,
+   70
+  ],
+  "scatter": [
+   {
+    "type": "cloud",
+    "n": 8,
+    "r0": 20,
+    "r1": 50,
+    "y": [
+     10,
+     18
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "id": "vila-costeira",
+ "name": "Vila costeira",
+ "description": "Casas de tijolo, árvores e céu nublado.",
+ "palette": {
+  "sky": "#7a7a9a",
+  "horizon": "#c4c8da",
+  "fog": "#c4c8da",
+  "light": "#e8ecff"
+ },
+ "source": "episodio:exemplo-explicativo-retro",
+ "env": {
+  "name": "Vila costeira",
+  "description": "Casas de tijolo, árvores e céu nublado.",
+  "preset": "meadow",
+  "sky": [
+   "#7a7a9a",
+   "#c4c8da"
+  ],
+  "fog": [
+   "#c4c8da",
+   14,
+   55
+  ],
+  "light": {
+   "amb": 1,
+   "sun": 1,
+   "dir": [
+    3,
+    6,
+    4
+   ],
+   "col": "#e8ecff"
+  },
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 18,
+    "r0": 8,
+    "r1": 34
+   },
+   {
+    "type": "bush",
+    "n": 14,
+    "r0": 4,
+    "r1": 26
+   },
+   {
+    "type": "cloud",
+    "n": 8,
+    "r0": 20,
+    "r1": 50,
+    "y": [
+     10,
+     18
+    ],
+    "color": "#9aa2bc"
+   }
+  ],
+  "props": [
+   {
+    "type": "house",
+    "pos": [
+     -3.6,
+     0,
+     -3
+    ],
+    "s": 1,
+    "rot": 15
+   },
+   {
+    "type": "house",
+    "pos": [
+     3.8,
+     0,
+     -4.4
+    ],
+    "s": 1.1,
+    "rot": -20
+   },
+   {
+    "type": "house",
+    "pos": [
+     0.4,
+     0,
+     -8
+    ],
+    "s": 1,
+    "rot": 5
+   }
+  ]
+ }
+}

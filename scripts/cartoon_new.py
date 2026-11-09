@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Cria (ou atualiza) o projeto de cartoon de um episódio: cartoon/<slug>/ a partir do kit (cartoon/kit).
 
-Uso: python scripts/cartoon_new.py <slug> [--force]
+Uso: python scripts/cartoon_new.py <slug> [--force] [--style 70]
+--style 70 (ou "look": "70s" no episode.json, skill cartoon-anos-70) liga o filtro de filme anos 70 (`export const FILM` no story.js).
 Requer que voice.py já tenha rodado (episodes/<slug>/words.json e public/<slug>/voice.wav).
 Cria cartoon/<slug>/{web/, audio.py, timing.json, work/words.json, work/phrases.json}.
 Sem --force, se web/ já existe só atualiza timing.json e work/*.json (o story.js e o mundo não são sobrescritos).
@@ -26,6 +27,7 @@ def main():
     dest = ROOT / "cartoon" / slug
     web = dest / "web"
     (dest / "work").mkdir(parents=True, exist_ok=True)
+    look70 = ("--style" in sys.argv and sys.argv[sys.argv.index("--style") + 1:][:1] == ["70"]) or ep.get("look") == "70s"
     fresh = force or not web.exists()
     if fresh:
         shutil.rmtree(web, ignore_errors=True)
@@ -34,6 +36,9 @@ def main():
             if f.is_file():
                 shutil.copy(f, web / f.name)
         shutil.copy(KIT / "example/soldier/story.js", web / "story.js")
+        if look70:
+            with open(web / "story.js", "a") as fh:
+                fh.write("\n// Look filme anos 70 (skill cartoon-anos-70): MANTENHA esta linha ao reescrever o story.js. Knobs: grain, weave (px), vig, warm, fade, dust (0-1).\nexport const FILM = { on: true, grain: 0.05, weave: 0.4, vig: 0.2, warm: 0.5, fade: 0.5, dust: 0.5 };\n")
         shutil.copy(KIT / "template/audio.py", dest / "audio.py")
         shutil.copy(KIT / "vendor/three.module.js", web / "lib/three.module.js")
         js = subprocess.run(["node", "-e", "const m=require('node:module'),fs=require('fs');process.stdout.write(m.stripTypeScriptTypes(fs.readFileSync(process.argv[1],'utf8'),{mode:'transform'}))", str(KIT / "vendor/toon.ts")],

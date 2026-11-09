@@ -1,0 +1,96 @@
+{
+ "id": "cidade-pequena",
+ "name": "Cidade pequena",
+ "description": "Casinhas de tijolo sob céu de tempestade, para comparar escala.",
+ "palette": {
+  "sky": "#4a5a50",
+  "horizon": "#a8b0a0",
+  "fog": "#a0a898",
+  "light": "#e0e8d8"
+ },
+ "source": "episodio:maior-tornado-da-terra",
+ "env": {
+  "name": "Cidade pequena",
+  "description": "Casinhas de tijolo sob céu de tempestade, para comparar escala.",
+  "preset": "meadow",
+  "sky": [
+   "#4a5a50",
+   "#a8b0a0"
+  ],
+  "fog": [
+   "#a0a898",
+   16,
+   70
+  ],
+  "light": {
+   "amb": 0.95,
+   "sun": 0.9,
+   "dir": [
+    3,
+    6,
+    4
+   ],
+   "col": "#e0e8d8"
+  },
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 12,
+    "r0": 6,
+    "r1": 30
+   }
+  ],
+  "props": [
+   {
+    "type": "house",
+    "pos": [
+     -3,
+     0,
+     -3
+    ],
+    "s": 0.6,
+    "rot": 15
+   },
+   {
+    "type": "house",
+    "pos": [
+     -1.2,
+     0,
+     -3.4
+    ],
+    "s": 0.6,
+    "rot": -10
+   },
+   {
+    "type": "house",
+    "pos": [
+     0.6,
+     0,
+     -2.8
+    ],
+    "s": 0.6,
+    "rot": 5
+   },
+   {
+    "type": "house",
+    "pos": [
+     2.4,
+     0,
+     -3.3
+    ],
+    "s": 0.6,
+    "rot": -20
+   },
+   {
+    "type": "house",
+    "pos": [
+     4,
+     0,
+     -2.6
+    ],
+    "s": 0.6,
+    "rot": 10
+   }
+  ]
+ }
+}

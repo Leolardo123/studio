@@ -1,0 +1,10 @@
+{
+ "id": "dustdevil",
+ "name": "Redemoinho de poeira",
+ "description": "Pequeno redemoinho de poeira, sem nuvem.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "dustdevil",
+ "options": {}
+}

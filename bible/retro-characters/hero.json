@@ -1,0 +1,19 @@
+{
+ "id": "hero",
+ "name": "Hero",
+ "description": "Personagem low poly do episódio _test: chapéu/cabelo cap, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#f5c9a0",
+  "body": "#d94a3c",
+  "legs": "#2f3f8f",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:_test",
+ "def": {
+  "skin": "#f5c9a0",
+  "body": "#d94a3c",
+  "legs": "#2f3f8f",
+  "hat": "cap",
+  "accent": "#ffd93b"
+ }
+}

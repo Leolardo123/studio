@@ -1,5 +1,48 @@
+# --- segredos e configuração local ---
 .env
+keys.json
+voice.default.json
+channels.json
+.yt-cache.json
+
+# --- dependências e builds ---
 node_modules
+src/generated/data.json
+__pycache__/
+*.pyc
+
+# --- saídas de render e mídia (vídeos, áudio, miniaturas) ---
 out
 public/*/
-src/generated/data.json
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.mp3
+*.wav
+*.m4a
+*.ogg
+
+# --- criado pela ferramenta ---
+# biblioteca de imagens, clipes e músicas do usuário
+/library/
+# vídeos baixados, frames, legendas e análises da engenharia reversa
+/reverse/
+# binários baixados (yt-dlp)
+/tools/
+# fotos geradas dos modelos
+/bible/previews/
+# perfis de voz
+/bible/voices/
+
+# --- roteiros e projetos de cada vídeo (episódios e cenas de cartoon/retro); os kits ficam versionados ---
+/episodes/*/
+/cartoon/*/
+!/cartoon/kit/
+/retro/*/
+!/retro/kit/
+
+# --- sistema ---
+.DS_Store
+Thumbs.db

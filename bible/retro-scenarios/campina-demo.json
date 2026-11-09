@@ -1,0 +1,12 @@
+{
+ "id": "campina-demo",
+ "name": "Campina do demo",
+ "description": "Campina com flores e nuvens.",
+ "palette": {},
+ "source": "episodio:_test",
+ "env": {
+  "name": "Campina do demo",
+  "description": "Campina com flores e nuvens.",
+  "preset": "meadow"
+ }
+}

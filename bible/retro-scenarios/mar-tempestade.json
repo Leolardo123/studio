@@ -1,0 +1,54 @@
+{
+ "id": "mar-tempestade",
+ "name": "Mar de tempestade",
+ "description": "Oceano sob céu cinza e chuvoso.",
+ "palette": {
+  "sky": "#5a5a7a",
+  "horizon": "#a8aec8",
+  "fog": "#a8aec8",
+  "light": "#dfe4ff"
+ },
+ "source": "episodio:exemplo-explicativo-retro",
+ "env": {
+  "name": "Mar de tempestade",
+  "description": "Oceano sob céu cinza e chuvoso.",
+  "preset": "meadow",
+  "ground": {
+   "tex": "water",
+   "tile": 40,
+   "size": 160
+  },
+  "sky": [
+   "#5a5a7a",
+   "#a8aec8"
+  ],
+  "fog": [
+   "#a8aec8",
+   16,
+   60
+  ],
+  "light": {
+   "amb": 0.95,
+   "sun": 0.9,
+   "dir": [
+    3,
+    6,
+    4
+   ],
+   "col": "#dfe4ff"
+  },
+  "scatter": [
+   {
+    "type": "cloud",
+    "n": 10,
+    "r0": 16,
+    "r1": 46,
+    "y": [
+     8,
+     14
+    ],
+    "color": "#9aa2bc"
+   }
+  ]
+ }
+}

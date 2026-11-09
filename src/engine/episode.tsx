@@ -92,7 +92,7 @@ export const Episode: React.FC<{ slug: string; noCaptions?: boolean }> = ({ slug
   const au = ep.timeline.audio ?? {};
   // Modo misto: cenas explicativas (fotos reais, mapas, números) entre cenas 3D. Usam `episode.look` (opcional).
   const look = bible.looks?.[ep.episode.look] ?? {};
-  const mixed = (ep.episode.shots ?? []).some((s: any) => isExplainerShot(s) || (s.overlays ?? []).some((o: any) => o.type === "photo"));
+  const mixed = (ep.episode.shots ?? []).some((s: any) => isExplainerShot(s) || (s.overlays ?? []).some((o: any) => o.type === "photo" || o.type === "clip"));
   const Gate = mixed ? FontGate : React.Fragment;
   return (
     <Gate>

@@ -1,0 +1,10 @@
+{
+ "id": "tornado",
+ "name": "Tornado (partículas)",
+ "description": "Funil de partículas com nuvem-mãe, poeira no chão, destroços girando, chuva e raios. Parâmetros: grow (desce da nuvem), power, dir, flash.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "tornado",
+ "options": {}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "scribe",
+ "name": "Scribe",
+ "description": "Personagem low poly do episódio evolucao-da-comunicacao-retro: chapéu/cabelo beanie, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#f5c9a0",
+  "body": "#e8e8f0",
+  "legs": "#8a6a3a",
+  "accent": "#c8a02a"
+ },
+ "source": "episodio:evolucao-da-comunicacao-retro",
+ "def": {
+  "skin": "#f5c9a0",
+  "body": "#e8e8f0",
+  "legs": "#8a6a3a",
+  "hat": "beanie",
+  "accent": "#c8a02a"
+ }
+}

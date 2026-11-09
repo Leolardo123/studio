@@ -1,0 +1,19 @@
+{
+ "id": "vil1",
+ "name": "Vil1",
+ "description": "Personagem low poly do episódio exemplo-explicativo-retro: chapéu/cabelo cap, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#f5c9a0",
+  "body": "#d9a441",
+  "legs": "#3a5a8a",
+  "accent": "#b8402a"
+ },
+ "source": "episodio:exemplo-explicativo-retro",
+ "def": {
+  "skin": "#f5c9a0",
+  "body": "#d9a441",
+  "legs": "#3a5a8a",
+  "hat": "cap",
+  "accent": "#b8402a"
+ }
+}

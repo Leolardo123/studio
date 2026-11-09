@@ -28,7 +28,7 @@ if (epJson.engine === "imported") {  // vídeo avulso: quadro em thumbnail.frame
   console.log(`thumb.jpg e thumb-16x9.jpg gerados do vídeo (${t}s)`);
   process.exit(r.status ?? 0);
 }
-if (epJson.engine === "cartoon") {  // cartoon: o frame da miniatura (thumbnail.frame, padrão o 1º shot) vira 9:16; o 16:9 usa o mesmo quadro sobre fundo desfocado
+if (epJson.engine === "cartoon" || epJson.engine === "retro") {  // cartoon: o frame da miniatura (thumbnail.frame, padrão o 1º shot) vira 9:16; o 16:9 usa o mesmo quadro sobre fundo desfocado
   const { spawnSync } = await import("node:child_process");
   const dir = path.join(ROOT, "out", slug), tmp = path.join(dir, "thumb-src");
   fs.mkdirSync(dir, { recursive: true });

@@ -1,0 +1,10 @@
+{
+ "id": "coin",
+ "name": "Moeda",
+ "description": "Moeda dourada que gira.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "coin",
+ "options": {}
+}

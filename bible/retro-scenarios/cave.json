@@ -1,0 +1,16 @@
+{
+ "id": "cave",
+ "name": "Caverna",
+ "description": "Rocha escura com estalagmites e cristais coloridos.",
+ "palette": {
+  "sky": "#0a0614",
+  "horizon": "#1a0f2a",
+  "fog": "#120a1e",
+  "light": "#9a8aff"
+ },
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "cave"
+ }
+}

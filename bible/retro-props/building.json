@@ -1,0 +1,10 @@
+{
+ "id": "building",
+ "name": "Prédio",
+ "description": "Prédio com janelas acesas (cidade neon).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "building",
+ "options": {}
+}

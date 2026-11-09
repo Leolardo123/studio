@@ -1,0 +1,10 @@
+{
+ "id": "phone",
+ "name": "Telefone de disco",
+ "description": "Telefone vermelho com disco de furos, fone no gancho e fio espiral.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "phone",
+ "options": {}
+}

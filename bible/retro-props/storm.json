@@ -1,0 +1,10 @@
+{
+ "id": "storm",
+ "name": "Tempestade",
+ "description": "Apelido de furacão (hurricane).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "storm",
+ "options": {}
+}

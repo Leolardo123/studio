@@ -1,0 +1,12 @@
+{
+ "id": "zztest-campina-demo",
+ "name": "Campina do demo",
+ "description": "Campina com flores e nuvens.",
+ "palette": {},
+ "source": "episodio:zztest",
+ "env": {
+  "name": "Campina do demo",
+  "description": "Campina com flores e nuvens.",
+  "preset": "meadow"
+ }
+}

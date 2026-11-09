@@ -18,12 +18,13 @@ const frames = fi >= 0 ? args.slice(fi + 1).map(Number) : [];
 const ids = args.slice(1, fi >= 0 ? fi : undefined);
 
 const epJson = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "episodes", slug, "episode.json"), "utf8")); } catch { return {}; } })();
-if (epJson.engine === "cartoon") {  // motor de cartoon: um still por shot de cartoon/<slug>/web/story.js
+if (epJson.engine === "cartoon" || epJson.engine === "retro") {  // motor de cartoon: um still por shot de cartoon/<slug>/web/story.js
   const { spawnSync } = await import("node:child_process");
   const outDir = path.join(ROOT, "out", slug, "board");  // não apaga o board: stills de outras cenas são preservados
   const a = frames.length ? ["list", frames.join(",")] : ["shots", ...(ids.length ? ["--only", ids.join(",")] : [])];
   const r = spawnSync("node", [path.join(ROOT, "scripts/cartoon_render.mjs"), slug, ...a, "--out", outDir, "--q", "0.85"], { stdio: "inherit", cwd: ROOT });
   if (!r.status) spawnSync("node", [path.join(ROOT, "scripts/scenes_index.mjs"), slug], { stdio: "ignore", cwd: ROOT });
+  if (!r.status && epJson.engine === "retro") spawnSync("node", [path.join(ROOT, "scripts/retro_bible.mjs"), "save", slug], { stdio: "inherit", cwd: ROOT });   // modelos do episódio -> aba Assets
   process.exit(r.status ?? 1);
 }
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, "src/generated/data.json"), "utf8"));

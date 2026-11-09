@@ -1,0 +1,43 @@
+{
+ "id": "rio-em-chamas",
+ "name": "Rio em chamas",
+ "description": "Noite alaranjada com água escura e reflexo de fogo.",
+ "palette": {
+  "sky": "#1a0a08",
+  "horizon": "#8a3a1a",
+  "fog": "#5a2a14",
+  "light": "#ffb070"
+ },
+ "source": "episodio:rio-que-pegou-fogo",
+ "env": {
+  "name": "Rio em chamas",
+  "description": "Noite alaranjada com água escura e reflexo de fogo.",
+  "preset": "night",
+  "ground": {
+   "tex": "water",
+   "tile": 40,
+   "size": 160,
+   "color": "#3a2a22"
+  },
+  "sky": [
+   "#1a0a08",
+   "#8a3a1a"
+  ],
+  "fog": [
+   "#5a2a14",
+   12,
+   52
+  ],
+  "light": {
+   "amb": 1,
+   "sun": 1,
+   "dir": [
+    2,
+    5,
+    3
+   ],
+   "col": "#ffb070"
+  },
+  "scatter": []
+ }
+}

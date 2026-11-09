@@ -1,0 +1,10 @@
+{
+ "id": "pillar",
+ "name": "Pilar",
+ "description": "Coluna de pedra com capitel.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "pillar",
+ "options": {}
+}

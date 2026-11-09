@@ -1,0 +1,10 @@
+{
+ "id": "mapBR",
+ "name": "Mapa da América do Sul (Brasil)",
+ "description": "Mapa pixelado detalhado da América do Sul com o Brasil em destaque, rios, plataforma continental e espiral onde o Catarina nasceu (marker:false remove a espiral).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "mapBR",
+ "options": {}
+}

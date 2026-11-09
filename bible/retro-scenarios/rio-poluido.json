@@ -1,0 +1,55 @@
+{
+ "id": "rio-poluido",
+ "name": "Rio poluído",
+ "description": "Água marrom sob céu de fumaça alaranjada.",
+ "palette": {
+  "sky": "#5a4a3a",
+  "horizon": "#c8885a",
+  "fog": "#b88a60",
+  "light": "#ffd0a0"
+ },
+ "source": "episodio:rio-que-pegou-fogo",
+ "env": {
+  "name": "Rio poluído",
+  "description": "Água marrom sob céu de fumaça alaranjada.",
+  "preset": "meadow",
+  "ground": {
+   "tex": "water",
+   "tile": 40,
+   "size": 160,
+   "color": "#8a6a3a"
+  },
+  "sky": [
+   "#5a4a3a",
+   "#c8885a"
+  ],
+  "fog": [
+   "#b88a60",
+   14,
+   60
+  ],
+  "light": {
+   "amb": 0.95,
+   "sun": 0.9,
+   "dir": [
+    3,
+    6,
+    4
+   ],
+   "col": "#ffd0a0"
+  },
+  "scatter": [
+   {
+    "type": "cloud",
+    "n": 8,
+    "r0": 18,
+    "r1": 46,
+    "y": [
+     8,
+     14
+    ],
+    "color": "#6a5a50"
+   }
+  ]
+ }
+}

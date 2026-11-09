@@ -1,0 +1,10 @@
+{
+ "id": "lamp",
+ "name": "Poste",
+ "description": "Poste de luz com lâmpada acesa.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "lamp",
+ "options": {}
+}

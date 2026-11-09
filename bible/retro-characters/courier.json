@@ -1,0 +1,19 @@
+{
+ "id": "courier",
+ "name": "Courier",
+ "description": "Personagem low poly do episódio evolucao-da-comunicacao-retro: chapéu/cabelo cap, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#e8b88a",
+  "body": "#b8402a",
+  "legs": "#2a3a5a",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:evolucao-da-comunicacao-retro",
+ "def": {
+  "skin": "#e8b88a",
+  "body": "#b8402a",
+  "legs": "#2a3a5a",
+  "hat": "cap",
+  "accent": "#ffd93b"
+ }
+}

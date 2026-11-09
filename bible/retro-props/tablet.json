@@ -1,0 +1,10 @@
+{
+ "id": "tablet",
+ "name": "Tábua de argila",
+ "description": "Tábua de argila com escrita cuneiforme.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "tablet",
+ "options": {}
+}

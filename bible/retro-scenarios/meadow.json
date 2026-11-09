@@ -1,0 +1,16 @@
+{
+ "id": "meadow",
+ "name": "Campina",
+ "description": "Gramado verde, árvores, arbustos, flores e nuvens sob céu azul.",
+ "palette": {
+  "sky": "#4aa8ff",
+  "horizon": "#bfe8ff",
+  "fog": "#bfe8ff",
+  "light": "#fff3d0"
+ },
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "meadow"
+ }
+}

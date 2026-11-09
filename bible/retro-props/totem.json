@@ -1,0 +1,89 @@
+{
+ "id": "totem",
+ "name": "Totem",
+ "description": "Totem de três blocos com olhos brilhantes.",
+ "palette": {
+  "0": "#8a5530",
+  "1": "#a87442",
+  "2": "#d94a3c",
+  "3": "#ffd93b",
+  "4": "#ffd93b"
+ },
+ "source": "episodio:_test",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.7,
+    0.6,
+    0.7
+   ],
+   "pos": [
+    0,
+    0.3,
+    0
+   ],
+   "color": "#8a5530",
+   "tex": "wood"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "pos": [
+    0,
+    0.9,
+    0
+   ],
+   "color": "#a87442",
+   "tex": "wood"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.4,
+    0.5,
+    4
+   ],
+   "pos": [
+    0,
+    1.45,
+    0
+   ],
+   "color": "#d94a3c"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.12,
+    0.12,
+    0.05
+   ],
+   "pos": [
+    -0.14,
+    0.95,
+    0.31
+   ],
+   "color": "#ffd93b",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.12,
+    0.12,
+    0.05
+   ],
+   "pos": [
+    0.14,
+    0.95,
+    0.31
+   ],
+   "color": "#ffd93b",
+   "basic": true
+  }
+ ]
+}

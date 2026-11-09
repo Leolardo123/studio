@@ -1,0 +1,21 @@
+{
+ "id": "evolucao-da-comunicacao-retro-hero",
+ "name": "Hero",
+ "description": "Personagem do episódio evolucao-da-comunicacao-retro.",
+ "palette": {
+  "skin": "#e8b88a",
+  "body": "#8a6a4a",
+  "legs": "#5a4030",
+  "hair": "#2a1810",
+  "accent": "#c9a070"
+ },
+ "source": "episodio:evolucao-da-comunicacao-retro",
+ "def": {
+  "skin": "#e8b88a",
+  "body": "#8a6a4a",
+  "legs": "#5a4030",
+  "hat": "hair",
+  "hair": "#2a1810",
+  "accent": "#c9a070"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "id": "wall",
+ "name": "Parede de tijolos",
+ "description": "Parede/bloqueio de tijolos para diagramas.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "wall",
+ "options": {}
+}

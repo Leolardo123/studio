@@ -1,0 +1,16 @@
+{
+ "id": "night",
+ "name": "Cidade à noite",
+ "description": "Prédios com janelas acesas, postes e céu estrelado.",
+ "palette": {
+  "sky": "#05051a",
+  "horizon": "#2a1a5a",
+  "fog": "#1a1040",
+  "light": "#9ab0ff"
+ },
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "night"
+ }
+}

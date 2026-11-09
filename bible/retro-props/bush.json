@@ -1,0 +1,10 @@
+{
+ "id": "bush",
+ "name": "Arbusto",
+ "description": "Arbusto redondo de folhas.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "bush",
+ "options": {}
+}

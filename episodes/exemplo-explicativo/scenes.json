@@ -3,10 +3,11 @@
  "engine": "explainer",
  "fps": 30,
  "total": 0,
- "generated": "2026-11-04T20:28:06.186Z",
+ "generated": "2026-11-05T16:35:46.392Z",
  "valid": false,
  "errors": [
   "sem timeline.json (rode voz + plan.py + sync.mjs)"
  ],
+ "warnings": [],
  "scenes": []
 }

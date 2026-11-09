@@ -7,7 +7,7 @@ import { Scenario } from "./world";
 import { FrameCtx, PaletteCtx, StyleCtx } from "./context";
 import { gradeColor } from "./util";
 import { SceneCtx } from "../explainer/ctx";
-import { Layer, PhotoLayer } from "../explainer/layers";
+import { ClipLayer, Layer, PhotoLayer } from "../explainer/layers";
 
 export type Bible = { characters: Record<string, any>; scenarios: Record<string, any>; styles: Record<string, any> };
 
@@ -57,6 +57,16 @@ const PhotoOverlay: React.FC<{ o: any; slug: string; look: any; assets: any; dur
   return (
     <SceneCtx.Provider value={{ slug, look, assets, ov, dur }}>
       <Layer L={L}><PhotoLayer L={L} /></Layer>
+    </SceneCtx.Provider>
+  );
+};
+
+/** Overlay de clipe (vídeo) sobre a cena 3D: `{type:"clip", src, x, y, w, in, out, startAt, endAt, muted, volume, rate, fit, frame, credit}`; `src` é um asset de vídeo (assets.json). */
+const ClipOverlay: React.FC<{ o: any; slug: string; look: any; assets: any; dur: number; ov?: number }> = ({ o, slug, look, assets, dur, ov = 0 }) => {
+  const L = { x: 50, y: 50, w: 60, enter: "pop", frame: "plain", ...o, kind: "clip" };
+  return (
+    <SceneCtx.Provider value={{ slug, look, assets, ov, dur }}>
+      <Layer L={L}><ClipLayer L={L} /></Layer>
     </SceneCtx.Provider>
   );
 };
@@ -140,7 +150,9 @@ export const Shot: React.FC<{ shot: any; bible: Bible; defaultStyle: string; def
       {(shot.overlays ?? []).map((o: any, i: number) =>
         o.type === "photo"
           ? <PhotoOverlay key={i} o={o} slug={slug} look={look} assets={assets} dur={dur} ov={ov} />
-          : <Overlay key={i} o={o} frame={frame} style={style} />)}
+          : o.type === "clip"
+            ? <ClipOverlay key={i} o={o} slug={slug} look={look} assets={assets} dur={dur} ov={ov} />
+            : <Overlay key={i} o={o} frame={frame} style={style} />)}
     </AbsoluteFill>
   );
 };

@@ -243,8 +243,36 @@ export const AnnotLayer: React.FC<{ L: any }> = ({ L }) => {
 /* ---------------------------------------------------------------- Vídeo (arquivo local) */
 export const VideoLayer: React.FC<{ L: any }> = ({ L }) => {
   const { slug, assets, look } = useScene();
-  const { width } = useVideoConfig();
+  const { width, fps } = useVideoConfig();
   const a = assets[L.src];
   if (!a?.file) return <div style={{ background: "#222", color: "#fff", padding: 20, aspectRatio: "16/9" }}>vídeo ausente: {L.src}</div>;
-  return <div style={{ borderRadius: 10 * width / 1080, overflow: "hidden", boxShadow: "0 16px 34px rgba(0,0,0,.35)" }}><OffthreadVideo src={staticFile(`${slug}/assets/${a.file}`)} muted={L.muted !== false} startFrom={Math.round((L.startAt ?? 0) * 30)} style={{ width: "100%", display: "block" }} /></div>;
+  return <div style={{ borderRadius: 10 * width / 1080, overflow: "hidden", boxShadow: "0 16px 34px rgba(0,0,0,.35)" }}><OffthreadVideo src={staticFile(`${slug}/assets/${a.file}`)} muted={L.muted !== false} startFrom={Math.round((L.startAt ?? 0) * fps)} style={{ width: "100%", display: "block" }} /></div>;
+};
+
+/* ---------------------------------------------------------------- Clipe (vídeo) sobreposto: mesmos campos da foto + startAt/endAt/volume/rate/fit */
+export const ClipLayer: React.FC<{ L: any }> = ({ L }) => {
+  const { slug, assets, look } = useScene();
+  const { fps, width } = useVideoConfig();
+  const a = assets[L.src];
+  const px = width / 1080;
+  const aspect = L.aspect ?? (a?.width && a?.height ? a.width / a.height : 16 / 9);
+  const frameKind = L.frame ?? look.frame ?? "plain";
+  const credit = a?.credit && L.credit !== false && look.showCredits !== false ? a.credit : null;
+  const muted = L.muted !== false;
+  const startFrom = Math.max(0, Math.round((L.startAt ?? 0) * fps));
+  const endAt = L.endAt != null ? Math.max(startFrom + 1, Math.round(L.endAt * fps)) : undefined;
+  const radius = frameKind === "plain" ? 0 : 10 * px;
+  return (
+    <div style={{ position: "relative", width: "100%", aspectRatio: String(aspect), overflow: "hidden", background: "#222", borderRadius: radius, boxShadow: frameKind === "plain" ? undefined : "0 16px 34px rgba(0,0,0,.35)", border: frameKind === "paper" ? `${6 * px}px solid ${col(look, "paper", "#fff")}` : undefined }}>
+      {a?.file ? (
+        <OffthreadVideo src={staticFile(`${slug}/assets/${a.file}`)} muted={muted} volume={muted ? 0 : (L.volume ?? 1)} playbackRate={L.rate ?? 1} startFrom={startFrom} endAt={endAt}
+          style={{ width: "100%", height: "100%", objectFit: L.fit ?? "cover", display: "block" }} />
+      ) : (
+        <div style={{ position: "absolute", inset: 0, display: "grid", placeItems: "center", color: "#fff", fontFamily: FONT(look, "body"), fontSize: 26 * px, textAlign: "center", padding: 20 * px, background: `linear-gradient(135deg, ${col(look, "accent")}, ${col(look, "accent2")})` }}>clipe ausente: {L.src}</div>
+      )}
+      {credit && (
+        <div style={{ position: "absolute", left: 0, bottom: 0, maxWidth: "100%", padding: `${3 * px}px ${8 * px}px`, background: "rgba(0,0,0,.55)", color: "#fff", fontFamily: FONT(look, "body"), fontSize: 15 * px, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{credit}</div>
+      )}
+    </div>
+  );
 };

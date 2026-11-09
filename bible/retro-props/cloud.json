@@ -1,0 +1,10 @@
+{
+ "id": "cloud",
+ "name": "Nuvem",
+ "description": "Nuvem fofa de esferas facetadas.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "cloud",
+ "options": {}
+}

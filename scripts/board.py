@@ -9,7 +9,7 @@ def board_cartoon(slug):
     board = out_dir(slug) / "board"
     idx = json.loads((board / "index.json").read_text())
     ep = load_episode(slug)
-    phr = json.loads((ROOT / "cartoon" / slug / "work" / "phrases.json").read_text())["phrases"]
+    phr = json.loads((ROOT / ("retro" if ep.get("engine") == "retro" else "cartoon") / slug / "work" / "phrases.json").read_text())["phrases"]
     cells = []
     for s in idx["shots"]:
         f = board / f"{s['id']}.jpg"
@@ -34,7 +34,7 @@ def board_cartoon(slug):
 
 def main():
     slug = sys.argv[1]
-    if load_episode(slug).get("engine") == "cartoon":
+    if load_episode(slug).get("engine") in ("cartoon", "retro"):
         return board_cartoon(slug)
     ep, tl = load_episode(slug), json.loads((episode_dir(slug) / "timeline.json").read_text())
     board = out_dir(slug) / "board"

@@ -1,0 +1,19 @@
+{
+ "id": "bombeiro",
+ "name": "Bombeiro",
+ "description": "Personagem low poly do episódio rio-que-pegou-fogo: chapéu/cabelo helmet, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#e8b88a",
+  "body": "#c8301a",
+  "legs": "#2a2a3a",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:rio-que-pegou-fogo",
+ "def": {
+  "skin": "#e8b88a",
+  "body": "#c8301a",
+  "legs": "#2a2a3a",
+  "hat": "helmet",
+  "accent": "#ffd93b"
+ }
+}

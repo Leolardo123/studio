@@ -1,0 +1,48 @@
+{
+ "id": "rio-limpo",
+ "name": "Rio limpo",
+ "description": "Água azul-esverdeada sob céu claro.",
+ "palette": {
+  "sky": "#4aa8ff",
+  "horizon": "#bfe8ff",
+  "fog": "#bfe8ff"
+ },
+ "source": "episodio:rio-que-pegou-fogo",
+ "env": {
+  "name": "Rio limpo",
+  "description": "Água azul-esverdeada sob céu claro.",
+  "preset": "meadow",
+  "ground": {
+   "tex": "water",
+   "tile": 40,
+   "size": 160
+  },
+  "sky": [
+   "#4aa8ff",
+   "#bfe8ff"
+  ],
+  "fog": [
+   "#bfe8ff",
+   20,
+   70
+  ],
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 12,
+    "r0": 8,
+    "r1": 30
+   },
+   {
+    "type": "cloud",
+    "n": 8,
+    "r0": 20,
+    "r1": 50,
+    "y": [
+     10,
+     18
+    ]
+   }
+  ]
+ }
+}

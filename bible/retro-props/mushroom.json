@@ -1,0 +1,10 @@
+{
+ "id": "mushroom",
+ "name": "Cogumelo",
+ "description": "Cogumelo vermelho clássico.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "mushroom",
+ "options": {}
+}

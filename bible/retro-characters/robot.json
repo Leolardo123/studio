@@ -1,0 +1,20 @@
+{
+ "id": "robot",
+ "name": "Robot",
+ "description": "Personagem low poly do episódio evolucao-da-comunicacao-retro: chapéu/cabelo none, cabeça box, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#aab4c4",
+  "body": "#6a7a8a",
+  "legs": "#3a4250",
+  "accent": "#3ff0ff"
+ },
+ "source": "episodio:evolucao-da-comunicacao-retro",
+ "def": {
+  "skin": "#aab4c4",
+  "body": "#6a7a8a",
+  "legs": "#3a4250",
+  "hat": "none",
+  "head": "box",
+  "accent": "#3ff0ff"
+ }
+}

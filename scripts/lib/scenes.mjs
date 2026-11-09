@@ -11,18 +11,20 @@ const P = (...a) => path.join(ROOT, ...a);
 
 export const loadEpisode = (slug) => rj(P("episodes", slug, "episode.json"));
 export const engineOf = (ep) => ep?.engine || "lowpoly";
+/** Pasta do projeto de motores próprios: retro/<slug> (skill retro-crt-short) ou cartoon/<slug>. */
+export const projDir = (slug) => (loadEpisode(slug)?.engine === "retro" ? "retro" : "cartoon");
 
 /** Palavras (s) do episódio: words.json do episódio ou work/words.json do cartoon. */
 function wordsOf(slug) {
   const w = rj(P("episodes", slug, "words.json"));
   if (w?.words) return w.words.map((x) => ({ w: x.w, s: x.start, e: x.end }));
-  const c = rj(P("cartoon", slug, "work", "words.json"));
+  const c = rj(P(projDir(slug), slug, "work", "words.json"));
   return Array.isArray(c) ? c : [];
 }
 const lineFor = (words, a, b, fps) => words.filter((x) => { const f = Math.round(x.s * fps); return f >= a && f <= b + 1; }).map((x) => x.w).join(" ");
 
 async function storyOf(slug) {
-  const f = P("cartoon", slug, "web", "story.js");
+  const f = P(projDir(slug), slug, "web", "story.js");
   if (!fs.existsSync(f)) return { error: `cartoon/${slug}/web/story.js não existe (rode scripts/cartoon_new.py ${slug})` };
   try { return { mod: await import(pathToFileURL(f).href + "?t=" + Date.now()) }; }
   catch (e) { return { error: `story.js não carrega: ${String(e.message || e).split("\n")[0]}` }; }
@@ -34,13 +36,17 @@ export async function buildScenes(slug) {
   if (!ep) return { engine: "", fps: 30, total: 0, scenes: [], errors: [`episodes/${slug}/episode.json não existe`] };
   const engine = engineOf(ep), words = wordsOf(slug), errors = [], warnings = [];
   let fps = 30, total = 0, raw = [];
-  if (engine === "cartoon") {
+  if (engine === "cartoon" || engine === "retro") {
     const st = await storyOf(slug);
     if (st.error) errors.push(st.error);
     else {
       fps = st.mod.FPS || 30; total = st.mod.TOTAL || 0;
       raw = (st.mod.SHOTS || []).map((s) => ({ id: s.id, a: s.a, b: s.b, note: s.light ? `luz: ${s.light}` : "", key: s.key }));
-      const tj = rj(P("cartoon", slug, "timing.json"));
+      if (engine === "retro") {   // cortes feitos no editor (web/edits.json "cuts": {id:{a,b}}) valem sobre o story.js, que não é tocado
+        const cuts = rj(P("retro", slug, "web", "edits.json"), {})?.cuts || {};
+        raw = raw.map((s) => (cuts[s.id] ? { ...s, a0: s.a, b0: s.b, a: cuts[s.id].a, b: cuts[s.id].b } : s));
+      }
+      const tj = rj(P(projDir(slug), slug, "timing.json"));
       if (tj?.total && tj.total !== total) (Math.abs(tj.total - total) <= 2 ? warnings : errors).push(`TOTAL do story.js (${total}) difere do timing.json (${tj.total})${Math.abs(tj.total - total) <= 2 ? " (diferença de arredondamento)" : ": a voz mudou? rode scripts/cartoon_new.py " + slug}`);
     }
   } else if (engine === "imported") {
@@ -54,11 +60,11 @@ export async function buildScenes(slug) {
       raw = (tl.shots || []).map((s) => ({ id: s.id, a: s.from, b: s.from + s.dur - 1, note: (ep.shots || []).find((x) => x.id === s.id)?.note || "" }));
     }
   }
-  const dirty = new Set(rj(P("cartoon", slug, "work", "dirty.json"), []));
+  const dirty = new Set(rj(P(projDir(slug), slug, "work", "dirty.json"), []));
   const scenes = raw.map((s) => {
     const still = P("out", slug, "board", `${s.id}.jpg`);
     const has = fs.existsSync(still);
-    return { id: s.id, a: s.a, b: s.b, dur: s.b - s.a + 1, line: lineFor(words, s.a, s.b, fps), note: s.note || "", key: s.key ?? null,
+    return { id: s.id, a: s.a, b: s.b, a0: s.a0, b0: s.b0, dur: s.b - s.a + 1, line: lineFor(words, s.a, s.b, fps), note: s.note || "", key: s.key ?? null,
       still: has ? path.relative(ROOT, still) : null, stillMtime: has ? Math.round(fs.statSync(still).mtimeMs) : 0,
       status: dirty.has(s.id) ? "alterada" : has ? "ok" : "sem-still" };
   });

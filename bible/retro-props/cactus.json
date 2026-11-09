@@ -1,0 +1,10 @@
+{
+ "id": "cactus",
+ "name": "Cacto",
+ "description": "Cacto de braços para cenários de deserto.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "cactus",
+ "options": {}
+}
