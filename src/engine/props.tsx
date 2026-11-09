@@ -244,6 +244,78 @@ export const Prop: React.FC<{ spec: PropSpec; frame: number; seed?: number }> = 
         {bumps}
       </group>); break;
     }
+    case "rack": {
+      // Rack de servidores de IA: caixa escura com gavetas, LEDs piscando e cabos; origem no chão.
+      const bodyC = col(0, "#23262e"), unitC = col(1, "#3a3f4a");
+      const leds = [];
+      for (let u = 0; u < 9; u++) for (let k = 0; k < 3; k++) {
+        const c = ["#35ff6a", "#ffb02e", "#3fe0ff"][(Math.floor(frame / 7) + u * 2 + k) % 3];
+        leds.push(<React.Fragment key={`${u}-${k}`}>{P({ geo: "box", size: [.05, .05, .03], pos: [-.2 + k * .1, .18 + u * .2, .315], color: c, emissive: true }, c)}</React.Fragment>);
+      }
+      body = (<group>
+        {P({ geo: "box", size: [.7, 2.0, .62], pos: [0, 1.0, 0], color: bodyC }, bodyC)}
+        {Array.from({ length: 9 }, (_, u) => <React.Fragment key={u}>{P({ geo: "box", size: [.62, .16, .04], pos: [0, .18 + u * .2, .31], color: unitC }, unitC)}</React.Fragment>)}
+        {leds}
+        {P({ geo: "cyl", size: [.03, .03, .8, 5], pos: [-.26, .45, .33], color: "#3a7ad8" }, "#3a7ad8")}{P({ geo: "cyl", size: [.03, .03, .7, 5], pos: [.0, .4, .33], color: "#d8a43a" }, "#d8a43a")}{P({ geo: "cyl", size: [.03, .03, .8, 5], pos: [.26, .45, .33], color: "#3ac86a" }, "#3ac86a")}
+      </group>); break;
+    }
+    case "gpu": {
+      // Placa de vídeo de IA: placa verde, carenagem escura, dois ventiladores e contatos dourados.
+      const spin = (frame * 14) % 360;
+      body = (<group>
+        {P({ geo: "box", size: [1.3, .07, .6], pos: [0, .04, 0], color: "#1f6a3a" }, "#1f6a3a")}
+        {P({ geo: "box", size: [1.2, .2, .56], pos: [0, .17, 0], color: "#23262e" }, "#23262e")}
+        {[-.3, .3].map((x, i) => <React.Fragment key={i}>{P({ geo: "cyl", size: [.23, .23, .05, 12], pos: [x, .29, 0], color: "#4a4f5a" }, "#4a4f5a")}{[0, 60, 120].map((a, j) => <React.Fragment key={j}>{P({ geo: "box", size: [.4, .03, .06], pos: [x, .32, 0], rot: [0, a + spin * (i ? -1 : 1), 0], color: "#9aa2ac" }, "#9aa2ac")}</React.Fragment>)}</React.Fragment>)}
+        {P({ geo: "box", size: [.55, .04, .1], pos: [-.2, -.0, .36], color: "#e8b53a", emissive: true }, "#e8b53a")}
+        {P({ geo: "box", size: [.26, .05, .02], pos: [.45, .2, .29], color: "#76ff3a", emissive: true }, "#76ff3a")}
+      </group>); break;
+    }
+    case "turbine": {
+      // Turbina a gás (geradora): corpo cilíndrico, entrada, chaminé alta e fumaça subindo.
+      const puffs = [0, 1, 2, 3, 4].map((i) => { const ph = ((frame * 0.012 + i * 0.2) % 1); return (
+        <mesh key={i} position={[.6, 2.3 + ph * 3.2, 0]} scale={[.4 + ph * .9, .35 + ph * .8, .4 + ph * .9]}><icosahedronGeometry args={[1, 0]} /><Mat color={ph < .5 ? "#6a6a72" : "#b0b0b8"} opacity={1 - ph * .6} /></mesh>); });
+      body = (<group>
+        {P({ geo: "cyl", size: [.55, .55, 2.2, 10], pos: [0, .75, 0], rot: [0, 0, 90], color: "#7a8288" }, "#7a8288")}
+        {P({ geo: "cone", size: [.5, .6, 10], pos: [-1.35, .75, 0], rot: [0, 0, 90], color: "#4a525a" }, "#4a525a")}
+        {P({ geo: "cyl", size: [.28, .34, 2.2, 8], pos: [.6, 1.9, 0], color: "#5a6268" }, "#5a6268")}
+        {P({ geo: "box", size: [2.4, .2, 1.1], pos: [0, .1, 0], color: "#3a3f46" }, "#3a3f46")}
+        {P({ geo: "box", size: [.8, .3, .04], pos: [-.2, .85, .56], color: "#ffd93b" }, "#ffd93b")}
+        {puffs}
+      </group>); break;
+    }
+    case "meter": {
+      // Medidor de energia de parede: mostrador com ponteiro (val 0..1), zona vermelha.
+      const v = Math.max(0, Math.min(1, spec.val ?? 0.4)), a = -135 + v * 270;
+      body = (<group>
+        {P({ geo: "box", size: [1.1, 1.1, .16], pos: [0, .55, 0], color: "#ece8e0" }, "#ece8e0")}
+        {P({ geo: "cyl", size: [.42, .42, .04, 16], pos: [0, .6, .1], rot: [90, 0, 0], color: "#fffbe8" }, "#fffbe8")}
+        {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => { const r = ((-135 + i * 33.75) * Math.PI) / 180, c = i > 5 ? "#c9302c" : "#222222"; return <React.Fragment key={i}>{P({ geo: "box", size: [.04, .1, .02], pos: [Math.sin(r) * .34, .6 + Math.cos(r) * .34, .13], rot: [0, 0, -(-135 + i * 33.75)], color: c }, c)}</React.Fragment>; })}
+        <group position={[0, .6, .14]} rotation={[0, 0, (-a * Math.PI) / 180 + (v > .9 ? Math.sin(frame * 1.7) * .06 : 0)]}>{P({ geo: "box", size: [.04, .4, .02], pos: [0, .2, 0], color: "#c9302c" }, "#c9302c")}</group>
+        {P({ geo: "box", size: [.9, .16, .02], pos: [0, .12, .1], color: "#222222" }, "#222222")}
+      </group>); break;
+    }
+    case "torch": {
+      // Tocha de desenho animado: cabo de madeira e chama laranja piscando.
+      const k = 1 + Math.sin(frame * 0.6 + (seed || 0)) * 0.18;
+      body = (<group>
+        {P({ geo: "cyl", size: [.04, .05, 1.1, 5], pos: [0, .55, 0], color: "#7a5a32" }, "#7a5a32")}
+        <group position={[0, 1.2, 0]} scale={[1, k, 1]}>{P({ geo: "cone", size: [.14, .42, 5], pos: [0, .2, 0], color: "#ff7a2a", emissive: true }, "#ff7a2a")}{P({ geo: "cone", size: [.08, .26, 5], pos: [0, .15, 0], color: "#ffd93b", emissive: true }, "#ffd93b")}</group>
+      </group>); break;
+    }
+    case "pitchfork": {
+      body = (<group>
+        {P({ geo: "cyl", size: [.035, .04, 1.3, 5], pos: [0, .65, 0], color: "#7a5a32" }, "#7a5a32")}
+        {P({ geo: "box", size: [.36, .04, .04], pos: [0, 1.32, 0], color: "#8a939c" }, "#8a939c")}
+        {[-.16, 0, .16].map((x, i) => <React.Fragment key={i}>{P({ geo: "box", size: [.035, .3, .035], pos: [x, 1.48, 0], color: "#8a939c" }, "#8a939c")}</React.Fragment>)}
+      </group>); break;
+    }
+    case "placard": {
+      body = (<group>
+        {P({ geo: "cyl", size: [.03, .03, 1.2, 5], pos: [0, .6, 0], color: "#7a5a32" }, "#7a5a32")}
+        {P({ geo: "box", size: [.9, .6, .05], pos: [0, 1.3, 0], color: col(0, "#f4f0e0") }, col(0, "#f4f0e0"))}
+        {P({ geo: "box", size: [.7, .12, .06], pos: [0, 1.4, .01], color: "#c9302c" }, "#c9302c")}{P({ geo: "box", size: [.5, .1, .06], pos: [0, 1.2, .01], color: "#222222" }, "#222222")}
+      </group>); break;
+    }
     case "stove": {
       // Fogão a lenha do séc. XIX: caixa escura com porta, pé e chaminé; origem no chão.
       const ironC = col(0, "#3a3f46"), pipeC = col(1, "#4a4f56"), emberC = col(2, "#ff8a3d");

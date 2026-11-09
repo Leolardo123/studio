@@ -1,0 +1,19 @@
+{
+ "id": "turista",
+ "name": "Turista",
+ "description": "Personagem low poly do episódio falha-de-san-andreas: chapéu/cabelo cap, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#e8b88a",
+  "body": "#ff9a2a",
+  "legs": "#2a4a8a",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:falha-de-san-andreas",
+ "def": {
+  "skin": "#e8b88a",
+  "body": "#ff9a2a",
+  "legs": "#2a4a8a",
+  "hat": "cap",
+  "accent": "#ffd93b"
+ }
+}

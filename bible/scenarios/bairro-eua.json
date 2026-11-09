@@ -1,0 +1,113 @@
+{
+ "id": "bairro-eua",
+ "name": "Bairro nos EUA",
+ "description": "Vizinhança suburbana com casinhas e árvores, rua cinza ao centro.",
+ "palette": {
+  "ground": "#7fb35a",
+  "groundAlt": "#6a9a4a",
+  "foliage": "#5f9a44",
+  "foliage2": "#79b354",
+  "trunk": "#7a5a32",
+  "rock": "#a49e94",
+  "flower": "#f4e28a"
+ },
+ "ground": {
+  "size": 120,
+  "seg": 48,
+  "terrain": "fbm",
+  "amp": 1.4,
+  "flatRadius": 9,
+  "seed": 57,
+  "rim": 6,
+  "color": "$ground",
+  "colorAlt": "$groundAlt",
+  "colorAccent": "#a8c471",
+  "tex": "grass",
+  "texRep": 40
+ },
+ "fog": {
+  "color": "#dfeadf",
+  "near": 55,
+  "far": 190
+ },
+ "ridges": [
+  {
+   "radius": 88,
+   "height": 9,
+   "seed": 4,
+   "color": "#6fa050",
+   "top": "#93bd63",
+   "segments": 56
+  }
+ ],
+ "scatter": [
+  {
+   "kind": "tree",
+   "count": 10,
+   "ring": [
+    9,
+    45
+   ],
+   "scale": [
+    2.2,
+    3.4
+   ],
+   "seed": 21
+  },
+  {
+   "kind": "bush",
+   "count": 8,
+   "ring": [
+    8,
+    35
+   ],
+   "scale": [
+    0.6,
+    1.1
+   ],
+   "seed": 9
+  }
+ ],
+ "props": [
+  {
+   "kind": "hut",
+   "pos": [
+    -7,
+    0,
+    -8
+   ],
+   "scale": 2.2,
+   "rotY": 20
+  },
+  {
+   "kind": "hut",
+   "pos": [
+    -1.5,
+    0,
+    -11
+   ],
+   "scale": 2.2,
+   "rotY": -5
+  },
+  {
+   "kind": "hut",
+   "pos": [
+    5,
+    0,
+    -9
+   ],
+   "scale": 2.4,
+   "rotY": -25
+  },
+  {
+   "kind": "hut",
+   "pos": [
+    10,
+    0,
+    -6
+   ],
+   "scale": 2.0,
+   "rotY": 30
+  }
+ ]
+}

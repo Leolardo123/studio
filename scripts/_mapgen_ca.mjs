@@ -1,0 +1,24 @@
+import fs from 'node:fs';
+import { feature } from 'topojson-client';
+import { geoConicConformal } from 'd3-geo';
+const topo = JSON.parse(fs.readFileSync('node_modules/world-atlas/countries-10m.json', 'utf8'));
+const fc = feature(topo, topo.objects.countries);
+const cs = fc.features.filter((f) => ['United States of America', 'Mexico'].includes(f.properties.name));
+const W = 288, H = 320, lonA = -125.4, lonB = -113.2, latA = 31.6, latB = 42.7;
+const proj = geoConicConformal().parallels([34, 40]).rotate([119, 0]).center([0, 37]);
+proj.scale(1).translate([0, 0]);
+const pp = [[lonA, latA], [lonB, latA], [lonA, latB], [lonB, latB]].map((p) => proj(p));
+const xs = pp.map((p) => p[0]), ys = pp.map((p) => p[1]);
+const s = Math.min(W / (Math.max(...xs) - Math.min(...xs)), H / (Math.max(...ys) - Math.min(...ys)));
+proj.scale(s).translate([W / 2 - s * (Math.max(...xs) + Math.min(...xs)) / 2, H / 2 - s * (Math.max(...ys) + Math.min(...ys)) / 2]);
+const P = (arr) => arr.map(([lo, la]) => { const q = proj([lo, la]); return [Math.round(q[0] * 10) / 10, Math.round(q[1] * 10) / 10]; });
+const rings = {};
+for (const c of cs) { const g = c.geometry, polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+  rings[c.properties.name] = polys.map((poly) => poly.map((ring) => { const o = []; for (const [lo, la] of ring) { if (lo < lonA - 6 || lo > lonB + 6 || la < latA - 4 || la > latB + 4) continue; const q = proj([lo, la]); if (q) o.push([Math.round(q[0] * 10) / 10, Math.round(q[1] * 10) / 10]); } return o; }).filter((r) => r.length > 2)); }
+const CA = [[-124.2,42.0],[-120.0,42.0],[-120.0,39.0],[-114.63,35.0],[-114.57,34.8],[-114.13,34.3],[-114.43,34.1],[-114.72,33.4],[-114.5,33.0],[-114.72,32.72],[-117.12,32.53],[-117.25,32.9],[-117.4,33.3],[-117.9,33.6],[-118.4,33.75],[-118.5,34.03],[-119.2,34.15],[-119.9,34.4],[-120.5,34.45],[-120.65,34.9],[-120.65,35.15],[-121.3,35.65],[-121.9,36.3],[-121.95,36.6],[-122.1,36.95],[-122.5,37.2],[-122.5,37.8],[-122.9,38.0],[-123.0,38.3],[-123.7,38.95],[-123.8,39.6],[-124.35,40.3],[-124.1,41.0],[-124.2,42.0]];
+const FAULT = [[-124.3,40.4],[-123.7,38.95],[-122.9,38.0],[-122.5,37.7],[-122.3,37.4],[-121.6,36.8],[-120.6,35.8],[-119.6,35.0],[-118.9,34.8],[-118.0,34.4],[-117.5,34.25],[-116.6,34.0],[-116.0,33.6],[-115.7,33.2]];
+const C = { 'SAN FRANCISCO': [-122.42,37.77], 'LOS ANGELES': [-118.24,34.05], 'SAN DIEGO': [-117.16,32.72], SACRAMENTO: [-121.49,38.58] };
+const LAB = { 'OCEANO PACIFICO': [-124.0,35.6], NEVADA: [-116.6,38.6], ARIZONA: [-113.9,33.9], MEXICO: [-115.6,32.0], CALIFORNIA: [-120.4,37.1], OREGON: [-122.0,42.4] };
+const out = { cal: { W, H, rings, ca: P(CA), fault: P(FAULT), cities: Object.fromEntries(Object.entries(C).map(([k, v]) => [k, P([v])[0]])), labels: Object.fromEntries(Object.entries(LAB).map(([k, v]) => [k, P([v])[0]])) } };
+fs.writeFileSync('retro/falha-de-san-andreas/web/mapdata.js', 'export const MAPS = ' + JSON.stringify(out) + ';\n');
+console.log(out.cal.cities, out.cal.labels, out.cal.fault.length);

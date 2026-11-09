@@ -204,6 +204,29 @@ def build_cartoon(slug, draft, raw, kind="cartoon"):
         shutil.rmtree(frames, ignore_errors=True)
 
 
+def build_ps2(slug, draft, raw):
+    """Motor ps2 (ps2/<slug>): áudio -> quadros (scripts/ps2_render.mjs) -> encode -> raw.mp4 / draft.mp4. Independente de cartoon/retro/lowpoly."""
+    proj = ROOT / "ps2" / slug
+    if not (proj / "web" / "story.js").exists():
+        sys.exit(f"Sem ps2/{slug}/web/story.js: rode python scripts/ps2_new.py {slug}")
+    timing = json.loads((proj / "timing.json").read_text())
+    total, fps = timing["total"], timing["fps"]
+    if not (ROOT / "public" / slug / "voice.wav").exists():
+        sys.exit("Sem voz: rode python scripts/voice.py " + slug)
+    write_progress(slug, stage="audio", label="Montando o áudio (música e SFX a 50% da voz)", pct=0, state="running", draft=draft)
+    run([sys.executable, "scripts/audio_mix.py", slug] + (["--remix"] if os.environ.get("REMIX_ONLY") else []))
+    frames = out_dir(slug) / ("frames-draft" if draft else "frames")
+    shutil.rmtree(frames, ignore_errors=True)
+    frames.mkdir(parents=True, exist_ok=True)
+    run_render(["node", "scripts/ps2_render.mjs", slug, "frames", f"0-{total - 1}", "--out", str(frames), "--q", "0.8" if draft else "0.95"], slug, draft)
+    write_progress(slug, stage="encode", label="Codificando o vídeo", pct=100, state="running", draft=draft)
+    vf = ["-vf", "scale=540:-2"] if draft else []
+    run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", str(frames / "f%05d.jpg"), "-i", str(proj / "mix_raw.wav"),
+         "-map", "0:v:0", "-map", "1:a:0", "-c:v", "libx264", "-preset", "veryfast" if draft else "slow", "-crf", "30" if draft else "17", "-pix_fmt", "yuv420p", *vf,
+         "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(raw)])
+    shutil.rmtree(frames, ignore_errors=True)
+
+
 def refresh_scenes(slug):
     """Mantém episodes/<slug>/scenes.json (usado pelo painel Cenas) em dia; nunca derruba o render."""
     try:
@@ -220,13 +243,16 @@ def main():
         os.environ["FULL_RENDER"] = "1"
     cfg, ep = load_config(), load_episode(slug)
     out = out_dir(slug)
-    cartoon = ep.get("engine") in ("cartoon", "retro")
+    ps2 = ep.get("engine") == "ps2"
+    cartoon = ep.get("engine") in ("cartoon", "retro") or ps2
     if not cartoon:
         run(["node", "scripts/sync.mjs"])
     gl = pick_gl()
     print("modo gl:", gl)
     raw = out / ("draft.mp4" if draft else "raw.mp4")
-    if cartoon:
+    if ps2:
+        build_ps2(slug, draft, raw)
+    elif cartoon:
         build_cartoon(slug, draft, raw, ep.get("engine"))
     else:
         cmd = ["npx", "remotion", "render", "src/index.ts", slug, str(raw), "--props", json.dumps({"slug": slug}), "--codec", "h264", "--crf", "20" if not draft else "30", "--gl", gl]

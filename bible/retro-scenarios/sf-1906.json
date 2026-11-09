@@ -1,0 +1,42 @@
+{
+ "id": "sf-1906",
+ "name": "San Francisco 1906",
+ "description": "Ruas de pedra sob céu cinza-alaranjado de poeira.",
+ "palette": {
+  "sky": "#4a3a3a",
+  "horizon": "#c8885a",
+  "fog": "#a8785a",
+  "light": "#ffd0a0"
+ },
+ "source": "episodio:falha-de-san-andreas",
+ "env": {
+  "name": "San Francisco 1906",
+  "description": "Ruas de pedra sob céu cinza-alaranjado de poeira.",
+  "preset": "night",
+  "ground": {
+   "tex": "stone",
+   "tile": 30,
+   "size": 160
+  },
+  "sky": [
+   "#4a3a3a",
+   "#c8885a"
+  ],
+  "fog": [
+   "#a8785a",
+   10,
+   44
+  ],
+  "light": {
+   "amb": 1,
+   "sun": 0.9,
+   "dir": [
+    3,
+    6,
+    4
+   ],
+   "col": "#ffd0a0"
+  },
+  "scatter": []
+ }
+}

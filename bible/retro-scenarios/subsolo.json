@@ -1,0 +1,43 @@
+{
+ "id": "subsolo",
+ "name": "Subsolo da crosta",
+ "description": "Rocha escura sobre manto alaranjado, céu de brasa.",
+ "palette": {
+  "sky": "#1a0604",
+  "horizon": "#6a2210",
+  "fog": "#3a1408",
+  "light": "#ffb070"
+ },
+ "source": "episodio:falha-de-san-andreas",
+ "env": {
+  "name": "Subsolo da crosta",
+  "description": "Rocha escura sobre manto alaranjado, céu de brasa.",
+  "preset": "cave",
+  "ground": {
+   "tex": "stone",
+   "tile": 30,
+   "size": 160,
+   "color": "#7a2a14"
+  },
+  "sky": [
+   "#1a0604",
+   "#6a2210"
+  ],
+  "fog": [
+   "#3a1408",
+   10,
+   40
+  ],
+  "light": {
+   "amb": 1,
+   "sun": 1.1,
+   "dir": [
+    1,
+    6,
+    3
+   ],
+   "col": "#ffb070"
+  },
+  "scatter": []
+ }
+}

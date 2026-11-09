@@ -13,7 +13,7 @@ from common import ROOT, out_dir, load_episode, episode_dir
 
 SR = 48000
 # padrão de cada skill (0 dB de ajuste = estes valores)
-BASE = {"retro": {"music_ratio": 0.1778, "sfx_ratio": 0.1778}, "cartoon": {"music_ratio": 0.1778, "sfx_ratio": 0.1778, "weighted": False}}   # cartoon: mesma medição (RMS simples) de antes
+BASE = {"retro": {"music_ratio": 0.1778, "sfx_ratio": 0.1778}, "cartoon": {"music_ratio": 0.1778, "sfx_ratio": 0.1778, "weighted": False}, "ps2": {"music_ratio": 0.1778, "sfx_ratio": 0.1778, "weighted": False}}   # cartoon: mesma medição (RMS simples) de antes
 REMOTION_MUSIC = 0.12     # o que o plan.py/Remotion já usavam (volume linear sobre o arquivo de música)
 
 
@@ -34,7 +34,7 @@ def ff(*a):
 
 
 def duration_frames(slug, engine):
-    if engine in ("retro", "cartoon"):
+    if engine in ("retro", "cartoon", "ps2"):
         t = json.loads((ROOT / engine / slug / "timing.json").read_text()); return t["total"] / t["fps"]
     tl = json.loads((episode_dir(slug) / "timeline.json").read_text()); return tl["durationInFrames"] / tl["fps"]
 
@@ -42,7 +42,7 @@ def duration_frames(slug, engine):
 def main():
     slug = sys.argv[1]; remix = "--remix" in sys.argv
     ep = load_episode(slug); engine = ep.get("engine") or "lowpoly"
-    own = engine in ("retro", "cartoon")
+    own = engine in ("retro", "cartoon", "ps2")
     dur = duration_frames(slug, engine)
     A = out_dir(slug) / "audio"; A.mkdir(parents=True, exist_ok=True)
     voice_src = ROOT / "public" / slug / "voice.wav"

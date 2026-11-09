@@ -1,0 +1,69 @@
+{
+ "id": "ps1-sims",
+ "name": "PS1 Sims (comédia)",
+ "description": "PS1 suave: resolução 1/3 com filtro linear, cores saturadas, luz de dia clara; para comédia doméstica.",
+ "material": "ps1",
+ "shadows": false,
+ "blobShadow": {
+  "radius": 0.55,
+  "opacity": 0.4
+ },
+ "render": {
+  "pixelScale": 3,
+  "upscale": "linear",
+  "vertexSnap": false,
+  "colorBits": 8,
+  "animStep": 1
+ },
+ "palette": {},
+ "sky": {
+  "top": "#4f66a8",
+  "horizon": "#c8b8a2",
+  "stars": 0
+ },
+ "fog": {
+  "color": "#b9ab98",
+  "near": 8,
+  "far": 42
+ },
+ "light": {
+  "ambient": {
+   "color": "#fff4e6",
+   "intensity": 0.95
+  },
+  "hemi": {
+   "sky": "#ffffff",
+   "ground": "#caa07a",
+   "intensity": 0.8
+  },
+  "sun": {
+   "color": "#fff1d6",
+   "intensity": 1.4,
+   "pos": [
+    6,
+    10,
+    5
+   ]
+  }
+ },
+ "grade": {
+  "sat": 0.15,
+  "light": 0.03,
+  "tint": "#ffffff"
+ },
+ "post": {
+  "vignette": 0.1,
+  "grain": 0
+ },
+ "caption": {
+  "font": "\"Courier New\", Courier, monospace",
+  "color": "#ffd32a",
+  "active": "#ffd32a",
+  "stroke": "#1a0a40"
+ },
+ "overlay": {
+  "panel": "rgba(0,0,0,0.82)",
+  "text": "#ffffff",
+  "accent": "#ffe14d"
+ }
+}

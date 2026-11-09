@@ -1,0 +1,93 @@
+{
+ "id": "garagem-ia",
+ "name": "Garagem do datacenter",
+ "description": "Piso de concreto cinza, casa ao fundo e cercas; palco plano para racks e GPUs.",
+ "palette": {
+  "ground": "#8d8f96",
+  "groundAlt": "#767880",
+  "foliage": "#5f9a44",
+  "foliage2": "#79b354",
+  "trunk": "#7a5a32",
+  "rock": "#a49e94",
+  "flower": "#f4e28a"
+ },
+ "ground": {
+  "size": 120,
+  "seg": 48,
+  "terrain": "fbm",
+  "amp": 0.3,
+  "flatRadius": 9,
+  "seed": 57,
+  "rim": 6,
+  "color": "$ground",
+  "colorAlt": "$groundAlt",
+  "colorAccent": "#a8c471",
+  "tex": "dirt",
+  "texRep": 40
+ },
+ "fog": {
+  "color": "#dfeadf",
+  "near": 55,
+  "far": 190
+ },
+ "ridges": [
+  {
+   "radius": 88,
+   "height": 9,
+   "seed": 4,
+   "color": "#6fa050",
+   "top": "#93bd63",
+   "segments": 56
+  }
+ ],
+ "scatter": [
+  {
+   "kind": "tree",
+   "count": 5,
+   "ring": [
+    14,
+    45
+   ],
+   "scale": [
+    2.2,
+    3.2
+   ],
+   "seed": 11
+  },
+  {
+   "kind": "bush",
+   "count": 8,
+   "ring": [
+    9,
+    40
+   ],
+   "scale": [
+    0.6,
+    1.1
+   ],
+   "seed": 5
+  }
+ ],
+ "props": [
+  {
+   "kind": "hut",
+   "pos": [
+    -6,
+    0,
+    -9
+   ],
+   "scale": 2.4,
+   "rotY": 15
+  },
+  {
+   "kind": "hut",
+   "pos": [
+    8,
+    0,
+    -10
+   ],
+   "scale": 2.2,
+   "rotY": -20
+  }
+ ]
+}
