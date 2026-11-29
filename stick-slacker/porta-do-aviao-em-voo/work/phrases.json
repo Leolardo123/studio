@@ -1,0 +1,142 @@
+{
+ "duration": 64.5,
+ "fps": 30,
+ "total": 1959,
+ "phrases": [
+  {
+   "text": "E se alguém abrisse a porta do avião em pleno voo?",
+   "f0": 0,
+   "f1": 99
+  },
+  {
+   "text": "Você está a dez mil metros.",
+   "f0": 107,
+   "f1": 189
+  },
+  {
+   "text": "Lá fora,",
+   "f0": 201,
+   "f1": 222
+  },
+  {
+   "text": "cinquenta graus negativos e ar quase sem oxigênio.",
+   "f0": 229,
+   "f1": 339
+  },
+  {
+   "text": "O sujeito agarra a maçaneta e puxa com força.",
+   "f0": 346,
+   "f1": 450
+  },
+  {
+   "text": "É.",
+   "f0": 471,
+   "f1": 476
+  },
+  {
+   "text": "Não abre.",
+   "f0": 484,
+   "f1": 502
+  },
+  {
+   "text": "A cabine é pressurizada.",
+   "f0": 514,
+   "f1": 570
+  },
+  {
+   "text": "O ar de dentro empurra a porta com a força de umas dez toneladas.",
+   "f0": 592,
+   "f1": 722
+  },
+  {
+   "text": "E a porta abre para dentro primeiro:",
+   "f0": 729,
+   "f1": 783
+  },
+  {
+   "text": "quanto mais pressão,",
+   "f0": 797,
+   "f1": 828
+  },
+  {
+   "text": "mais ela trava.",
+   "f0": 835,
+   "f1": 862
+  },
+  {
+   "text": "Aqui está o ponto.",
+   "f0": 862,
+   "f1": 919
+  },
+  {
+   "text": "Perto do chão,",
+   "f0": 927,
+   "f1": 960
+  },
+  {
+   "text": "essa força some.",
+   "f0": 964,
+   "f1": 1001
+  },
+  {
+   "text": "Em dois mil e vinte e três,",
+   "f0": 1024,
+   "f1": 1080
+  },
+  {
+   "text": "na Coreia do Sul,",
+   "f0": 1105,
+   "f1": 1141
+  },
+  {
+   "text": "um passageiro abriu a saída de emergência a uns duzentos metros,",
+   "f0": 1147,
+   "f1": 1280
+  },
+  {
+   "text": "no pouso.",
+   "f0": 1280,
+   "f1": 1301
+  },
+  {
+   "text": "Todos sobreviveram.",
+   "f0": 1311,
+   "f1": 1358
+  },
+  {
+   "text": "Em dois mil e vinte e quatro,",
+   "f0": 1364,
+   "f1": 1412
+  },
+  {
+   "text": "um painel de porta da Alaska Airlines se soltou a quase cinco mil metros.",
+   "f0": 1446,
+   "f1": 1602
+  },
+  {
+   "text": "Celulares voaram,",
+   "f0": 1644,
+   "f1": 1685
+  },
+  {
+   "text": "as máscaras caíram,",
+   "f0": 1696,
+   "f1": 1735
+  },
+  {
+   "text": "e o avião pousou com todo mundo vivo.",
+   "f0": 1735,
+   "f1": 1817
+  },
+  {
+   "text": "Então,",
+   "f0": 1824,
+   "f1": 1840
+  },
+  {
+   "text": "da próxima vez que alguém te perguntar:",
+   "f0": 1854,
+   "f1": 1910
+  }
+ ]
+}

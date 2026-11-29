@@ -1,0 +1,347 @@
+{
+ "duration": 117.04,
+ "fps": 30,
+ "total": 3535,
+ "phrases": [
+  {
+   "text": "Seu corpo agora esquenta 0,1 grau a cada hora.",
+   "f0": 0,
+   "f1": 98
+  },
+  {
+   "text": "Toda hora.",
+   "f0": 107,
+   "f1": 122
+  },
+  {
+   "text": "Sem botão de desligar.",
+   "f0": 130,
+   "f1": 166
+  },
+  {
+   "text": "Parece pouco.",
+   "f0": 172,
+   "f1": 194
+  },
+  {
+   "text": "Dá uns 6 watts a mais,",
+   "f0": 201,
+   "f1": 241
+  },
+  {
+   "text": "menos que uma lâmpada de LED.",
+   "f0": 245,
+   "f1": 286
+  },
+  {
+   "text": "Só que essa lâmpada mora dentro de você e ninguém sabe onde fica o interruptor.",
+   "f0": 292,
+   "f1": 418
+  },
+  {
+   "text": "Hora zero,",
+   "f0": 429,
+   "f1": 445
+  },
+  {
+   "text": "37 graus.",
+   "f0": 452,
+   "f1": 478
+  },
+  {
+   "text": "Hora dez,",
+   "f0": 485,
+   "f1": 501
+  },
+  {
+   "text": "38.",
+   "f0": 508,
+   "f1": 518
+  },
+  {
+   "text": "Parabéns,",
+   "f0": 533,
+   "f1": 549
+  },
+  {
+   "text": "você tem febre e um atestado.",
+   "f0": 551,
+   "f1": 601
+  },
+  {
+   "text": "Você tenta tomar um banho gelado.",
+   "f0": 608,
+   "f1": 660
+  },
+  {
+   "text": "Parabéns.",
+   "f0": 669,
+   "f1": 685
+  },
+  {
+   "text": "Agora está quente e molhado.",
+   "f0": 688,
+   "f1": 736
+  },
+  {
+   "text": "O culpado mora no seu cérebro.",
+   "f0": 740,
+   "f1": 796
+  },
+  {
+   "text": "É o hipotálamo,",
+   "f0": 799,
+   "f1": 826
+  },
+  {
+   "text": "o termostato do corpo,",
+   "f0": 830,
+   "f1": 864
+  },
+  {
+   "text": "e ele subiu a meta.",
+   "f0": 864,
+   "f1": 900
+  },
+  {
+   "text": "A água te esfria,",
+   "f0": 907,
+   "f1": 935
+  },
+  {
+   "text": "ele acha que é frio e manda você tremer até esquentar.",
+   "f0": 940,
+   "f1": 1026
+  },
+  {
+   "text": "Agora você está quente,",
+   "f0": 1033,
+   "f1": 1071
+  },
+  {
+   "text": "molhado e tremendo.",
+   "f0": 1075,
+   "f1": 1110
+  },
+  {
+   "text": "Então você toma remédio de febre.",
+   "f0": 1116,
+   "f1": 1170
+  },
+  {
+   "text": "Funciona!",
+   "f0": 1180,
+   "f1": 1195
+  },
+  {
+   "text": "O termostato desce um pouco e você ganha algumas horas.",
+   "f0": 1198,
+   "f1": 1284
+  },
+  {
+   "text": "Ele usa essas horas para subir de volta.",
+   "f0": 1291,
+   "f1": 1353
+  },
+  {
+   "text": "Hora trinta.",
+   "f0": 1363,
+   "f1": 1383
+  },
+  {
+   "text": "Quarenta graus.",
+   "f0": 1383,
+   "f1": 1411
+  },
+  {
+   "text": "Nos livros de medicina,",
+   "f0": 1418,
+   "f1": 1454
+  },
+  {
+   "text": "isso já tem nome de insolação.",
+   "f0": 1458,
+   "f1": 1511
+  },
+  {
+   "text": "Você fica confuso e começa a discutir com o ventilador.",
+   "f0": 1516,
+   "f1": 1606
+  },
+  {
+   "text": "O ventilador ganha.",
+   "f0": 1613,
+   "f1": 1644
+  },
+  {
+   "text": "Tem uma notícia boa.",
+   "f0": 1650,
+   "f1": 1683
+  },
+  {
+   "text": "Banheira de gelo funciona de verdade.",
+   "f0": 1689,
+   "f1": 1747
+  },
+  {
+   "text": "Ela esfria um corpo uns 0,2 grau por minuto.",
+   "f0": 1747,
+   "f1": 1849
+  },
+  {
+   "text": "É cento e vinte vezes o seu ritmo.",
+   "f0": 1856,
+   "f1": 1916
+  },
+  {
+   "text": "Então você passa a morar na banheira.",
+   "f0": 1921,
+   "f1": 1977
+  },
+  {
+   "text": "Dorme na banheira.",
+   "f0": 1982,
+   "f1": 2010
+  },
+  {
+   "text": "Faz reunião de vídeo na banheira,",
+   "f0": 2016,
+   "f1": 2064
+  },
+  {
+   "text": "com a câmera desligada.",
+   "f0": 2067,
+   "f1": 2104
+  },
+  {
+   "text": "Só que o gelo derrete.",
+   "f0": 2111,
+   "f1": 2146
+  },
+  {
+   "text": "O posto de gasolina fecha às duas da manhã.",
+   "f0": 2151,
+   "f1": 2217
+  },
+  {
+   "text": "E o seu termostato trabalha de madrugada.",
+   "f0": 2220,
+   "f1": 2284
+  },
+  {
+   "text": "Hora cinquenta.",
+   "f0": 2294,
+   "f1": 2317
+  },
+  {
+   "text": "Quarenta e dois graus.",
+   "f0": 2317,
+   "f1": 2356
+  },
+  {
+   "text": "Daqui para cima,",
+   "f0": 2365,
+   "f1": 2388
+  },
+  {
+   "text": "as suas células começam a morrer.",
+   "f0": 2393,
+   "f1": 2443
+  },
+  {
+   "text": "Você chega no hospital abraçado em cinco sacos de gelo.",
+   "f0": 2448,
+   "f1": 2545
+  },
+  {
+   "text": "Em julho de 1980,",
+   "f0": 2545,
+   "f1": 2601
+  },
+  {
+   "text": "em Atlanta,",
+   "f0": 2601,
+   "f1": 2623
+  },
+  {
+   "text": "Willie Jones chegou ao hospital com 46,5 graus.",
+   "f0": 2634,
+   "f1": 2746
+  },
+  {
+   "text": "E sobreviveu.",
+   "f0": 2750,
+   "f1": 2776
+  },
+  {
+   "text": "Até hoje é o recorde do Guinness.",
+   "f0": 2781,
+   "f1": 2833
+  },
+  {
+   "text": "No seu ritmo,",
+   "f0": 2839,
+   "f1": 2861
+  },
+  {
+   "text": "você passa dele na hora noventa e cinco.",
+   "f0": 2868,
+   "f1": 2915
+  },
+  {
+   "text": "Ninguém entrega certificado dentro de uma banheira.",
+   "f0": 2925,
+   "f1": 3001
+  },
+  {
+   "text": "E o relógio continua.",
+   "f0": 3005,
+   "f1": 3041
+  },
+  {
+   "text": "Lá pelo décimo dia,",
+   "f0": 3050,
+   "f1": 3084
+  },
+  {
+   "text": "você passa de 62 graus.",
+   "f0": 3088,
+   "f1": 3143
+  },
+  {
+   "text": "Nessa temperatura,",
+   "f0": 3150,
+   "f1": 3174
+  },
+  {
+   "text": "a clara do ovo começa a endurecer.",
+   "f0": 3181,
+   "f1": 3235
+  },
+  {
+   "text": "Em uma semana e meia,",
+   "f0": 3241,
+   "f1": 3274
+  },
+  {
+   "text": "você foi de paciente a café da manhã.",
+   "f0": 3280,
+   "f1": 3340
+  },
+  {
+   "text": "Então você tenta mais um banho gelado.",
+   "f0": 3340,
+   "f1": 3411
+  },
+  {
+   "text": "Parabéns.",
+   "f0": 3420,
+   "f1": 3435
+  },
+  {
+   "text": "Agora você é um ovo cozido e molhado.",
+   "f0": 3438,
+   "f1": 3506
+  }
+ ]
+}

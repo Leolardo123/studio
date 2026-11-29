@@ -1,0 +1,147 @@
+{
+ "duration": 71.92,
+ "fps": 30,
+ "total": 2182,
+ "phrases": [
+  {
+   "text": "O que aconteceu dentro dessa mina foi tão terrível que obrigou o país a mudar suas regras.",
+   "f0": 0,
+   "f1": 128
+  },
+  {
+   "text": "Farmington,",
+   "f0": 157,
+   "f1": 174
+  },
+  {
+   "text": "Estados Unidos,",
+   "f0": 178,
+   "f1": 195
+  },
+  {
+   "text": "mil novecentos e sessenta e oito.",
+   "f0": 210,
+   "f1": 272
+  },
+  {
+   "text": "Noventa e nove mineiros estão no subsolo.",
+   "f0": 272,
+   "f1": 349
+  },
+  {
+   "text": "O ar lá embaixo é cheio de pó de carvão e metano,",
+   "f0": 421,
+   "f1": 519
+  },
+  {
+   "text": "um gás que explode com uma faísca.",
+   "f0": 528,
+   "f1": 583
+  },
+  {
+   "text": "Os mineiros sabiam do risco.",
+   "f0": 668,
+   "f1": 726
+  },
+  {
+   "text": "Às cinco e meia da manhã,",
+   "f0": 736,
+   "f1": 785
+  },
+  {
+   "text": "uma explosão rasga os túneis.",
+   "f0": 798,
+   "f1": 857
+  },
+  {
+   "text": "As chamas sobem pelos poços.",
+   "f0": 882,
+   "f1": 939
+  },
+  {
+   "text": "Vinte e um homens conseguem sair.",
+   "f0": 970,
+   "f1": 1021
+  },
+  {
+   "text": "Setenta e oito ficam presos,",
+   "f0": 1024,
+   "f1": 1082
+  },
+  {
+   "text": "e o fogo não deixa o resgate descer.",
+   "f0": 1082,
+   "f1": 1186
+  },
+  {
+   "text": "Dez dias depois,",
+   "f0": 1186,
+   "f1": 1217
+  },
+  {
+   "text": "a empresa sela a mina com os homens lá dentro.",
+   "f0": 1245,
+   "f1": 1344
+  },
+  {
+   "text": "Dezenove corpos nunca foram recuperados.",
+   "f0": 1362,
+   "f1": 1424
+  },
+  {
+   "text": "Aqui está o ponto:",
+   "f0": 1438,
+   "f1": 1497
+  },
+  {
+   "text": "o alarme do ventilador principal tinha sido desligado.",
+   "f0": 1508,
+   "f1": 1629
+  },
+  {
+   "text": "Um ano depois,",
+   "f0": 1629,
+   "f1": 1661
+  },
+  {
+   "text": "Nixon assinou uma lei federal:",
+   "f0": 1667,
+   "f1": 1714
+  },
+  {
+   "text": "inspeções frequentes,",
+   "f0": 1723,
+   "f1": 1753
+  },
+  {
+   "text": "limites de pó e metano,",
+   "f0": 1767,
+   "f1": 1801
+  },
+  {
+   "text": "e indenização para o pulmão negro.",
+   "f0": 1801,
+   "f1": 1866
+  },
+  {
+   "text": "As regras que protegem os mineiros hoje foram escritas por causa de setenta e oito homens.",
+   "f0": 1866,
+   "f1": 2014
+  },
+  {
+   "text": "E,",
+   "f0": 2014,
+   "f1": 2050
+  },
+  {
+   "text": "quando alguém pergunta por que elas existem,",
+   "f0": 2059,
+   "f1": 2124
+  },
+  {
+   "text": "a resposta começa assim:",
+   "f0": 2124,
+   "f1": 2157
+  }
+ ]
+}

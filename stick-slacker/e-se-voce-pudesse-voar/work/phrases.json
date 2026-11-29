@@ -1,0 +1,287 @@
+{
+ "duration": 96.72,
+ "fps": 30,
+ "total": 2926,
+ "phrases": [
+  {
+   "text": "E se você acordasse amanhã e descobrisse que consegue voar?",
+   "f0": 0,
+   "f1": 97
+  },
+  {
+   "text": "Parece o melhor dia da sua vida.",
+   "f0": 103,
+   "f1": 160
+  },
+  {
+   "text": "Spoiler:",
+   "f0": 173,
+   "f1": 186
+  },
+  {
+   "text": "não é.",
+   "f0": 193,
+   "f1": 205
+  },
+  {
+   "text": "Primeiro,",
+   "f0": 216,
+   "f1": 231
+  },
+  {
+   "text": "o corpo.",
+   "f0": 235,
+   "f1": 247
+  },
+  {
+   "text": "Para levantar um humano,",
+   "f0": 256,
+   "f1": 292
+  },
+  {
+   "text": "as asas precisariam ter uns seis metros de ponta a ponta.",
+   "f0": 297,
+   "f1": 389
+  },
+  {
+   "text": "Adeus ônibus,",
+   "f0": 394,
+   "f1": 421
+  },
+  {
+   "text": "adeus porta,",
+   "f0": 426,
+   "f1": 447
+  },
+  {
+   "text": "e boa sorte no elevador.",
+   "f0": 452,
+   "f1": 491
+  },
+  {
+   "text": "E o peito precisaria de músculos gigantes para bater essas asas.",
+   "f0": 496,
+   "f1": 600
+  },
+  {
+   "text": "Você viraria um pombo de academia que só treina peito.",
+   "f0": 607,
+   "f1": 694
+  },
+  {
+   "text": "Mas tudo bem.",
+   "f0": 702,
+   "f1": 721
+  },
+  {
+   "text": "Você sobe no telhado,",
+   "f0": 726,
+   "f1": 760
+  },
+  {
+   "text": "abre as asas e decola.",
+   "f0": 765,
+   "f1": 807
+  },
+  {
+   "text": "Liberdade total.",
+   "f0": 820,
+   "f1": 847
+  },
+  {
+   "text": "Por uns cinco segundos.",
+   "f0": 855,
+   "f1": 891
+  },
+  {
+   "text": "Porque logo na primeira esquina tem um poste com trezentos fios embolados,",
+   "f0": 900,
+   "f1": 1009
+  },
+  {
+   "text": "gato de luz,",
+   "f0": 1014,
+   "f1": 1035
+  },
+  {
+   "text": "cabo de internet e um tênis pendurado desde dois mil e nove.",
+   "f0": 1041,
+   "f1": 1131
+  },
+  {
+   "text": "Você desvia,",
+   "f0": 1145,
+   "f1": 1167
+  },
+  {
+   "text": "sobe mais um pouco e descobre o verdadeiro chefe do céu brasileiro:",
+   "f0": 1174,
+   "f1": 1278
+  },
+  {
+   "text": "a pipa com cerol.",
+   "f0": 1284,
+   "f1": 1315
+  },
+  {
+   "text": "Agora você voa abaixado,",
+   "f0": 1324,
+   "f1": 1371
+  },
+  {
+   "text": "igual motoboy no corredor.",
+   "f0": 1375,
+   "f1": 1412
+  },
+  {
+   "text": "Acima de oitenta por hora,",
+   "f0": 1421,
+   "f1": 1458
+  },
+  {
+   "text": "cada mosquito vira uma pedrinha na sua cara.",
+   "f0": 1464,
+   "f1": 1525
+  },
+  {
+   "text": "Então você voa de boca fechada,",
+   "f0": 1530,
+   "f1": 1582
+  },
+  {
+   "text": "o que no Brasil é quase impossível.",
+   "f0": 1587,
+   "f1": 1639
+  },
+  {
+   "text": "Aí você tenta subir de vez,",
+   "f0": 1648,
+   "f1": 1694
+  },
+  {
+   "text": "para fugir de tudo isso.",
+   "f0": 1698,
+   "f1": 1732
+  },
+  {
+   "text": "Só que,",
+   "f0": 1732,
+   "f1": 1753
+  },
+  {
+   "text": "quanto mais alto,",
+   "f0": 1753,
+   "f1": 1782
+  },
+  {
+   "text": "mais frio e menos ar.",
+   "f0": 1788,
+   "f1": 1830
+  },
+  {
+   "text": "A cinco mil metros,",
+   "f0": 1839,
+   "f1": 1866
+  },
+  {
+   "text": "você está tremendo,",
+   "f0": 1870,
+   "f1": 1897
+  },
+  {
+   "text": "sem fôlego,",
+   "f0": 1903,
+   "f1": 1921
+  },
+  {
+   "text": "com um avião passando do lado.",
+   "f0": 1925,
+   "f1": 1969
+  },
+  {
+   "text": "E se chover às cinco da tarde em São Paulo,",
+   "f0": 1974,
+   "f1": 2040
+  },
+  {
+   "text": "você fica ensopado,",
+   "f0": 2045,
+   "f1": 2074
+  },
+  {
+   "text": "preso no trânsito aéreo,",
+   "f0": 2082,
+   "f1": 2116
+  },
+  {
+   "text": "com os urubus te julgando.",
+   "f0": 2120,
+   "f1": 2158
+  },
+  {
+   "text": "E quando você finalmente pousa,",
+   "f0": 2163,
+   "f1": 2220
+  },
+  {
+   "text": "achando que venceu,",
+   "f0": 2223,
+   "f1": 2253
+  },
+  {
+   "text": "chega a carta:",
+   "f0": 2259,
+   "f1": 2280
+  },
+  {
+   "text": "multa por excesso de velocidade,",
+   "f0": 2280,
+   "f1": 2333
+  },
+  {
+   "text": "voo sem habilitação e asa sem placa.",
+   "f0": 2347,
+   "f1": 2410
+  },
+  {
+   "text": "O Detran sempre encontra um jeito.",
+   "f0": 2416,
+   "f1": 2467
+  },
+  {
+   "text": "No fim,",
+   "f0": 2475,
+   "f1": 2488
+  },
+  {
+   "text": "voar seria incrível por uns dez minutos.",
+   "f0": 2496,
+   "f1": 2556
+  },
+  {
+   "text": "Depois você ia entender por que os pássaros vivem tão estressados.",
+   "f0": 2562,
+   "f1": 2666
+  },
+  {
+   "text": "Então,",
+   "f0": 2673,
+   "f1": 2686
+  },
+  {
+   "text": "da próxima vez que você vir um pombo andando na calçada em vez de voar,",
+   "f0": 2692,
+   "f1": 2800
+  },
+  {
+   "text": "não julgue.",
+   "f0": 2806,
+   "f1": 2821
+  },
+  {
+   "text": "Ele sabe de alguma coisa que você não sabe.",
+   "f0": 2825,
+   "f1": 2895
+  }
+ ]
+}

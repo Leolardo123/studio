@@ -1,0 +1,202 @@
+{
+ "duration": 95.016,
+ "fps": 30,
+ "total": 2874,
+ "phrases": [
+  {
+   "text": "Dia um.",
+   "f0": 3,
+   "f1": 20
+  },
+  {
+   "text": "Você ficou trancado no supermercado,",
+   "f0": 46,
+   "f1": 109
+  },
+  {
+   "text": "e já abriu um pacote de biscoito recheado sem pagar.",
+   "f0": 117,
+   "f1": 207
+  },
+  {
+   "text": "A porta só abre daqui a trinta dias.",
+   "f0": 233,
+   "f1": 300
+  },
+  {
+   "text": "Tem comida infinita,",
+   "f0": 326,
+   "f1": 358
+  },
+  {
+   "text": "colchão inflável na seção de camping e uns trinta mil produtos.",
+   "f0": 364,
+   "f1": 465
+  },
+  {
+   "text": "Isso aqui é férias.",
+   "f0": 491,
+   "f1": 529
+  },
+  {
+   "text": "Dia três.",
+   "f0": 555,
+   "f1": 580
+  },
+  {
+   "text": "Café da manhã com lasanha congelada,",
+   "f0": 606,
+   "f1": 666
+  },
+  {
+   "text": "sorvete de flocos e um pote inteiro de azeitona.",
+   "f0": 673,
+   "f1": 752
+  },
+  {
+   "text": "Dia cinco.",
+   "f0": 778,
+   "f1": 801
+  },
+  {
+   "text": "Sua cama agora é um forte de travesseiros no corredor sete,",
+   "f0": 827,
+   "f1": 927
+  },
+  {
+   "text": "entre o papel higiênico e as fraldas.",
+   "f0": 934,
+   "f1": 998
+  },
+  {
+   "text": "Dia nove.",
+   "f0": 1024,
+   "f1": 1046
+  },
+  {
+   "text": "Ninguém leva o lixo.",
+   "f0": 1072,
+   "f1": 1110
+  },
+  {
+   "text": "O açougue desligou e ganhou cheiro de decisão ruim.",
+   "f0": 1136,
+   "f1": 1221
+  },
+  {
+   "text": "Banho virou uma garrafa de água com gás,",
+   "f0": 1246,
+   "f1": 1315
+  },
+  {
+   "text": "atrás da padaria.",
+   "f0": 1321,
+   "f1": 1350
+  },
+  {
+   "text": "Arde em lugares que você nem sabia que tinha.",
+   "f0": 1376,
+   "f1": 1453
+  },
+  {
+   "text": "Dia doze,",
+   "f0": 1479,
+   "f1": 1501
+  },
+  {
+   "text": "três da manhã.",
+   "f0": 1506,
+   "f1": 1528
+  },
+  {
+   "text": "Algo se mexe no corredor dos enlatados.",
+   "f0": 1554,
+   "f1": 1627
+  },
+  {
+   "text": "Uma luz vermelha vem na sua direção.",
+   "f0": 1653,
+   "f1": 1717
+  },
+  {
+   "text": "Era o robô que limpa o chão.",
+   "f0": 1743,
+   "f1": 1790
+  },
+  {
+   "text": "Agora você dorme de capacete,",
+   "f0": 1816,
+   "f1": 1869
+  },
+  {
+   "text": "atrás de uma barricada de engradados.",
+   "f0": 1876,
+   "f1": 1937
+  },
+  {
+   "text": "Dia vinte.",
+   "f0": 1963,
+   "f1": 1986
+  },
+  {
+   "text": "O silêncio pesa.",
+   "f0": 2012,
+   "f1": 2046
+  },
+  {
+   "text": "Você desenha um rosto num abacaxi e chama ele de Jurandir.",
+   "f0": 2071,
+   "f1": 2167
+  },
+  {
+   "text": "Jurandir escuta melhor que muita gente.",
+   "f0": 2193,
+   "f1": 2266
+  },
+  {
+   "text": "Dia vinte e oito.",
+   "f0": 2292,
+   "f1": 2321
+  },
+  {
+   "text": "Vocês brigam pelo último pudim.",
+   "f0": 2347,
+   "f1": 2405
+  },
+  {
+   "text": "Jurandir não pede desculpa.",
+   "f0": 2431,
+   "f1": 2482
+  },
+  {
+   "text": "Dia trinta.",
+   "f0": 2508,
+   "f1": 2532
+  },
+  {
+   "text": "A porta abre.",
+   "f0": 2558,
+   "f1": 2585
+  },
+  {
+   "text": "O gerente vê a barricada,",
+   "f0": 2611,
+   "f1": 2650
+  },
+  {
+   "text": "o capacete e um abacaxi usando crachá.",
+   "f0": 2659,
+   "f1": 2727
+  },
+  {
+   "text": "Ele só pergunta:",
+   "f0": 2753,
+   "f1": 2782
+  },
+  {
+   "text": "débito ou crédito?",
+   "f0": 2791,
+   "f1": 2824
+  }
+ ]
+}

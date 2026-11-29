@@ -1,0 +1,44 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>PixelEngine runtime</title>
+<style>html,body{margin:0;background:#000}canvas{display:block}#gl,#hud{display:none}</style></head>
+<body>
+<canvas id="gl"></canvas><canvas id="hud"></canvas><canvas id="out" width="1080" height="1920"></canvas>
+<script src="font.js"></script><script src="engine.js"></script><script src="mech.js"></script><script src="hud.js"></script>
+<script>
+// Runtime contract (used by tools/render.js):
+//   window.loadScene(url) → {duration,fps,name}
+//   window.renderFrame(i, fmt) → dataURL of the 1080x1920 frame
+//   window.getCues() → [{t,name,gain,...}] ; window.getTracks() → {name:[v per frame]}
+(function(){
+  const glc=document.getElementById('gl'), hc=document.getElementById('hud'), out=document.getElementById('out'), octx=out.getContext('2d');
+  let E,H,S,state,cues=[],tracks={},cueIds=new Set(),fps=30;
+  function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=()=>rej(new Error('cannot load '+src));document.head.appendChild(s);});}
+  window.loadScene=async function(url){
+    await loadScript(url); S=window.SCENE; fps=S.fps||30;
+    E=new PixelEngine(glc,S.res?.[0]||360,S.res?.[1]||640); H=new HUD(hc);
+    E.cue=(id,name,opt={})=>{ if(cueIds.has(id))return; cueIds.add(id); cues.push({t:E.time,name,gain:opt.gain??.8,...opt}); };
+    E.track=(name,v)=>{ (tracks[name]||(tracks[name]=[]))[E.frame]=v; };
+    E.check=new MechCheck(); state=S.setup(E)||{};
+    H.set(typeof S.hud==='function'? S.hud(E,state): (S.hud||[])); H.watermark=S.watermark??null;
+    cues=cues.concat(H.cues()); if(S.sfx) cues=cues.concat(typeof S.sfx==='function'? S.sfx(E,state): S.sfx);
+    return {duration:S.duration,fps,name:S.name||'scene',bpm:S.bpm||120,music:S.music||{}};
+  };
+  window.renderFrame=function(i,fmt='image/jpeg',q=.93){
+    const t=i/fps; E.time=t; E.frame=i; E._shake=[0,0,0];
+    let fl=0; for(const e of H.events){ if(e.type!=='flash'||t<e.t||t>=e.t+e.d)continue; const lt=t-e.t,a=e.attack??.04; const v=lt<a? lt/a : Math.pow(Math.max(0,1-(lt-a)/(e.d-a)),1.6); fl=Math.max(fl,v*(e.peak??1)); if(e.color)E.post.flashColor=e.color; }
+    E.post.flash=fl;
+    // temporal accumulation (motion blur): SCENE.motionBlur(t) → number of sub-frames (1 = off). Used at REAL SPEED so fast
+    // mechanisms smear like the references instead of strobing.
+    const upd=(tt)=>{ E.lights.length=0; E.check.begin(tt); S.update(E,state,tt); E.check.end(tt); };
+    const NB=S.motionBlur? Math.max(1,Math.round(S.motionBlur(t))):1;
+    if(NB>1){ if(!window._acc){window._acc=document.createElement('canvas');_acc.width=glc.width;_acc.height=glc.height;} const a=_acc.getContext('2d');
+      for(let k=0;k<NB;k++){ const tt=t+(k/NB)/fps; E.time=tt; E._shake=[0,0,0]; E.post.flash=fl; upd(tt); E.render(); a.globalAlpha=1/(k+1); a.drawImage(glc,0,0); }
+      E.time=t; H.draw(t,E); octx.imageSmoothingEnabled=false; octx.drawImage(_acc,0,0,1080,1920); octx.drawImage(hc,0,0,1080,1920); }
+    else { upd(t); E.render(); H.draw(t,E);
+      octx.imageSmoothingEnabled=false; octx.drawImage(glc,0,0,1080,1920); octx.drawImage(hc,0,0,1080,1920); }
+    if(S.overlay) S.overlay(octx,t,E,state);
+    return out.toDataURL(fmt,q);
+  };
+  window.getCheck=()=>E.check.report(); window.getCues=()=>cues.sort((a,b)=>a.t-b.t); window.getTracks=()=>tracks;
+})();
+</script></body></html>

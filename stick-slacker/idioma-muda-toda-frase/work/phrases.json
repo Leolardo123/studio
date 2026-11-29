@@ -1,0 +1,367 @@
+{
+ "duration": 118.826,
+ "fps": 30,
+ "total": 3589,
+ "phrases": [
+  {
+   "text": "Bom dia,",
+   "f0": 3,
+   "f1": 23
+  },
+  {
+   "text": "mãe!",
+   "f0": 29,
+   "f1": 39
+  },
+  {
+   "text": "Good morning!",
+   "f0": 50,
+   "f1": 77
+  },
+  {
+   "text": "Ué?",
+   "f0": 90,
+   "f1": 99
+  },
+  {
+   "text": "Tá falando inglês por quê?",
+   "f0": 111,
+   "f1": 152
+  },
+  {
+   "text": "Eu não sei,",
+   "f0": 167,
+   "f1": 191
+  },
+  {
+   "text": "mãe!",
+   "f0": 196,
+   "f1": 207
+  },
+  {
+   "text": "Je ne comprends pas!",
+   "f0": 218,
+   "f1": 251
+  },
+  {
+   "text": "Você tá passando mal?",
+   "f0": 280,
+   "f1": 318
+  },
+  {
+   "text": "No começo,",
+   "f0": 333,
+   "f1": 355
+  },
+  {
+   "text": "parece só uma confusão passageira.",
+   "f0": 363,
+   "f1": 420
+  },
+  {
+   "text": "Então você sai pra comprar pão.",
+   "f0": 431,
+   "f1": 485
+  },
+  {
+   "text": "Bom dia,",
+   "f0": 500,
+   "f1": 520
+  },
+  {
+   "text": "me vê dois pães,",
+   "f0": 527,
+   "f1": 560
+  },
+  {
+   "text": "por favor.",
+   "f0": 566,
+   "f1": 584
+  },
+  {
+   "text": "Ich möchte zwei Brote!",
+   "f0": 596,
+   "f1": 653
+  },
+  {
+   "text": "Como é que é?",
+   "f0": 658,
+   "f1": 685
+  },
+  {
+   "text": "Dois pães!",
+   "f0": 700,
+   "f1": 728
+  },
+  {
+   "text": "Dos panes!",
+   "f0": 740,
+   "f1": 776
+  },
+  {
+   "text": "Irmão,",
+   "f0": 782,
+   "f1": 795
+  },
+  {
+   "text": "é padaria brasileira!",
+   "f0": 805,
+   "f1": 843
+  },
+  {
+   "text": "Desesperado,",
+   "f0": 858,
+   "f1": 883
+  },
+  {
+   "text": "você corre pro médico.",
+   "f0": 891,
+   "f1": 928
+  },
+  {
+   "text": "Pode me explicar o que você está sentindo?",
+   "f0": 943,
+   "f1": 1006
+  },
+  {
+   "text": "Eu não consigo controlar minha fala.",
+   "f0": 1021,
+   "f1": 1081
+  },
+  {
+   "text": "I cannot control my speech.",
+   "f0": 1092,
+   "f1": 1149
+  },
+  {
+   "text": "Je ne peux pas contrôler ma voix!",
+   "f0": 1153,
+   "f1": 1215
+  },
+  {
+   "text": "Algum histórico de problema neurológico?",
+   "f0": 1245,
+   "f1": 1309
+  },
+  {
+   "text": "Não!",
+   "f0": 1324,
+   "f1": 1337
+  },
+  {
+   "text": "No!",
+   "f0": 1348,
+   "f1": 1362
+  },
+  {
+   "text": "Tá,",
+   "f0": 1373,
+   "f1": 1379
+  },
+  {
+   "text": "mas precisa escolher um idioma,",
+   "f0": 1389,
+   "f1": 1435
+  },
+  {
+   "text": "meu querido.",
+   "f0": 1443,
+   "f1": 1462
+  },
+  {
+   "text": "Então você grava um vídeo pedindo ajuda.",
+   "f0": 1477,
+   "f1": 1547
+  },
+  {
+   "text": "Ele viraliza.",
+   "f0": 1559,
+   "f1": 1587
+  },
+  {
+   "text": "Pessoal,",
+   "f0": 1602,
+   "f1": 1622
+  },
+  {
+   "text": "eu preciso de ajuda!",
+   "f0": 1628,
+   "f1": 1667
+  },
+  {
+   "text": "Please,",
+   "f0": 1678,
+   "f1": 1699
+  },
+  {
+   "text": "I need help!",
+   "f0": 1701,
+   "f1": 1732
+  },
+  {
+   "text": "Necesito ayuda!",
+   "f0": 1736,
+   "f1": 1781
+  },
+  {
+   "text": "Socorro,",
+   "f0": 1787,
+   "f1": 1806
+  },
+  {
+   "text": "o cara é um tradutor bugado.",
+   "f0": 1814,
+   "f1": 1863
+  },
+  {
+   "text": "Fala japonês aí então.",
+   "f0": 1874,
+   "f1": 1923
+  },
+  {
+   "text": "Não sei falar japonês!",
+   "f0": 1938,
+   "f1": 1987
+  },
+  {
+   "text": "Watashi wa nihongo ga hanasemasen!",
+   "f0": 1998,
+   "f1": 2079
+  },
+  {
+   "text": "Semanas depois,",
+   "f0": 2085,
+   "f1": 2121
+  },
+  {
+   "text": "você consegue uma entrevista de emprego.",
+   "f0": 2127,
+   "f1": 2190
+  },
+  {
+   "text": "E decide que agora vai dar tudo certo.",
+   "f0": 2202,
+   "f1": 2271
+  },
+  {
+   "text": "Por que deveríamos contratar você?",
+   "f0": 2286,
+   "f1": 2344
+  },
+  {
+   "text": "Porque sou dedicado,",
+   "f0": 2359,
+   "f1": 2393
+  },
+  {
+   "text": "pontual e trabalho bem em equipe.",
+   "f0": 2400,
+   "f1": 2458
+  },
+  {
+   "text": "Because I am dedicated and hardworking.",
+   "f0": 2469,
+   "f1": 2541
+  },
+  {
+   "text": "Isshoukenmei hatarakimasu!",
+   "f0": 2546,
+   "f1": 2604
+  },
+  {
+   "text": "Você sabe que a vaga é pra atendimento ao público,",
+   "f0": 2610,
+   "f1": 2683
+  },
+  {
+   "text": "né?",
+   "f0": 2689,
+   "f1": 2697
+  },
+  {
+   "text": "Sim!",
+   "f0": 2712,
+   "f1": 2726
+  },
+  {
+   "text": "Da!",
+   "f0": 2738,
+   "f1": 2749
+  },
+  {
+   "text": "Próximo!",
+   "f0": 2762,
+   "f1": 2780
+  },
+  {
+   "text": "Aí você percebe uma coisa.",
+   "f0": 2795,
+   "f1": 2845
+  },
+  {
+   "text": "Não importa o que tente dizer,",
+   "f0": 2857,
+   "f1": 2901
+  },
+  {
+   "text": "o idioma muda na frase seguinte.",
+   "f0": 2910,
+   "f1": 2967
+  },
+  {
+   "text": "Eu só queria voltar ao normal.",
+   "f0": 2982,
+   "f1": 3035
+  },
+  {
+   "text": "I just want to be normal.",
+   "f0": 3047,
+   "f1": 3105
+  },
+  {
+   "text": "Solo quiero ser normal.",
+   "f0": 3110,
+   "f1": 3168
+  },
+  {
+   "text": "Então você tem uma ideia genial.",
+   "f0": 3174,
+   "f1": 3233
+  },
+  {
+   "text": "Parar de falar.",
+   "f0": 3245,
+   "f1": 3271
+  },
+  {
+   "text": "Finalmente,",
+   "f0": 3286,
+   "f1": 3310
+  },
+  {
+   "text": "paz.",
+   "f0": 3316,
+   "f1": 3330
+  },
+  {
+   "text": "Finalmente,",
+   "f0": 3342,
+   "f1": 3378
+  },
+  {
+   "text": "paz.",
+   "f0": 3380,
+   "f1": 3393
+  },
+  {
+   "text": "Finalmente...",
+   "f0": 3397,
+   "f1": 3428
+  },
+  {
+   "text": "Até descobrir que agora você também pensa em outro idioma.",
+   "f0": 3438,
+   "f1": 3538
+  }
+ ]
+}

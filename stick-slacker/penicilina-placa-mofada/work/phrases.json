@@ -1,0 +1,177 @@
+{
+ "duration": 77.2,
+ "fps": 30,
+ "total": 2340,
+ "phrases": [
+  {
+   "text": "A cura que salvou milhões de vidas estava numa placa que devia ter ido para o lixo.",
+   "f0": 0,
+   "f1": 136
+  },
+  {
+   "text": "Londres,",
+   "f0": 148,
+   "f1": 163
+  },
+  {
+   "text": "setembro de mil novecentos e vinte e oito.",
+   "f0": 169,
+   "f1": 225
+  },
+  {
+   "text": "Alexander Fleming volta das férias para um laboratório bagunçado.",
+   "f0": 238,
+   "f1": 335
+  },
+  {
+   "text": "Na bancada,",
+   "f0": 341,
+   "f1": 359
+  },
+  {
+   "text": "pilhas de placas com bactérias que ele esqueceu de limpar antes de viajar.",
+   "f0": 366,
+   "f1": 468
+  },
+  {
+   "text": "Uma delas está estragada.",
+   "f0": 475,
+   "f1": 519
+  },
+  {
+   "text": "Cresceu um mofo esverdeado no meio,",
+   "f0": 526,
+   "f1": 581
+  },
+  {
+   "text": "tipo pão velho.",
+   "f0": 588,
+   "f1": 617
+  },
+  {
+   "text": "Qualquer um jogaria fora.",
+   "f0": 622,
+   "f1": 660
+  },
+  {
+   "text": "Mas Fleming repara num detalhe:",
+   "f0": 667,
+   "f1": 718
+  },
+  {
+   "text": "ao redor do mofo,",
+   "f0": 724,
+   "f1": 751
+  },
+  {
+   "text": "as bactérias simplesmente sumiram.",
+   "f0": 757,
+   "f1": 814
+  },
+  {
+   "text": "Aqui está o ponto:",
+   "f0": 824,
+   "f1": 853
+  },
+  {
+   "text": "aquele mofo estava soltando alguma coisa que matava bactérias.",
+   "f0": 853,
+   "f1": 964
+  },
+  {
+   "text": "Ele chamou essa coisa de penicilina.",
+   "f0": 970,
+   "f1": 1033
+  },
+  {
+   "text": "Só que tinha um problema.",
+   "f0": 1040,
+   "f1": 1076
+  },
+  {
+   "text": "Fleming não conseguia extrair a substância em quantidade,",
+   "f0": 1084,
+   "f1": 1168
+  },
+  {
+   "text": "e a descoberta ficou mais de dez anos parada.",
+   "f0": 1174,
+   "f1": 1251
+  },
+  {
+   "text": "Até que,",
+   "f0": 1259,
+   "f1": 1275
+  },
+  {
+   "text": "em Oxford,",
+   "f0": 1281,
+   "f1": 1293
+  },
+  {
+   "text": "Howard Florey e Ernst Chain conseguiram purificar o remédio e testar em pessoas.",
+   "f0": 1300,
+   "f1": 1434
+  },
+  {
+   "text": "Na Segunda Guerra,",
+   "f0": 1444,
+   "f1": 1467
+  },
+  {
+   "text": "os Estados Unidos passaram a produzir penicilina em escala industrial.",
+   "f0": 1473,
+   "f1": 1580
+  },
+  {
+   "text": "Uma das melhores cepas veio de um melão mofado comprado numa feira.",
+   "f0": 1590,
+   "f1": 1700
+  },
+  {
+   "text": "Infecções que matavam por causa de um arranhão viraram coisa tratável.",
+   "f0": 1700,
+   "f1": 1824
+  },
+  {
+   "text": "Em mil novecentos e quarenta e cinco,",
+   "f0": 1828,
+   "f1": 1865
+  },
+  {
+   "text": "os três ganharam o Nobel.",
+   "f0": 1888,
+   "f1": 1924
+  },
+  {
+   "text": "Hoje,",
+   "f0": 1934,
+   "f1": 1942
+  },
+  {
+   "text": "estima-se que a penicilina e os antibióticos que vieram depois salvaram centenas de milhões de pessoas.",
+   "f0": 1949,
+   "f1": 2115
+  },
+  {
+   "text": "Tudo porque alguém olhou duas vezes para uma bagunça.",
+   "f0": 2120,
+   "f1": 2208
+  },
+  {
+   "text": "Então,",
+   "f0": 2208,
+   "f1": 2224
+  },
+  {
+   "text": "antes de jogar fora aquela placa mofada,",
+   "f0": 2231,
+   "f1": 2295
+  },
+  {
+   "text": "lembre:",
+   "f0": 2302,
+   "f1": 2311
+  }
+ ]
+}

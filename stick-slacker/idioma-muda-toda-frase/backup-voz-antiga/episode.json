@@ -1,0 +1,302 @@
+{
+ "slug": "idioma-muda-toda-frase",
+ "scriptKind": "comedia",
+ "engine": "stick-slacker",
+ "styleSkill": "stick-slacker-estilo",
+ "channel": "ze-curiosidades",
+ "auxSkills": [
+  "claude-animated-shorts-main"
+ ],
+ "topic": "E se o idioma mudasse toda vez que você tentasse falar algo?",
+ "lang": "pt-BR",
+ "length": "longo",
+ "targetSeconds": 120,
+ "format": "vertical",
+ "title": "E se seu idioma mudasse a cada frase?",
+ "hook": "Bom dia, mãe! Good morning!",
+ "voice": {
+  "profile": "voz-gratis-antonio"
+ },
+ "musicMode": "free",
+ "cast": {
+  "voce": {
+   "name": "Você (protagonista)",
+   "profile": "voz-gratis-antonio"
+  },
+  "mae": {
+   "name": "Mãe",
+   "profile": "voz-gratis-antonio"
+  },
+  "atendente": {
+   "name": "Atendente da padaria",
+   "profile": "voz-gratis-antonio"
+  },
+  "medico": {
+   "name": "Médico",
+   "profile": "voz-gratis-antonio"
+  },
+  "comentario": {
+   "name": "Comentários",
+   "profile": "voz-gratis-antonio"
+  },
+  "entrevistador": {
+   "name": "Entrevistador",
+   "profile": "voz-gratis-antonio"
+  }
+ },
+ "script": [
+  {
+   "beat": "gancho",
+   "speaker": "voce",
+   "text": "Bom dia, mãe! Good morning!"
+  },
+  {
+   "beat": "regra",
+   "speaker": "mae",
+   "text": "Ué? Tá falando inglês por quê?"
+  },
+  {
+   "beat": "regra",
+   "speaker": "voce",
+   "text": "Eu não sei, mãe! Je ne comprends pas!"
+  },
+  {
+   "beat": "regra",
+   "speaker": "mae",
+   "text": "Você tá passando mal?"
+  },
+  {
+   "beat": "regra",
+   "speaker": "narrador",
+   "text": "No começo, parece só uma confusão passageira. Então você sai pra comprar pão."
+  },
+  {
+   "beat": "escalada",
+   "speaker": "voce",
+   "text": "Bom dia, me vê dois pães, por favor. Ich möchte zwei Brote!"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "atendente",
+   "text": "Como é que é?"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "voce",
+   "text": "Dois pães! Dos panes!"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "atendente",
+   "text": "Irmão, é padaria brasileira!"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "narrador",
+   "text": "Desesperado, você corre pro médico."
+  },
+  {
+   "beat": "escalada",
+   "speaker": "medico",
+   "text": "Pode me explicar o que você está sentindo?"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "voce",
+   "text": "Eu não consigo controlar minha fala. I cannot control my speech. Je ne peux pas contrôler ma voix!"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "medico",
+   "text": "Algum histórico de problema neurológico?"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "voce",
+   "text": "Não! No!"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "medico",
+   "text": "Tá, mas precisa escolher um idioma, meu querido."
+  },
+  {
+   "beat": "virada",
+   "speaker": "narrador",
+   "text": "Então você grava um vídeo pedindo ajuda. Ele viraliza."
+  },
+  {
+   "beat": "virada",
+   "speaker": "voce",
+   "text": "Pessoal, eu preciso de ajuda! Please, I need help! Necesito ayuda!"
+  },
+  {
+   "beat": "virada",
+   "speaker": "comentario",
+   "text": "Socorro, o cara é um tradutor bugado. Fala japonês aí então."
+  },
+  {
+   "beat": "virada",
+   "speaker": "voce",
+   "text": "Não sei falar japonês! Watashi wa nihongo ga hanasemasen!"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "narrador",
+   "text": "Semanas depois, você consegue uma entrevista de emprego. E decide que agora vai dar tudo certo."
+  },
+  {
+   "beat": "escalada",
+   "speaker": "entrevistador",
+   "text": "Por que deveríamos contratar você?"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "voce",
+   "text": "Porque sou dedicado, pontual e trabalho bem em equipe. Because I am dedicated and hardworking. Isshoukenmei hatarakimasu!"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "entrevistador",
+   "text": "Você sabe que a vaga é pra atendimento ao público, né?"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "voce",
+   "text": "Sim! Da!"
+  },
+  {
+   "beat": "escalada",
+   "speaker": "entrevistador",
+   "text": "Próximo!"
+  },
+  {
+   "beat": "climax",
+   "speaker": "narrador",
+   "text": "Aí você percebe uma coisa. Não importa o que tente dizer, o idioma muda na frase seguinte."
+  },
+  {
+   "beat": "climax",
+   "speaker": "voce",
+   "text": "Eu só queria voltar ao normal. I just want to be normal. Solo quiero ser normal."
+  },
+  {
+   "beat": "climax",
+   "speaker": "narrador",
+   "text": "Então você tem uma ideia genial. Parar de falar."
+  },
+  {
+   "beat": "climax",
+   "speaker": "voce",
+   "text": "Finalmente, paz. Finalmente, paz. Finalmente..."
+  },
+  {
+   "beat": "tag",
+   "speaker": "narrador",
+   "text": "Até descobrir que agora você também pensa em outro idioma."
+  }
+ ],
+ "science": [
+  {
+   "claim": "Premissa fictícia e cômica: nenhum número ou fato científico é afirmado no roteiro.",
+   "source": "Roteiro original a partir da ideia do usuário",
+   "note": "Frases estrangeiras: inglês, francês, alemão, espanhol, japonês (romanizado para a voz pt-BR ler) e russo ('Da' = sim). Japonês: 'Watashi wa nihongo ga hanasemasen' = eu não sei falar japonês; 'Isshoukenmei hatarakimasu' = vou trabalhar com todo o empenho."
+  }
+ ],
+ "visualHints": [
+  {
+   "beat": "gancho",
+   "idea": "close do protagonista de pijama na cozinha, sorrindo, e a palavra GOOD MORNING sai da boca como balão; a mãe congela com a xícara no ar"
+  },
+  {
+   "beat": "regra",
+   "idea": "protagonista tapa a boca com as duas mãos; balão em francês escapa entre os dedos; bandeirinhas trocando sobre a cabeça a cada frase"
+  },
+  {
+   "beat": "regra",
+   "idea": "mãe põe a mão na testa dele medindo febre; corte seco para a rua com o sol nascendo"
+  },
+  {
+   "beat": "escalada",
+   "idea": "balcão de padaria, atendente de avental e bigode; a vitrine de pães; o pedido em alemão vira carimbo; atendente aponta para a placa PADARIA com as duas mãos"
+  },
+  {
+   "beat": "escalada",
+   "idea": "consultório: médico de jaleco anota numa prancheta; contador de idiomas ① ② ③ sobe a cada frase; pausa seca antes de 'escolher um idioma'"
+  },
+  {
+   "beat": "virada",
+   "idea": "celular na selfie, contador de visualizações explodindo de 12 para 4 milhões; comentários subindo na tela; o japonês sai perfeito e ele mesmo se assusta"
+  },
+  {
+   "beat": "escalada",
+   "idea": "sala de entrevista, entrevistador de óculos e gravata atrás da mesa; carimbo REPROVADO; ele é empurrado para fora da porta"
+  },
+  {
+   "beat": "climax",
+   "idea": "protagonista sentado no meio-fio à noite, chuva leve; cada frase acende uma bandeira diferente acima da cabeça"
+  },
+  {
+   "beat": "climax",
+   "idea": "ele fecha um zíper desenhado na boca; silêncio de meio segundo; sorri aliviado"
+  },
+  {
+   "beat": "tag",
+   "idea": "balão de pensamento aparece acima da cabeça já em outro idioma; ele arregala os olhos para a câmera; mesmo close do gancho (loop)"
+  }
+ ],
+ "retention": [
+  {
+   "at": "0-3s",
+   "device": "R1",
+   "note": "a primeira fala já troca de idioma no meio do bom dia"
+  },
+  {
+   "at": "~8s",
+   "device": "R2",
+   "note": "a mãe pergunta se ele tá passando mal: abre o loop 'o que é isso e tem cura?'"
+  },
+  {
+   "at": "~20s",
+   "device": "R5",
+   "note": "padaria: o pedido sai em alemão e o atendente lembra que é padaria brasileira"
+  },
+  {
+   "at": "~35s",
+   "device": "R5",
+   "note": "médico: três idiomas numa resposta e a receita é 'escolher um idioma'"
+  },
+  {
+   "at": "~45%",
+   "device": "R9",
+   "note": "re-gancho: o vídeo de ajuda viraliza e diz 'não sei falar japonês' em japonês perfeito (C6)"
+  },
+  {
+   "at": "~75s",
+   "device": "R5",
+   "note": "entrevista: responde 'sim' em russo para vaga de atendimento ao público"
+  },
+  {
+   "at": "~100s",
+   "device": "R6",
+   "note": "solução genial de parar de falar; até a palavra 'paz' muda de idioma (espanhol e italiano escrevem igual)"
+  },
+  {
+   "at": "fim",
+   "device": "R10",
+   "note": "tag: agora ele pensa em outro idioma; mesmo close do gancho para o loop"
+  },
+  {
+   "at": "replay",
+   "device": "replay",
+   "note": "as bandeirinhas trocam a cada frase, inclusive no 'Finalmente' repetido"
+  }
+ ],
+ "lint": {
+  "errors": 0,
+  "warnings": 6,
+  "note": "Avisos intencionais: perguntas são falas de diálogo (mãe, atendente, médico, entrevistador); a lista 'dedicado, pontual e trabalho bem em equipe' é o clichê de entrevista que a piada quebra; 'Finalmente, paz' repetido é a gag (português, espanhol, italiano)."
+ },
+ "music": "library/music/enigma-kevin-macleod.mp3",
+ "musicCredit": "\"Enigma\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 · https://creativecommons.org/licenses/by/4.0/"
+}

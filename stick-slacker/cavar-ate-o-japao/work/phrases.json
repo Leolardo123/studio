@@ -1,0 +1,297 @@
+{
+ "duration": 135.68,
+ "fps": 30,
+ "total": 4094,
+ "phrases": [
+  {
+   "text": "E se você decidisse cavar um buraco até o outro lado da Terra?",
+   "f0": 0,
+   "f1": 101
+  },
+  {
+   "text": "Finalmente,",
+   "f0": 117,
+   "f1": 132
+  },
+  {
+   "text": "uma maneira de chegar ao Japão sem precisar enfrentar aeroporto,",
+   "f0": 136,
+   "f1": 232
+  },
+  {
+   "text": "fila ou passagem cara.",
+   "f0": 239,
+   "f1": 275
+  },
+  {
+   "text": "Você pega uma pá,",
+   "f0": 283,
+   "f1": 310
+  },
+  {
+   "text": "escolhe um lugar no quintal e começa sua grande obra de engenharia.",
+   "f0": 319,
+   "f1": 420
+  },
+  {
+   "text": "Só que existe um pequeno detalhe:",
+   "f0": 426,
+   "f1": 481
+  },
+  {
+   "text": "a Terra tem mais de doze mil quilômetros de diâmetro.",
+   "f0": 485,
+   "f1": 575
+  },
+  {
+   "text": "E você provavelmente não vai conseguir fazer isso usando uma pá de jardinagem.",
+   "f0": 579,
+   "f1": 705
+  },
+  {
+   "text": "Mas tudo bem.",
+   "f0": 711,
+   "f1": 729
+  },
+  {
+   "text": "O otimismo é importante.",
+   "f0": 735,
+   "f1": 771
+  },
+  {
+   "text": "A falta de noção também,",
+   "f0": 775,
+   "f1": 820
+  },
+  {
+   "text": "aparentemente.",
+   "f0": 827,
+   "f1": 844
+  },
+  {
+   "text": "Conforme você cava,",
+   "f0": 844,
+   "f1": 886
+  },
+  {
+   "text": "a temperatura começa a aumentar.",
+   "f0": 891,
+   "f1": 934
+  },
+  {
+   "text": "E temos um exemplo real:",
+   "f0": 944,
+   "f1": 980
+  },
+  {
+   "text": "na Rússia,",
+   "f0": 987,
+   "f1": 1003
+  },
+  {
+   "text": "cientistas passaram décadas cavando o buraco mais profundo já feito pelo ser humano.",
+   "f0": 1008,
+   "f1": 1138
+  },
+  {
+   "text": "Eles chegaram a apenas doze quilômetros de profundidade.",
+   "f0": 1144,
+   "f1": 1234
+  },
+  {
+   "text": "E lá embaixo a temperatura atingiu aproximadamente cento e oitenta graus Celsius.",
+   "f0": 1238,
+   "f1": 1365
+  },
+  {
+   "text": "Basicamente,",
+   "f0": 1377,
+   "f1": 1393
+  },
+  {
+   "text": "o seu projeto de quintal já virou uma sauna sem saída.",
+   "f0": 1399,
+   "f1": 1482
+  },
+  {
+   "text": "Mas vamos imaginar que você tenha uma pá indestrutível e uma resistência física completamente desnecessária.",
+   "f0": 1490,
+   "f1": 1671
+  },
+  {
+   "text": "Depois da crosta terrestre,",
+   "f0": 1671,
+   "f1": 1721
+  },
+  {
+   "text": "você chegaria ao manto.",
+   "f0": 1726,
+   "f1": 1761
+  },
+  {
+   "text": "Uma camada com aproximadamente dois mil e novecentos quilômetros de espessura,",
+   "f0": 1767,
+   "f1": 1891
+  },
+  {
+   "text": "formada por rochas extremamente quentes que,",
+   "f0": 1900,
+   "f1": 1975
+  },
+  {
+   "text": "apesar de sólidas em grande parte,",
+   "f0": 1978,
+   "f1": 2027
+  },
+  {
+   "text": "conseguem fluir lentamente ao longo de milhões de anos.",
+   "f0": 2034,
+   "f1": 2119
+  },
+  {
+   "text": "Sim,",
+   "f0": 2130,
+   "f1": 2137
+  },
+  {
+   "text": "até as pedras estão se movimentando.",
+   "f0": 2144,
+   "f1": 2197
+  },
+  {
+   "text": "Só você continua cavando.",
+   "f0": 2204,
+   "f1": 2246
+  },
+  {
+   "text": "Depois de atravessar o manto,",
+   "f0": 2253,
+   "f1": 2294
+  },
+  {
+   "text": "você chegaria ao núcleo externo.",
+   "f0": 2301,
+   "f1": 2353
+  },
+  {
+   "text": "E aqui temos um pequeno problema:",
+   "f0": 2356,
+   "f1": 2406
+  },
+  {
+   "text": "ele é formado principalmente por ferro e níquel líquidos.",
+   "f0": 2406,
+   "f1": 2503
+  },
+  {
+   "text": "As temperaturas podem ultrapassar cinco mil graus Celsius.",
+   "f0": 2508,
+   "f1": 2601
+  },
+  {
+   "text": "Seu corpo,",
+   "f0": 2612,
+   "f1": 2631
+  },
+  {
+   "text": "sua pá e provavelmente sua árvore genealógica seriam transformados em uma lembrança.",
+   "f0": 2638,
+   "f1": 2773
+  },
+  {
+   "text": "Mas supondo que você sobrevivesse a tudo isso,",
+   "f0": 2779,
+   "f1": 2856
+  },
+  {
+   "text": "finalmente chegaria ao centro da Terra.",
+   "f0": 2863,
+   "f1": 2924
+  },
+  {
+   "text": "E sabe o que encontraria?",
+   "f0": 2928,
+   "f1": 2964
+  },
+  {
+   "text": "Uma esfera de ferro sólido,",
+   "f0": 2968,
+   "f1": 3018
+  },
+  {
+   "text": "com temperaturas de milhares de graus e uma pressão absurda.",
+   "f0": 3021,
+   "f1": 3114
+  },
+  {
+   "text": "Aliás,",
+   "f0": 3121,
+   "f1": 3135
+  },
+  {
+   "text": "a gravidade resultante exatamente no centro seria praticamente zero.",
+   "f0": 3138,
+   "f1": 3256
+  },
+  {
+   "text": "Parabéns!",
+   "f0": 3256,
+   "f1": 3280
+  },
+  {
+   "text": "Você chegou ao único lugar do planeta onde não pesaria nada.",
+   "f0": 3287,
+   "f1": 3385
+  },
+  {
+   "text": "Infelizmente,",
+   "f0": 3399,
+   "f1": 3416
+  },
+  {
+   "text": "também seria o último lugar onde gostaria de estar.",
+   "f0": 3420,
+   "f1": 3502
+  },
+  {
+   "text": "E mesmo que você conseguisse atravessar tudo isso,",
+   "f0": 3508,
+   "f1": 3582
+  },
+  {
+   "text": "ainda teria mais de seis mil quilômetros para subir até o outro lado.",
+   "f0": 3589,
+   "f1": 3699
+  },
+  {
+   "text": "Então,",
+   "f0": 3708,
+   "f1": 3717
+  },
+  {
+   "text": "depois de décadas cavando,",
+   "f0": 3724,
+   "f1": 3766
+  },
+  {
+   "text": "bilhões de reais gastos e provavelmente algumas sequelas...",
+   "f0": 3774,
+   "f1": 3862
+  },
+  {
+   "text": "Você finalmente chegaria ao Japão.",
+   "f0": 3867,
+   "f1": 3933
+  },
+  {
+   "text": "Só para descobrir que poderia ter comprado uma passagem de avião.",
+   "f0": 3936,
+   "f1": 4037
+  },
+  {
+   "text": "Gênio.",
+   "f0": 4045,
+   "f1": 4062
+  }
+ ]
+}

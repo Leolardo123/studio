@@ -1,0 +1,16 @@
+// Folha de verificação do motor stick-slacker v2: um plano de 1 s por cenário/pose/efeito. Renderize com `list` e olhe tudo antes de mexer no kit.
+export const FPS = 30;
+const N = 30, scenes = ['elevator', 'space', 'sunset', 'beach', 'bonfire', 'lago', 'cabin', 'city', 'warm', 'cool', 'blueprint'];
+const anims = ['stand', 'hips', 'hold', 'cross', 'think', 'raise', 'point', 'pointUp', 'shrug', 'cheer', 'wave', 'facepalm', 'crouch', 'sit', 'tired', 'spread', 'splat', 'walk', 'run', 'panic', 'shiver', 'float', 'fall', 'jump', 'hammer', 'swim', 'sink', 'dance'];
+const eyes = ['dot', 'big', 'shock', 'lids', 'squint', 'line', 'happy', 'closed', 'dizzy', 'x'], mouths = ['flat', 'smile', 'smirk', 'frown', 'o', 'open', 'scream', 'wobble', 'grin', 'talk'];
+const fx = ['sparks', 'glint', 'impact', 'dust', 'splash', 'ripple', 'smoke', 'bubbles', 'fire', 'explosion', 'emote', 'shock', 'stars', 'confetti'];
+const outfits = [{ tie: true, hair: 'tuft' }, { outfit: 'blue', hair: 'brown', beard: true }, { outfit: 'black', hat: 'top' }, { outfit: 'lab', hair: 'long' }, { outfit: 'green', hat: 'cap' }, { outfit: 'grey', hat: 'helmet', hold: { R: 'sword' } }, { outfit: 'red', hat: 'crown' }, { outfit: 'brown', hair: 'short', hold: { R: 'hammer' } }, { silhouette: true }, { outfit: 'yellow', hat: 'band', hold: { R: 'torch' } }];
+export const SHOTS = [];
+let a = 0; const add = (s) => { SHOTS.push({ id: 'S' + SHOTS.length, a, b: a + N - 1, ...s }); a += N; };
+const camP = { from: { pos: [0, 1.3, 6.2], look: [0, 1.0, 0], fov: 44 } };
+scenes.forEach((sc, i) => add({ scene: sc, actors: [{ type: 'bean', opts: outfits[i % outfits.length], pos: [-0.7, 0, 0], anim: anims[i], p: { eyes: eyes[i % 10], mouth: mouths[i % 10] } }, { type: 'bean', opts: outfits[(i + 3) % outfits.length], pos: [0.8, 0, 0], anim: anims[i + 11], p: { eyes: eyes[(i + 4) % 10], mouth: mouths[(i + 6) % 10], brow: 0.5 } }], cam: camP }));
+for (let i = 22; i < anims.length; i += 3) add({ scene: 'warm', actors: [0, 1, 2].filter((k) => anims[i + k]).map((k) => ({ type: 'bean', opts: outfits[(i + k) % outfits.length], pos: [-1.3 + k * 1.3, 0, 0], anim: anims[i + k], p: { eyes: eyes[(i + k) % 10], mouth: mouths[(i + k) % 10] } })), cam: { from: { pos: [0, 1.3, 7.4], look: [0, 1.0, 0], fov: 44 } } });
+for (let i = 0; i < fx.length; i += 3) add({ scene: i % 2 ? 'lago' : 'bonfire', actors: [{ type: 'lizard', pos: [2.2, 0, 0] }], vfx: [0, 1, 2].filter((k) => fx[i + k]).map((k) => ({ type: fx[i + k], at: 0.1, anchor: [-1.4 + k * 1.3, fx[i + k] === 'emote' || fx[i + k] === 'stars' ? 1.6 : 0.3, 0] })), cam: { from: { pos: [0, 1.3, 7.4], look: [0, 1.0, 0], fov: 44 } } });
+export const TOTAL = a;
+export const WORDS = [{ w: 'Folha', s: 0.2, e: 0.6 }, { w: 'de', s: 0.6, e: 0.8 }, { w: 'verificação', s: 0.8, e: 1.6 }];
+export const HUD = { titles: [{ a: 0, b: 59, text: 'STICK-SLACKER', sub: 'MOTOR V2' }], boxes: [{ a: 60, b: 119, lines: [{ t: 'CAIXA', s: 52, c: '#ffd23c' }, { t: 'COM BORDA DOURADA', s: 34 }] }], labels: [{ a: 120, b: 179, x: 0.3, y: 0.3, lines: ['RÓTULO'], target: { actor: 0, name: 'head' } }], counters: [{ a: 180, b: 239, steps: [190, 215] , last: '?' }], numbers: [{ a: 240, b: 299, from: 0, to: 1996, frames: 40, curve: 'out', label: 'ANO', y: 0.14 }], stamps: [{ a: 300, b: 329, text: 'MITO' }], cards: [] };

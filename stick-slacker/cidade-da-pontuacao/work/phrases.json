@@ -1,0 +1,332 @@
+{
+ "duration": 142.608,
+ "fps": 30,
+ "total": 4302,
+ "phrases": [
+  {
+   "text": "Nessa cidade,",
+   "f0": 3,
+   "f1": 29
+  },
+  {
+   "text": "todo mundo tem um número flutuando em cima da cabeça.",
+   "f0": 34,
+   "f1": 119
+  },
+  {
+   "text": "O seu é oito mil.",
+   "f0": 145,
+   "f1": 180
+  },
+  {
+   "text": "Agora,",
+   "f0": 206,
+   "f1": 221
+  },
+  {
+   "text": "sete mil novecentos e noventa e nove,",
+   "f0": 231,
+   "f1": 288
+  },
+  {
+   "text": "porque você bocejou na fila.",
+   "f0": 295,
+   "f1": 344
+  },
+  {
+   "text": "Qualquer pessoa te avalia pelo celular.",
+   "f0": 370,
+   "f1": 438
+  },
+  {
+   "text": "Segurou a porta,",
+   "f0": 463,
+   "f1": 496
+  },
+  {
+   "text": "ganha like.",
+   "f0": 502,
+   "f1": 527
+  },
+  {
+   "text": "Furou a fila do pão,",
+   "f0": 553,
+   "f1": 589
+  },
+  {
+   "text": "leva dislike.",
+   "f0": 600,
+   "f1": 628
+  },
+  {
+   "text": "Escorregou numa banana com estilo,",
+   "f0": 654,
+   "f1": 711
+  },
+  {
+   "text": "ganha três mil pontos antes de levantar.",
+   "f0": 719,
+   "f1": 785
+  },
+  {
+   "text": "E o número manda na sua vida.",
+   "f0": 811,
+   "f1": 861
+  },
+  {
+   "text": "Com menos de mil,",
+   "f0": 887,
+   "f1": 915
+  },
+  {
+   "text": "restaurante nenhum te deixa entrar.",
+   "f0": 924,
+   "f1": 981
+  },
+  {
+   "text": "Abaixo de quinhentos,",
+   "f0": 1006,
+   "f1": 1045
+  },
+  {
+   "text": "o cafezinho custa o triplo.",
+   "f0": 1052,
+   "f1": 1097
+  },
+  {
+   "text": "Perto do zero,",
+   "f0": 1123,
+   "f1": 1149
+  },
+  {
+   "text": "bandido.",
+   "f0": 1156,
+   "f1": 1174
+  },
+  {
+   "text": "No começo parece o paraíso.",
+   "f0": 1200,
+   "f1": 1251
+  },
+  {
+   "text": "Ninguém buzina,",
+   "f0": 1276,
+   "f1": 1306
+  },
+  {
+   "text": "e o vizinho rega a planta da rua inteira de olho nos likes.",
+   "f0": 1312,
+   "f1": 1406
+  },
+  {
+   "text": "Até que numa terça,",
+   "f0": 1432,
+   "f1": 1468
+  },
+  {
+   "text": "às sete da manhã,",
+   "f0": 1475,
+   "f1": 1504
+  },
+  {
+   "text": "o seu celular vibra com um dislike.",
+   "f0": 1513,
+   "f1": 1572
+  },
+  {
+   "text": "Na hora do almoço,",
+   "f0": 1602,
+   "f1": 1633
+  },
+  {
+   "text": "já são dois mil.",
+   "f0": 1641,
+   "f1": 1671
+  },
+  {
+   "text": "O seu número despenca.",
+   "f0": 1697,
+   "f1": 1737
+  },
+  {
+   "text": "O chefe olha pra cima da sua cabeça e diz que a empresa precisa cuidar da imagem.",
+   "f0": 1763,
+   "f1": 1893
+  },
+  {
+   "text": "Você sai com uma caixa de papelão.",
+   "f0": 1919,
+   "f1": 1976
+  },
+  {
+   "text": "Os amigos somem.",
+   "f0": 2002,
+   "f1": 2033
+  },
+  {
+   "text": "A padaria cobra seis reais num pão.",
+   "f0": 2059,
+   "f1": 2124
+  },
+  {
+   "text": "Na praça,",
+   "f0": 2149,
+   "f1": 2170
+  },
+  {
+   "text": "uma criança aponta pra você,",
+   "f0": 2178,
+   "f1": 2228
+  },
+  {
+   "text": "e a mãe puxa ela pelo braço.",
+   "f0": 2238,
+   "f1": 2289
+  },
+  {
+   "text": "E você não fez absolutamente nada.",
+   "f0": 2314,
+   "f1": 2379
+  },
+  {
+   "text": "Você conferiu.",
+   "f0": 2404,
+   "f1": 2435
+  },
+  {
+   "text": "Duas vezes.",
+   "f0": 2461,
+   "f1": 2491
+  },
+  {
+   "text": "Uma semana depois,",
+   "f0": 2517,
+   "f1": 2554
+  },
+  {
+   "text": "aparece a origem.",
+   "f0": 2559,
+   "f1": 2591
+  },
+  {
+   "text": "Um grupo te dando dislike em massa por causa de um boato.",
+   "f0": 2617,
+   "f1": 2709
+  },
+  {
+   "text": "Dizem que você chuta os pombos da praça.",
+   "f0": 2734,
+   "f1": 2805
+  },
+  {
+   "text": "Mentira.",
+   "f0": 2831,
+   "f1": 2850
+  },
+  {
+   "text": "Você dá pipoca pra eles,",
+   "f0": 2876,
+   "f1": 2921
+  },
+  {
+   "text": "e o gordinho se chama Juvenal.",
+   "f0": 2931,
+   "f1": 2981
+  },
+  {
+   "text": "Com as câmeras da praça,",
+   "f0": 3007,
+   "f1": 3045
+  },
+  {
+   "text": "três testemunhas e o próprio Juvenal,",
+   "f0": 3049,
+   "f1": 3110
+  },
+  {
+   "text": "a prova sai.",
+   "f0": 3115,
+   "f1": 3138
+  },
+  {
+   "text": "A cidade inteira assiste e concorda que você é inocente.",
+   "f0": 3164,
+   "f1": 3256
+  },
+  {
+   "text": "Felizmente,",
+   "f0": 3286,
+   "f1": 3309
+  },
+  {
+   "text": "agora todo mundo acredita em você.",
+   "f0": 3315,
+   "f1": 3373
+  },
+  {
+   "text": "Infelizmente,",
+   "f0": 3399,
+   "f1": 3426
+  },
+  {
+   "text": "ninguém tira o dislike.",
+   "f0": 3433,
+   "f1": 3474
+  },
+  {
+   "text": "Dá trabalho.",
+   "f0": 3500,
+   "f1": 3521
+  },
+  {
+   "text": "São dois cliques.",
+   "f0": 3547,
+   "f1": 3585
+  },
+  {
+   "text": "Então você descobre quem começou tudo.",
+   "f0": 3610,
+   "f1": 3680
+  },
+  {
+   "text": "Dona Cleide,",
+   "f0": 3706,
+   "f1": 3730
+  },
+  {
+   "text": "do terceiro andar.",
+   "f0": 3738,
+   "f1": 3767
+  },
+  {
+   "text": "Nove mil novecentos e noventa e nove pontos,",
+   "f0": 3793,
+   "f1": 3860
+  },
+  {
+   "text": "a pessoa mais confiável da cidade.",
+   "f0": 3867,
+   "f1": 3929
+  },
+  {
+   "text": "Ela ficou brava porque você levou o último sonho da padaria.",
+   "f0": 3955,
+   "f1": 4057
+  },
+  {
+   "text": "Quando ela falou,",
+   "f0": 4083,
+   "f1": 4110
+  },
+  {
+   "text": "ninguém pediu prova.",
+   "f0": 4116,
+   "f1": 4150
+  },
+  {
+   "text": "Bastou olhar o número em cima da cabeça dela.",
+   "f0": 4176,
+   "f1": 4251
+  }
+ ]
+}

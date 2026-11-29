@@ -1,0 +1,1535 @@
+{
+ "duration": 118.826,
+ "words": [
+  {
+   "w": "Bom",
+   "start": 0.1,
+   "end": 0.425,
+   "speaker": "voce"
+  },
+  {
+   "w": "dia,",
+   "start": 0.438,
+   "end": 0.787,
+   "speaker": "voce"
+  },
+  {
+   "w": "mãe!",
+   "start": 0.988,
+   "end": 1.3,
+   "speaker": "voce"
+  },
+  {
+   "w": "Good",
+   "start": 1.68,
+   "end": 1.972,
+   "speaker": "voce"
+  },
+  {
+   "w": "morning!",
+   "start": 1.987,
+   "end": 2.57,
+   "speaker": "voce"
+  },
+  {
+   "w": "Ué?",
+   "start": 3.017,
+   "end": 3.329,
+   "speaker": "mae"
+  },
+  {
+   "w": "Tá",
+   "start": 3.709,
+   "end": 3.834,
+   "speaker": "mae"
+  },
+  {
+   "w": "falando",
+   "start": 3.847,
+   "end": 4.259,
+   "speaker": "mae"
+  },
+  {
+   "w": "inglês",
+   "start": 4.271,
+   "end": 4.622,
+   "speaker": "mae"
+  },
+  {
+   "w": "por",
+   "start": 4.634,
+   "end": 4.822,
+   "speaker": "mae"
+  },
+  {
+   "w": "quê?",
+   "start": 4.834,
+   "end": 5.071,
+   "speaker": "mae"
+  },
+  {
+   "w": "Eu",
+   "start": 5.571,
+   "end": 5.771,
+   "speaker": "voce"
+  },
+  {
+   "w": "não",
+   "start": 5.783,
+   "end": 5.984,
+   "speaker": "voce"
+  },
+  {
+   "w": "sei,",
+   "start": 5.996,
+   "end": 6.371,
+   "speaker": "voce"
+  },
+  {
+   "w": "mãe!",
+   "start": 6.558,
+   "end": 6.908,
+   "speaker": "voce"
+  },
+  {
+   "w": "Je",
+   "start": 7.288,
+   "end": 7.413,
+   "speaker": "voce"
+  },
+  {
+   "w": "ne",
+   "start": 7.42,
+   "end": 7.545,
+   "speaker": "voce"
+  },
+  {
+   "w": "comprends",
+   "start": 7.552,
+   "end": 8.115,
+   "speaker": "voce"
+  },
+  {
+   "w": "pas!",
+   "start": 8.144,
+   "end": 8.395,
+   "speaker": "voce"
+  },
+  {
+   "w": "Você",
+   "start": 9.338,
+   "end": 9.663,
+   "speaker": "mae"
+  },
+  {
+   "w": "tá",
+   "start": 9.676,
+   "end": 9.8,
+   "speaker": "mae"
+  },
+  {
+   "w": "passando",
+   "start": 9.813,
+   "end": 10.288,
+   "speaker": "mae"
+  },
+  {
+   "w": "mal?",
+   "start": 10.3,
+   "end": 10.613,
+   "speaker": "mae"
+  },
+  {
+   "w": "No",
+   "start": 11.113,
+   "end": 11.3,
+   "speaker": "narrador"
+  },
+  {
+   "w": "começo,",
+   "start": 11.313,
+   "end": 11.863,
+   "speaker": "narrador"
+  },
+  {
+   "w": "parece",
+   "start": 12.113,
+   "end": 12.513,
+   "speaker": "narrador"
+  },
+  {
+   "w": "só",
+   "start": 12.525,
+   "end": 12.675,
+   "speaker": "narrador"
+  },
+  {
+   "w": "uma",
+   "start": 12.688,
+   "end": 12.825,
+   "speaker": "narrador"
+  },
+  {
+   "w": "confusão",
+   "start": 12.838,
+   "end": 13.35,
+   "speaker": "narrador"
+  },
+  {
+   "w": "passageira.",
+   "start": 13.363,
+   "end": 14.0,
+   "speaker": "narrador"
+  },
+  {
+   "w": "Então",
+   "start": 14.38,
+   "end": 14.83,
+   "speaker": "narrador"
+  },
+  {
+   "w": "você",
+   "start": 14.842,
+   "end": 15.118,
+   "speaker": "narrador"
+  },
+  {
+   "w": "sai",
+   "start": 15.13,
+   "end": 15.355,
+   "speaker": "narrador"
+  },
+  {
+   "w": "pra",
+   "start": 15.368,
+   "end": 15.505,
+   "speaker": "narrador"
+  },
+  {
+   "w": "comprar",
+   "start": 15.517,
+   "end": 15.892,
+   "speaker": "narrador"
+  },
+  {
+   "w": "pão.",
+   "start": 15.905,
+   "end": 16.192,
+   "speaker": "narrador"
+  },
+  {
+   "w": "Bom",
+   "start": 16.692,
+   "end": 17.017,
+   "speaker": "voce"
+  },
+  {
+   "w": "dia,",
+   "start": 17.03,
+   "end": 17.354,
+   "speaker": "voce"
+  },
+  {
+   "w": "me",
+   "start": 17.592,
+   "end": 17.705,
+   "speaker": "voce"
+  },
+  {
+   "w": "vê",
+   "start": 17.717,
+   "end": 17.892,
+   "speaker": "voce"
+  },
+  {
+   "w": "dois",
+   "start": 17.904,
+   "end": 18.229,
+   "speaker": "voce"
+  },
+  {
+   "w": "pães,",
+   "start": 18.242,
+   "end": 18.667,
+   "speaker": "voce"
+  },
+  {
+   "w": "por",
+   "start": 18.892,
+   "end": 19.054,
+   "speaker": "voce"
+  },
+  {
+   "w": "favor.",
+   "start": 19.067,
+   "end": 19.492,
+   "speaker": "voce"
+  },
+  {
+   "w": "Ich",
+   "start": 19.872,
+   "end": 20.162,
+   "speaker": "voce"
+  },
+  {
+   "w": "möchte",
+   "start": 20.177,
+   "end": 20.758,
+   "speaker": "voce"
+  },
+  {
+   "w": "zwei",
+   "start": 20.788,
+   "end": 21.175,
+   "speaker": "voce"
+  },
+  {
+   "w": "Brote!",
+   "start": 21.195,
+   "end": 21.776,
+   "speaker": "voce"
+  },
+  {
+   "w": "Como",
+   "start": 21.947,
+   "end": 22.297,
+   "speaker": "atendente"
+  },
+  {
+   "w": "é",
+   "start": 22.31,
+   "end": 22.435,
+   "speaker": "atendente"
+  },
+  {
+   "w": "que",
+   "start": 22.447,
+   "end": 22.634,
+   "speaker": "atendente"
+  },
+  {
+   "w": "é?",
+   "start": 22.647,
+   "end": 22.859,
+   "speaker": "atendente"
+  },
+  {
+   "w": "Dois",
+   "start": 23.359,
+   "end": 23.747,
+   "speaker": "voce"
+  },
+  {
+   "w": "pães!",
+   "start": 23.759,
+   "end": 24.297,
+   "speaker": "voce"
+  },
+  {
+   "w": "Dos",
+   "start": 24.677,
+   "end": 25.072,
+   "speaker": "voce"
+  },
+  {
+   "w": "panes!",
+   "start": 25.093,
+   "end": 25.882,
+   "speaker": "voce"
+  },
+  {
+   "w": "Irmão,",
+   "start": 26.077,
+   "end": 26.502,
+   "speaker": "atendente"
+  },
+  {
+   "w": "é",
+   "start": 26.864,
+   "end": 26.939,
+   "speaker": "atendente"
+  },
+  {
+   "w": "padaria",
+   "start": 26.952,
+   "end": 27.452,
+   "speaker": "atendente"
+  },
+  {
+   "w": "brasileira!",
+   "start": 27.465,
+   "end": 28.102,
+   "speaker": "atendente"
+  },
+  {
+   "w": "Desesperado,",
+   "start": 28.602,
+   "end": 29.44,
+   "speaker": "narrador"
+  },
+  {
+   "w": "você",
+   "start": 29.727,
+   "end": 30.002,
+   "speaker": "narrador"
+  },
+  {
+   "w": "corre",
+   "start": 30.014,
+   "end": 30.327,
+   "speaker": "narrador"
+  },
+  {
+   "w": "pro",
+   "start": 30.339,
+   "end": 30.477,
+   "speaker": "narrador"
+  },
+  {
+   "w": "médico.",
+   "start": 30.49,
+   "end": 30.964,
+   "speaker": "narrador"
+  },
+  {
+   "w": "Pode",
+   "start": 31.464,
+   "end": 31.751,
+   "speaker": "medico"
+  },
+  {
+   "w": "me",
+   "start": 31.764,
+   "end": 31.827,
+   "speaker": "medico"
+  },
+  {
+   "w": "explicar",
+   "start": 31.839,
+   "end": 32.314,
+   "speaker": "medico"
+  },
+  {
+   "w": "o",
+   "start": 32.327,
+   "end": 32.364,
+   "speaker": "medico"
+  },
+  {
+   "w": "que",
+   "start": 32.376,
+   "end": 32.464,
+   "speaker": "medico"
+  },
+  {
+   "w": "você",
+   "start": 32.477,
+   "end": 32.714,
+   "speaker": "medico"
+  },
+  {
+   "w": "está",
+   "start": 32.727,
+   "end": 32.926,
+   "speaker": "medico"
+  },
+  {
+   "w": "sentindo?",
+   "start": 32.939,
+   "end": 33.564,
+   "speaker": "medico"
+  },
+  {
+   "w": "Eu",
+   "start": 34.064,
+   "end": 34.214,
+   "speaker": "voce"
+  },
+  {
+   "w": "não",
+   "start": 34.227,
+   "end": 34.376,
+   "speaker": "voce"
+  },
+  {
+   "w": "consigo",
+   "start": 34.389,
+   "end": 34.876,
+   "speaker": "voce"
+  },
+  {
+   "w": "controlar",
+   "start": 34.889,
+   "end": 35.402,
+   "speaker": "voce"
+  },
+  {
+   "w": "minha",
+   "start": 35.414,
+   "end": 35.652,
+   "speaker": "voce"
+  },
+  {
+   "w": "fala.",
+   "start": 35.664,
+   "end": 36.039,
+   "speaker": "voce"
+  },
+  {
+   "w": "I",
+   "start": 36.419,
+   "end": 36.499,
+   "speaker": "voce"
+  },
+  {
+   "w": "cannot",
+   "start": 36.503,
+   "end": 36.982,
+   "speaker": "voce"
+  },
+  {
+   "w": "control",
+   "start": 37.007,
+   "end": 37.566,
+   "speaker": "voce"
+  },
+  {
+   "w": "my",
+   "start": 37.596,
+   "end": 37.755,
+   "speaker": "voce"
+  },
+  {
+   "w": "speech.",
+   "start": 37.764,
+   "end": 38.322,
+   "speaker": "voce"
+  },
+  {
+   "w": "Je",
+   "start": 38.461,
+   "end": 38.607,
+   "speaker": "voce"
+  },
+  {
+   "w": "ne",
+   "start": 38.615,
+   "end": 38.761,
+   "speaker": "voce"
+  },
+  {
+   "w": "peux",
+   "start": 38.769,
+   "end": 39.062,
+   "speaker": "voce"
+  },
+  {
+   "w": "pas",
+   "start": 39.077,
+   "end": 39.297,
+   "speaker": "voce"
+  },
+  {
+   "w": "contrôler",
+   "start": 39.308,
+   "end": 39.967,
+   "speaker": "voce"
+  },
+  {
+   "w": "ma",
+   "start": 40.002,
+   "end": 40.148,
+   "speaker": "voce"
+  },
+  {
+   "w": "voix!",
+   "start": 40.156,
+   "end": 40.522,
+   "speaker": "voce"
+  },
+  {
+   "w": "Algum",
+   "start": 41.523,
+   "end": 41.848,
+   "speaker": "medico"
+  },
+  {
+   "w": "histórico",
+   "start": 41.861,
+   "end": 42.373,
+   "speaker": "medico"
+  },
+  {
+   "w": "de",
+   "start": 42.386,
+   "end": 42.473,
+   "speaker": "medico"
+  },
+  {
+   "w": "problema",
+   "start": 42.485,
+   "end": 42.885,
+   "speaker": "medico"
+  },
+  {
+   "w": "neurológico?",
+   "start": 42.898,
+   "end": 43.648,
+   "speaker": "medico"
+  },
+  {
+   "w": "Não!",
+   "start": 44.148,
+   "end": 44.573,
+   "speaker": "voce"
+  },
+  {
+   "w": "No!",
+   "start": 44.953,
+   "end": 45.409,
+   "speaker": "voce"
+  },
+  {
+   "w": "Tá,",
+   "start": 45.778,
+   "end": 45.99,
+   "speaker": "medico"
+  },
+  {
+   "w": "mas",
+   "start": 46.315,
+   "end": 46.528,
+   "speaker": "medico"
+  },
+  {
+   "w": "precisa",
+   "start": 46.541,
+   "end": 46.928,
+   "speaker": "medico"
+  },
+  {
+   "w": "escolher",
+   "start": 46.94,
+   "end": 47.303,
+   "speaker": "medico"
+  },
+  {
+   "w": "um",
+   "start": 47.315,
+   "end": 47.428,
+   "speaker": "medico"
+  },
+  {
+   "w": "idioma,",
+   "start": 47.44,
+   "end": 47.866,
+   "speaker": "medico"
+  },
+  {
+   "w": "meu",
+   "start": 48.103,
+   "end": 48.278,
+   "speaker": "medico"
+  },
+  {
+   "w": "querido.",
+   "start": 48.29,
+   "end": 48.74,
+   "speaker": "medico"
+  },
+  {
+   "w": "Então",
+   "start": 49.24,
+   "end": 49.702,
+   "speaker": "narrador"
+  },
+  {
+   "w": "você",
+   "start": 49.715,
+   "end": 49.99,
+   "speaker": "narrador"
+  },
+  {
+   "w": "grava",
+   "start": 50.003,
+   "end": 50.315,
+   "speaker": "narrador"
+  },
+  {
+   "w": "um",
+   "start": 50.328,
+   "end": 50.415,
+   "speaker": "narrador"
+  },
+  {
+   "w": "vídeo",
+   "start": 50.428,
+   "end": 50.74,
+   "speaker": "narrador"
+  },
+  {
+   "w": "pedindo",
+   "start": 50.753,
+   "end": 51.14,
+   "speaker": "narrador"
+  },
+  {
+   "w": "ajuda.",
+   "start": 51.153,
+   "end": 51.59,
+   "speaker": "narrador"
+  },
+  {
+   "w": "Ele",
+   "start": 51.97,
+   "end": 52.208,
+   "speaker": "narrador"
+  },
+  {
+   "w": "viraliza.",
+   "start": 52.22,
+   "end": 52.933,
+   "speaker": "narrador"
+  },
+  {
+   "w": "Pessoal,",
+   "start": 53.433,
+   "end": 54.083,
+   "speaker": "voce"
+  },
+  {
+   "w": "eu",
+   "start": 54.283,
+   "end": 54.408,
+   "speaker": "voce"
+  },
+  {
+   "w": "preciso",
+   "start": 54.42,
+   "end": 54.92,
+   "speaker": "voce"
+  },
+  {
+   "w": "de",
+   "start": 54.933,
+   "end": 55.021,
+   "speaker": "voce"
+  },
+  {
+   "w": "ajuda!",
+   "start": 55.033,
+   "end": 55.57,
+   "speaker": "voce"
+  },
+  {
+   "w": "Please,",
+   "start": 55.95,
+   "end": 56.664,
+   "speaker": "voce"
+  },
+  {
+   "w": "I",
+   "start": 56.701,
+   "end": 56.803,
+   "speaker": "voce"
+  },
+  {
+   "w": "need",
+   "start": 56.808,
+   "end": 57.216,
+   "speaker": "voce"
+  },
+  {
+   "w": "help!",
+   "start": 57.238,
+   "end": 57.747,
+   "speaker": "voce"
+  },
+  {
+   "w": "Necesito",
+   "start": 57.88,
+   "end": 58.721,
+   "speaker": "voce"
+  },
+  {
+   "w": "ayuda!",
+   "start": 58.766,
+   "end": 59.397,
+   "speaker": "voce"
+  },
+  {
+   "w": "Socorro,",
+   "start": 59.58,
+   "end": 60.217,
+   "speaker": "comentario"
+  },
+  {
+   "w": "o",
+   "start": 60.48,
+   "end": 60.593,
+   "speaker": "comentario"
+  },
+  {
+   "w": "cara",
+   "start": 60.605,
+   "end": 60.88,
+   "speaker": "comentario"
+  },
+  {
+   "w": "é",
+   "start": 60.893,
+   "end": 60.955,
+   "speaker": "comentario"
+  },
+  {
+   "w": "um",
+   "start": 60.968,
+   "end": 61.08,
+   "speaker": "comentario"
+  },
+  {
+   "w": "tradutor",
+   "start": 61.093,
+   "end": 61.592,
+   "speaker": "comentario"
+  },
+  {
+   "w": "bugado.",
+   "start": 61.605,
+   "end": 62.118,
+   "speaker": "comentario"
+  },
+  {
+   "w": "Fala",
+   "start": 62.498,
+   "end": 62.86,
+   "speaker": "comentario"
+  },
+  {
+   "w": "japonês",
+   "start": 62.873,
+   "end": 63.348,
+   "speaker": "comentario"
+  },
+  {
+   "w": "aí",
+   "start": 63.36,
+   "end": 63.648,
+   "speaker": "comentario"
+  },
+  {
+   "w": "então.",
+   "start": 63.66,
+   "end": 64.11,
+   "speaker": "comentario"
+  },
+  {
+   "w": "Não",
+   "start": 64.61,
+   "end": 64.873,
+   "speaker": "voce"
+  },
+  {
+   "w": "sei",
+   "start": 64.885,
+   "end": 65.122,
+   "speaker": "voce"
+  },
+  {
+   "w": "falar",
+   "start": 65.135,
+   "end": 65.485,
+   "speaker": "voce"
+  },
+  {
+   "w": "japonês!",
+   "start": 65.498,
+   "end": 66.248,
+   "speaker": "voce"
+  },
+  {
+   "w": "Watashi",
+   "start": 66.628,
+   "end": 67.238,
+   "speaker": "voce"
+  },
+  {
+   "w": "wa",
+   "start": 67.27,
+   "end": 67.444,
+   "speaker": "voce"
+  },
+  {
+   "w": "nihongo",
+   "start": 67.454,
+   "end": 68.064,
+   "speaker": "voce"
+  },
+  {
+   "w": "ga",
+   "start": 68.096,
+   "end": 68.27,
+   "speaker": "voce"
+  },
+  {
+   "w": "hanasemasen!",
+   "start": 68.279,
+   "end": 69.325,
+   "speaker": "voce"
+  },
+  {
+   "w": "Semanas",
+   "start": 69.528,
+   "end": 70.141,
+   "speaker": "narrador"
+  },
+  {
+   "w": "depois,",
+   "start": 70.153,
+   "end": 70.703,
+   "speaker": "narrador"
+  },
+  {
+   "w": "você",
+   "start": 70.916,
+   "end": 71.216,
+   "speaker": "narrador"
+  },
+  {
+   "w": "consegue",
+   "start": 71.228,
+   "end": 71.74,
+   "speaker": "narrador"
+  },
+  {
+   "w": "uma",
+   "start": 71.753,
+   "end": 71.866,
+   "speaker": "narrador"
+  },
+  {
+   "w": "entrevista",
+   "start": 71.878,
+   "end": 72.441,
+   "speaker": "narrador"
+  },
+  {
+   "w": "de",
+   "start": 72.453,
+   "end": 72.54,
+   "speaker": "narrador"
+  },
+  {
+   "w": "emprego.",
+   "start": 72.553,
+   "end": 73.028,
+   "speaker": "narrador"
+  },
+  {
+   "w": "E",
+   "start": 73.408,
+   "end": 73.495,
+   "speaker": "narrador"
+  },
+  {
+   "w": "decide",
+   "start": 73.507,
+   "end": 74.007,
+   "speaker": "narrador"
+  },
+  {
+   "w": "que",
+   "start": 74.02,
+   "end": 74.108,
+   "speaker": "narrador"
+  },
+  {
+   "w": "agora",
+   "start": 74.12,
+   "end": 74.482,
+   "speaker": "narrador"
+  },
+  {
+   "w": "vai",
+   "start": 74.495,
+   "end": 74.633,
+   "speaker": "narrador"
+  },
+  {
+   "w": "dar",
+   "start": 74.645,
+   "end": 74.82,
+   "speaker": "narrador"
+  },
+  {
+   "w": "tudo",
+   "start": 74.833,
+   "end": 75.182,
+   "speaker": "narrador"
+  },
+  {
+   "w": "certo.",
+   "start": 75.195,
+   "end": 75.708,
+   "speaker": "narrador"
+  },
+  {
+   "w": "Por",
+   "start": 76.208,
+   "end": 76.408,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "que",
+   "start": 76.42,
+   "end": 76.595,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "deveríamos",
+   "start": 76.608,
+   "end": 77.183,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "contratar",
+   "start": 77.195,
+   "end": 77.733,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "você?",
+   "start": 77.745,
+   "end": 78.146,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "Porque",
+   "start": 78.646,
+   "end": 78.958,
+   "speaker": "voce"
+  },
+  {
+   "w": "sou",
+   "start": 78.971,
+   "end": 79.183,
+   "speaker": "voce"
+  },
+  {
+   "w": "dedicado,",
+   "start": 79.196,
+   "end": 79.771,
+   "speaker": "voce"
+  },
+  {
+   "w": "pontual",
+   "start": 80.008,
+   "end": 80.546,
+   "speaker": "voce"
+  },
+  {
+   "w": "e",
+   "start": 80.559,
+   "end": 80.596,
+   "speaker": "voce"
+  },
+  {
+   "w": "trabalho",
+   "start": 80.608,
+   "end": 81.071,
+   "speaker": "voce"
+  },
+  {
+   "w": "bem",
+   "start": 81.084,
+   "end": 81.334,
+   "speaker": "voce"
+  },
+  {
+   "w": "em",
+   "start": 81.346,
+   "end": 81.471,
+   "speaker": "voce"
+  },
+  {
+   "w": "equipe.",
+   "start": 81.484,
+   "end": 81.946,
+   "speaker": "voce"
+  },
+  {
+   "w": "Because",
+   "start": 82.326,
+   "end": 82.801,
+   "speaker": "voce"
+  },
+  {
+   "w": "I",
+   "start": 82.826,
+   "end": 82.894,
+   "speaker": "voce"
+  },
+  {
+   "w": "am",
+   "start": 82.898,
+   "end": 83.033,
+   "speaker": "voce"
+  },
+  {
+   "w": "dedicated",
+   "start": 83.041,
+   "end": 83.652,
+   "speaker": "voce"
+  },
+  {
+   "w": "and",
+   "start": 83.684,
+   "end": 83.887,
+   "speaker": "voce"
+  },
+  {
+   "w": "hardworking.",
+   "start": 83.898,
+   "end": 84.713,
+   "speaker": "voce"
+  },
+  {
+   "w": "Isshoukenmei",
+   "start": 84.868,
+   "end": 85.781,
+   "speaker": "voce"
+  },
+  {
+   "w": "hatarakimasu!",
+   "start": 85.829,
+   "end": 86.819,
+   "speaker": "voce"
+  },
+  {
+   "w": "Você",
+   "start": 87.019,
+   "end": 87.319,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "sabe",
+   "start": 87.331,
+   "end": 87.631,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "que",
+   "start": 87.644,
+   "end": 87.719,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "a",
+   "start": 87.731,
+   "end": 87.794,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "vaga",
+   "start": 87.806,
+   "end": 88.082,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "é",
+   "start": 88.094,
+   "end": 88.144,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "pra",
+   "start": 88.157,
+   "end": 88.306,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "atendimento",
+   "start": 88.319,
+   "end": 88.894,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "ao",
+   "start": 88.907,
+   "end": 89.006,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "público,",
+   "start": 89.019,
+   "end": 89.444,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "né?",
+   "start": 89.656,
+   "end": 89.931,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "Sim!",
+   "start": 90.431,
+   "end": 90.894,
+   "speaker": "voce"
+  },
+  {
+   "w": "Da!",
+   "start": 91.274,
+   "end": 91.651,
+   "speaker": "voce"
+  },
+  {
+   "w": "Próximo!",
+   "start": 92.074,
+   "end": 92.699,
+   "speaker": "entrevistador"
+  },
+  {
+   "w": "Aí",
+   "start": 93.199,
+   "end": 93.524,
+   "speaker": "narrador"
+  },
+  {
+   "w": "você",
+   "start": 93.537,
+   "end": 93.799,
+   "speaker": "narrador"
+  },
+  {
+   "w": "percebe",
+   "start": 93.812,
+   "end": 94.287,
+   "speaker": "narrador"
+  },
+  {
+   "w": "uma",
+   "start": 94.299,
+   "end": 94.474,
+   "speaker": "narrador"
+  },
+  {
+   "w": "coisa.",
+   "start": 94.486,
+   "end": 94.861,
+   "speaker": "narrador"
+  },
+  {
+   "w": "Não",
+   "start": 95.241,
+   "end": 95.453,
+   "speaker": "narrador"
+  },
+  {
+   "w": "importa",
+   "start": 95.466,
+   "end": 95.904,
+   "speaker": "narrador"
+  },
+  {
+   "w": "o",
+   "start": 95.916,
+   "end": 95.941,
+   "speaker": "narrador"
+  },
+  {
+   "w": "que",
+   "start": 95.953,
+   "end": 96.078,
+   "speaker": "narrador"
+  },
+  {
+   "w": "tente",
+   "start": 96.091,
+   "end": 96.328,
+   "speaker": "narrador"
+  },
+  {
+   "w": "dizer,",
+   "start": 96.341,
+   "end": 96.728,
+   "speaker": "narrador"
+  },
+  {
+   "w": "o",
+   "start": 97.016,
+   "end": 97.104,
+   "speaker": "narrador"
+  },
+  {
+   "w": "idioma",
+   "start": 97.116,
+   "end": 97.491,
+   "speaker": "narrador"
+  },
+  {
+   "w": "muda",
+   "start": 97.504,
+   "end": 97.816,
+   "speaker": "narrador"
+  },
+  {
+   "w": "na",
+   "start": 97.829,
+   "end": 97.954,
+   "speaker": "narrador"
+  },
+  {
+   "w": "frase",
+   "start": 97.966,
+   "end": 98.353,
+   "speaker": "narrador"
+  },
+  {
+   "w": "seguinte.",
+   "start": 98.366,
+   "end": 98.928,
+   "speaker": "narrador"
+  },
+  {
+   "w": "Eu",
+   "start": 99.428,
+   "end": 99.591,
+   "speaker": "voce"
+  },
+  {
+   "w": "só",
+   "start": 99.603,
+   "end": 99.828,
+   "speaker": "voce"
+  },
+  {
+   "w": "queria",
+   "start": 99.84,
+   "end": 100.178,
+   "speaker": "voce"
+  },
+  {
+   "w": "voltar",
+   "start": 100.191,
+   "end": 100.578,
+   "speaker": "voce"
+  },
+  {
+   "w": "ao",
+   "start": 100.59,
+   "end": 100.678,
+   "speaker": "voce"
+  },
+  {
+   "w": "normal.",
+   "start": 100.691,
+   "end": 101.191,
+   "speaker": "voce"
+  },
+  {
+   "w": "I",
+   "start": 101.571,
+   "end": 101.666,
+   "speaker": "voce"
+  },
+  {
+   "w": "just",
+   "start": 101.671,
+   "end": 102.049,
+   "speaker": "voce"
+  },
+  {
+   "w": "want",
+   "start": 102.069,
+   "end": 102.448,
+   "speaker": "voce"
+  },
+  {
+   "w": "to",
+   "start": 102.467,
+   "end": 102.657,
+   "speaker": "voce"
+  },
+  {
+   "w": "be",
+   "start": 102.667,
+   "end": 102.856,
+   "speaker": "voce"
+  },
+  {
+   "w": "normal.",
+   "start": 102.866,
+   "end": 103.528,
+   "speaker": "voce"
+  },
+  {
+   "w": "Solo",
+   "start": 103.676,
+   "end": 104.053,
+   "speaker": "voce"
+  },
+  {
+   "w": "quiero",
+   "start": 104.073,
+   "end": 104.638,
+   "speaker": "voce"
+  },
+  {
+   "w": "ser",
+   "start": 104.667,
+   "end": 104.95,
+   "speaker": "voce"
+  },
+  {
+   "w": "normal.",
+   "start": 104.965,
+   "end": 105.624,
+   "speaker": "voce"
+  },
+  {
+   "w": "Então",
+   "start": 105.802,
+   "end": 106.239,
+   "speaker": "narrador"
+  },
+  {
+   "w": "você",
+   "start": 106.252,
+   "end": 106.54,
+   "speaker": "narrador"
+  },
+  {
+   "w": "tem",
+   "start": 106.552,
+   "end": 106.74,
+   "speaker": "narrador"
+  },
+  {
+   "w": "uma",
+   "start": 106.752,
+   "end": 106.865,
+   "speaker": "narrador"
+  },
+  {
+   "w": "ideia",
+   "start": 106.877,
+   "end": 107.227,
+   "speaker": "narrador"
+  },
+  {
+   "w": "genial.",
+   "start": 107.24,
+   "end": 107.79,
+   "speaker": "narrador"
+  },
+  {
+   "w": "Parar",
+   "start": 108.17,
+   "end": 108.532,
+   "speaker": "narrador"
+  },
+  {
+   "w": "de",
+   "start": 108.545,
+   "end": 108.645,
+   "speaker": "narrador"
+  },
+  {
+   "w": "falar.",
+   "start": 108.658,
+   "end": 109.045,
+   "speaker": "narrador"
+  },
+  {
+   "w": "Finalmente,",
+   "start": 109.545,
+   "end": 110.357,
+   "speaker": "voce"
+  },
+  {
+   "w": "paz.",
+   "start": 110.558,
+   "end": 111.02,
+   "speaker": "voce"
+  },
+  {
+   "w": "Finalmente,",
+   "start": 111.4,
+   "end": 112.618,
+   "speaker": "voce"
+  },
+  {
+   "w": "paz.",
+   "start": 112.682,
+   "end": 113.125,
+   "speaker": "voce"
+  },
+  {
+   "w": "Finalmente...",
+   "start": 113.255,
+   "end": 114.292,
+   "speaker": "voce"
+  },
+  {
+   "w": "Até",
+   "start": 114.63,
+   "end": 114.942,
+   "speaker": "narrador"
+  },
+  {
+   "w": "descobrir",
+   "start": 114.955,
+   "end": 115.53,
+   "speaker": "narrador"
+  },
+  {
+   "w": "que",
+   "start": 115.542,
+   "end": 115.63,
+   "speaker": "narrador"
+  },
+  {
+   "w": "agora",
+   "start": 115.643,
+   "end": 115.968,
+   "speaker": "narrador"
+  },
+  {
+   "w": "você",
+   "start": 115.98,
+   "end": 116.267,
+   "speaker": "narrador"
+  },
+  {
+   "w": "também",
+   "start": 116.28,
+   "end": 116.642,
+   "speaker": "narrador"
+  },
+  {
+   "w": "pensa",
+   "start": 116.655,
+   "end": 117.005,
+   "speaker": "narrador"
+  },
+  {
+   "w": "em",
+   "start": 117.017,
+   "end": 117.142,
+   "speaker": "narrador"
+  },
+  {
+   "w": "outro",
+   "start": 117.155,
+   "end": 117.455,
+   "speaker": "narrador"
+  },
+  {
+   "w": "idioma.",
+   "start": 117.468,
+   "end": 117.955,
+   "speaker": "narrador"
+  }
+ ]
+}

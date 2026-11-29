@@ -1,0 +1,312 @@
+{
+ "duration": 132.312,
+ "fps": 30,
+ "total": 3993,
+ "phrases": [
+  {
+   "text": "A partir de hoje,",
+   "f0": 3,
+   "f1": 34
+  },
+  {
+   "text": "cada espirro seu tem o dobro da força do anterior.",
+   "f0": 40,
+   "f1": 120
+  },
+  {
+   "text": "E o seu nariz começou a coçar no meio da avenida.",
+   "f0": 145,
+   "f1": 226
+  },
+  {
+   "text": "O primeiro sai normal.",
+   "f0": 252,
+   "f1": 292
+  },
+  {
+   "text": "Um joule,",
+   "f0": 318,
+   "f1": 336
+  },
+  {
+   "text": "a força de levantar uma maçã.",
+   "f0": 343,
+   "f1": 391
+  },
+  {
+   "text": "A nuvem chega a oito metros,",
+   "f0": 417,
+   "f1": 462
+  },
+  {
+   "text": "alguém fala saúde,",
+   "f0": 466,
+   "f1": 499
+  },
+  {
+   "text": "você agradece.",
+   "f0": 506,
+   "f1": 535
+  },
+  {
+   "text": "Só que você tem rinite.",
+   "f0": 561,
+   "f1": 604
+  },
+  {
+   "text": "A recordista mundial,",
+   "f0": 630,
+   "f1": 669
+  },
+  {
+   "text": "Donna Griffiths,",
+   "f0": 677,
+   "f1": 703
+  },
+  {
+   "text": "espirrou por novecentos e setenta e seis dias seguidos.",
+   "f0": 712,
+   "f1": 796
+  },
+  {
+   "text": "Você vai precisar de bem menos.",
+   "f0": 822,
+   "f1": 877
+  },
+  {
+   "text": "No décimo espirro,",
+   "f0": 903,
+   "f1": 936
+  },
+  {
+   "text": "a força já é de uma bala de pistola.",
+   "f0": 941,
+   "f1": 1002
+  },
+  {
+   "text": "O carrinho de pipoca vira chuva de pipoca.",
+   "f0": 1027,
+   "f1": 1102
+  },
+  {
+   "text": "No vigésimo primeiro,",
+   "f0": 1128,
+   "f1": 1164
+  },
+  {
+   "text": "é um carro batendo a cento e trinta por hora.",
+   "f0": 1174,
+   "f1": 1239
+  },
+  {
+   "text": "O ônibus do ponto sai andando de ré,",
+   "f0": 1265,
+   "f1": 1329
+  },
+  {
+   "text": "com todo mundo dentro.",
+   "f0": 1336,
+   "f1": 1376
+  },
+  {
+   "text": "Dobrar engana.",
+   "f0": 1402,
+   "f1": 1432
+  },
+  {
+   "text": "Uma folha de papel dobrada quarenta e duas vezes chegaria até a Lua.",
+   "f0": 1458,
+   "f1": 1574
+  },
+  {
+   "text": "Espirro trinta e três,",
+   "f0": 1600,
+   "f1": 1635
+  },
+  {
+   "text": "uma tonelada de dinamite.",
+   "f0": 1645,
+   "f1": 1691
+  },
+  {
+   "text": "Todos os alarmes de carro da cidade disparam juntos.",
+   "f0": 1717,
+   "f1": 1807
+  },
+  {
+   "text": "Você tenta segurar.",
+   "f0": 1833,
+   "f1": 1869
+  },
+  {
+   "text": "Segurar espirro piora tudo.",
+   "f0": 1895,
+   "f1": 1947
+  },
+  {
+   "text": "Espirro cinquenta e nove,",
+   "f0": 1973,
+   "f1": 2016
+  },
+  {
+   "text": "a força da Tsar Bomba,",
+   "f0": 2023,
+   "f1": 2063
+  },
+  {
+   "text": "a maior bomba que já explodiu.",
+   "f0": 2071,
+   "f1": 2124
+  },
+  {
+   "text": "A cidade vira uma cratera.",
+   "f0": 2150,
+   "f1": 2198
+  },
+  {
+   "text": "Felizmente,",
+   "f0": 2224,
+   "f1": 2246
+  },
+  {
+   "text": "você é indestrutível.",
+   "f0": 2255,
+   "f1": 2297
+  },
+  {
+   "text": "Infelizmente,",
+   "f0": 2323,
+   "f1": 2349
+  },
+  {
+   "text": "só você.",
+   "f0": 2356,
+   "f1": 2376
+  },
+  {
+   "text": "Continua ali,",
+   "f0": 2402,
+   "f1": 2427
+  },
+  {
+   "text": "de pé,",
+   "f0": 2435,
+   "f1": 2449
+  },
+  {
+   "text": "com o lenço na mão,",
+   "f0": 2458,
+   "f1": 2489
+  },
+  {
+   "text": "no fundo do buraco.",
+   "f0": 2499,
+   "f1": 2533
+  },
+  {
+   "text": "Espirro oitenta,",
+   "f0": 2559,
+   "f1": 2587
+  },
+  {
+   "text": "o asteroide dos dinossauros.",
+   "f0": 2598,
+   "f1": 2650
+  },
+  {
+   "text": "Você espirra pra baixo e o coice te joga direto pro espaço.",
+   "f0": 2676,
+   "f1": 2782
+  },
+  {
+   "text": "Lá de cima,",
+   "f0": 2808,
+   "f1": 2833
+  },
+  {
+   "text": "você vê a Terra inteira e sente a coceira.",
+   "f0": 2842,
+   "f1": 2908
+  },
+  {
+   "text": "Tenta virar o rosto.",
+   "f0": 2934,
+   "f1": 2969
+  },
+  {
+   "text": "Não dá tempo.",
+   "f0": 2995,
+   "f1": 3021
+  },
+  {
+   "text": "Espirro cento e nove,",
+   "f0": 3047,
+   "f1": 3086
+  },
+  {
+   "text": "a energia pra desmontar o planeta.",
+   "f0": 3094,
+   "f1": 3153
+  },
+  {
+   "text": "A Terra vira uma nuvem de pedra.",
+   "f0": 3179,
+   "f1": 3234
+  },
+  {
+   "text": "Seu lenço também não sobreviveu.",
+   "f0": 3260,
+   "f1": 3321
+  },
+  {
+   "text": "A partir daí,",
+   "f0": 3347,
+   "f1": 3375
+  },
+  {
+   "text": "você vira problema do Sistema Solar.",
+   "f0": 3384,
+   "f1": 3447
+  },
+  {
+   "text": "No cento e vinte e dois,",
+   "f0": 3472,
+   "f1": 3510
+  },
+  {
+   "text": "Júpiter.",
+   "f0": 3513,
+   "f1": 3529
+  },
+  {
+   "text": "No cento e quarenta,",
+   "f0": 3555,
+   "f1": 3587
+  },
+  {
+   "text": "a energia pra espalhar o próprio Sol.",
+   "f0": 3595,
+   "f1": 3656
+  },
+  {
+   "text": "Você fica flutuando no escuro,",
+   "f0": 3682,
+   "f1": 3733
+  },
+  {
+   "text": "com o nariz finalmente limpo.",
+   "f0": 3742,
+   "f1": 3786
+  },
+  {
+   "text": "Aí coça de novo.",
+   "f0": 3812,
+   "f1": 3849
+  },
+  {
+   "text": "E não sobrou ninguém pra dizer saúde.",
+   "f0": 3875,
+   "f1": 3943
+  }
+ ]
+}
