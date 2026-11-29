@@ -1,0 +1,11 @@
+{
+ "id": "volcano",
+ "name": "Vulcão",
+ "description": "Campo de basalto com um vulcão ativo ao fundo, brasas no ar.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "volcano"
+ }
+}

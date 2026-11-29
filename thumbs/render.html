@@ -8,8 +8,9 @@ window.setup = async (init) => {
   window.__spec = init.spec; window.__res = { bg: null, images: {} };
   for (const f of init.fonts) { const ff = new FontFace(f.name, `url(${f.url})`, { weight: String(f.weight) }); await ff.load(); document.fonts.add(ff); }
   if (init.bg) window.__res.bg = await load(init.bg);
+  window.__resL = init.bgL ? { ...window.__res, bg: await load(init.bgL) } : null;   // fundo próprio do 16:9
   for (const [src, url] of Object.entries(init.images || {})) window.__res.images[src] = await load(url).catch(() => null);
   window.ready = true;
 };
-window.renderThumb = (orient, q) => { const c = document.getElementById("c"); const r = ThumbCompose.render(c, window.__spec, orient, window.__res); return { data: c.toDataURL("image/jpeg", q), warnings: r.warnings }; };
+window.renderThumb = (orient, q) => { const c = document.getElementById("c"); const r = ThumbCompose.render(c, window.__spec, orient, orient === "landscape" && window.__resL ? window.__resL : window.__res); return { data: c.toDataURL("image/jpeg", q), warnings: r.warnings }; };
 </script></body></html>

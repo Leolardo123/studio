@@ -1,0 +1,102 @@
+{
+ "id": "saco-dinheiro",
+ "name": "Saco de dinheiro",
+ "description": "Saco de pano verde amarrado com o cifrão amarelo.",
+ "palette": {
+  "0": "#5aa84a",
+  "1": "#4a9a3a",
+  "2": "#c8a040",
+  "3": "#ffd93b",
+  "4": "#ffd93b"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    0.45,
+    8,
+    6
+   ],
+   "pos": [
+    0,
+    0.42,
+    0
+   ],
+   "color": "#5aa84a"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.2,
+    0.35,
+    6
+   ],
+   "pos": [
+    0,
+    0.95,
+    0
+   ],
+   "color": "#4a9a3a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.3,
+    0.06,
+    0.3
+   ],
+   "pos": [
+    0,
+    0.8,
+    0
+   ],
+   "color": "#c8a040"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.42,
+    0.02
+   ],
+   "pos": [
+    0,
+    0.42,
+    0.45
+   ],
+   "color": "#ffd93b",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.26,
+    0.06,
+    0.02
+   ],
+   "pos": [
+    0,
+    0.55,
+    0.45
+   ],
+   "color": "#ffd93b",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.26,
+    0.06,
+    0.02
+   ],
+   "pos": [
+    0,
+    0.3,
+    0.45
+   ],
+   "color": "#ffd93b",
+   "basic": true
+  }
+ ]
+}

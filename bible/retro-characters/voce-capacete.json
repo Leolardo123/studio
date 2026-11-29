@@ -1,0 +1,27 @@
+{
+ "id": "voce-capacete",
+ "name": "Você de capacete",
+ "description": "Protagonista com capacete de bicicleta azul.",
+ "palette": {
+  "skin": "#f0c39a",
+  "body": "#e8742a",
+  "legs": "#2f3f8f",
+  "hair": "#3a2418",
+  "accent": "#2fb8e8"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "def": {
+  "name": "Você de capacete",
+  "description": "Protagonista com capacete de bicicleta azul.",
+  "skin": "#f0c39a",
+  "body": "#e8742a",
+  "legs": "#2f3f8f",
+  "hair": "#3a2418",
+  "accent": "#2fb8e8",
+  "shoes": "#f2f2f2",
+  "build": "average",
+  "outfit": "hoodie",
+  "hairStyle": "short",
+  "hat": "helmet"
+ }
+}

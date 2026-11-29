@@ -1,0 +1,28 @@
+{
+ "id": "lia",
+ "name": "Lia",
+ "description": "Personagem low poly do episódio lua-trocada-sistema-solar: chapéu/cabelo hair, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#b8784a",
+  "body": "#e8e8f0",
+  "legs": "#2a3a5a",
+  "hair": "#2a1810",
+  "accent": "#3ff0ff"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "def": {
+  "skin": "#b8784a",
+  "outfit": "labcoat",
+  "body": "#e8e8f0",
+  "accent": "#3ff0ff",
+  "legs": "#2a3a5a",
+  "shoes": "#1a1a24",
+  "hairStyle": "pony",
+  "hair": "#2a1810",
+  "build": "slim",
+  "accessories": [
+   "glasses",
+   "badge"
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "village",
+ "name": "Vila",
+ "description": "Casas ao longo de uma rua de terra, poço, cercas, floresta e montanhas ao fundo.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "village"
+ }
+}

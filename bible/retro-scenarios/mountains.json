@@ -1,0 +1,11 @@
+{
+ "id": "mountains",
+ "name": "Montanhas",
+ "description": "Vale com cordilheira de rocha e neve em volta.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "mountains"
+ }
+}

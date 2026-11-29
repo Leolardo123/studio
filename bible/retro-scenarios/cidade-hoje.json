@@ -1,0 +1,34 @@
+{
+ "id": "cidade-hoje",
+ "name": "Cidade de hoje à noite (poluição luminosa)",
+ "description": "Cidade cheia de gente e de luz; céu alaranjado sem estrelas.",
+ "palette": {
+  "sky": "#2a1a30",
+  "horizon": "#c8703a",
+  "fog": "#7a4a3a"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "env": {
+  "name": "Cidade de hoje à noite (poluição luminosa)",
+  "description": "Cidade cheia de gente e de luz; céu alaranjado sem estrelas.",
+  "preset": "night",
+  "layout": {
+   "type": "city"
+  },
+  "backdrop": [
+   "city",
+   "hills"
+  ],
+  "sky": [
+   "#2a1a30",
+   "#c8703a"
+  ],
+  "stars": 0,
+  "moon": false,
+  "fog": [
+   "#7a4a3a",
+   30,
+   190
+  ]
+ }
+}

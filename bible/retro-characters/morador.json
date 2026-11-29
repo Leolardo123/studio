@@ -1,0 +1,26 @@
+{
+ "id": "morador",
+ "name": "Morador",
+ "description": "Personagem low poly do episódio falha-de-san-andreas-v2: chapéu/cabelo tophat, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#f0c8a0",
+  "body": "#4a3a30",
+  "legs": "#3a2e28",
+  "hair": "#3a2418",
+  "accent": "#7a2a22"
+ },
+ "source": "episodio:falha-de-san-andreas-v2",
+ "def": {
+  "skin": "#f0c8a0",
+  "outfit": "suit",
+  "body": "#4a3a30",
+  "legs": "#3a2e28",
+  "accent": "#7a2a22",
+  "hat": "tophat",
+  "hairStyle": "short",
+  "hair": "#3a2418",
+  "accessories": [
+   "beard"
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "monte-coberto",
+ "name": "Monte coberto de mato",
+ "description": "Plataforma de terra antiga já coberta por mato e arbustos.",
+ "palette": {
+  "0": "#3a6a2a",
+  "1": "#2f7a3a",
+  "2": "#3a8a3a"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    4.4,
+    1,
+    2.8
+   ],
+   "pos": [
+    0,
+    0.5,
+    0
+   ],
+   "color": "#3a6a2a",
+   "tex": "leaves",
+   "tile": [
+    2,
+    1
+   ]
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.7,
+    6,
+    5
+   ],
+   "pos": [
+    -1.2,
+    1.2,
+    0.3
+   ],
+   "color": "#2f7a3a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.6,
+    6,
+    5
+   ],
+   "pos": [
+    1.1,
+    1.15,
+    -0.4
+   ],
+   "color": "#3a8a3a"
+  }
+ ]
+}

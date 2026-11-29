@@ -1,0 +1,10 @@
+{
+ "id": "well",
+ "name": "Poço",
+ "description": "Poço de pedra com telhadinho.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "well",
+ "options": {}
+}

@@ -1,0 +1,66 @@
+{
+ "id": "canal-agua",
+ "name": "Canal de água",
+ "description": "Canal reto de água de 60 m com margens de terra.",
+ "palette": {
+  "0": "#3a8ac8",
+  "1": "#8a6a3a",
+  "2": "#8a6a3a"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    2.2,
+    0.08,
+    60
+   ],
+   "pos": [
+    0,
+    0.04,
+    -30
+   ],
+   "color": "#3a8ac8",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.3,
+    60
+   ],
+   "pos": [
+    -1.35,
+    0.15,
+    -30
+   ],
+   "color": "#8a6a3a",
+   "tex": "dirt",
+   "tile": [
+    1,
+    20
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.3,
+    60
+   ],
+   "pos": [
+    1.35,
+    0.15,
+    -30
+   ],
+   "color": "#8a6a3a",
+   "tex": "dirt",
+   "tile": [
+    1,
+    20
+   ]
+  }
+ ]
+}

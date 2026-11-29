@@ -1,0 +1,26 @@
+{
+ "id": "falha-de-san-andreas-v2-turista",
+ "name": "Turista",
+ "description": "Personagem do episódio falha-de-san-andreas-v2.",
+ "palette": {
+  "skin": "#e8b88a",
+  "body": "#ff9a2a",
+  "legs": "#c8b48a",
+  "hair": "#5a3418",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:falha-de-san-andreas-v2",
+ "def": {
+  "skin": "#e8b88a",
+  "outfit": "shirt",
+  "body": "#ff9a2a",
+  "legs": "#c8b48a",
+  "hat": "cap",
+  "accent": "#ffd93b",
+  "hair": "#5a3418",
+  "accessories": [
+   "backpack"
+  ],
+  "sleeves": "short"
+ }
+}

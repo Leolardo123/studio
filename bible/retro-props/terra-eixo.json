@@ -1,0 +1,43 @@
+{
+ "id": "terra-eixo",
+ "name": "Terra com eixo inclinado",
+ "description": "Terra (mapa real) inclinada 23,4° com o eixo de rotação vermelho atravessando os polos.",
+ "palette": {
+  "0": "#ffffff",
+  "1": "#ff4a3a"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    1,
+    40,
+    28
+   ],
+   "rot": [
+    0,
+    0,
+    23.4
+   ],
+   "color": "#ffffff",
+   "tex": "earth"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.04,
+    0.04,
+    3,
+    6
+   ],
+   "rot": [
+    0,
+    0,
+    23.4
+   ],
+   "color": "#ff4a3a",
+   "basic": true
+  }
+ ]
+}

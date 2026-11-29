@@ -1,0 +1,26 @@
+{
+ "id": "cubo-ouro",
+ "name": "Cubo de todo o ouro",
+ "description": "Cubo maciço de ouro de 22 m de lado.",
+ "palette": {
+  "0": "#f2c230"
+ },
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    22,
+    22,
+    22
+   ],
+   "pos": [
+    0,
+    11,
+    0
+   ],
+   "color": "#f2c230",
+   "emissive": "#5a4000"
+  }
+ ]
+}

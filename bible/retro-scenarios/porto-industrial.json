@@ -1,0 +1,205 @@
+{
+ "id": "porto-industrial",
+ "name": "Porto industrial",
+ "description": "Porto de carga: contêineres, guindaste amarelo, fábrica com chaminé, navio no cais e turbinas eólicas no mar.",
+ "palette": {},
+ "source": "episodio:terras-raras-do-brasil",
+ "env": {
+  "name": "Porto industrial",
+  "description": "Porto de carga: contêineres, guindaste amarelo, fábrica com chaminé, navio no cais e turbinas eólicas no mar.",
+  "preset": "harbor",
+  "backdrop": [
+   "city",
+   "hills"
+  ],
+  "props": [
+   {
+    "type": "guindaste-porto",
+    "pos": [
+     -6,
+     0,
+     -12
+    ]
+   },
+   {
+    "type": "factory",
+    "pos": [
+     13,
+     0,
+     -3
+    ],
+    "rot": -40,
+    "s": 1.2
+   },
+   {
+    "type": "smokestack",
+    "pos": [
+     16,
+     0,
+     -8
+    ],
+    "s": 1.4
+   },
+   {
+    "id": "cx0",
+    "type": "caixa-concentrado",
+    "pos": [
+     -5.4,
+     0,
+     -4
+    ],
+    "rot": 90
+   },
+   {
+    "id": "cx1",
+    "type": "caixa-concentrado",
+    "pos": [
+     -4.2,
+     0,
+     -4
+    ],
+    "rot": 90
+   },
+   {
+    "id": "cx2",
+    "type": "caixa-concentrado",
+    "pos": [
+     -3.0000000000000004,
+     0,
+     -4
+    ],
+    "rot": 90
+   },
+   {
+    "id": "cx3",
+    "type": "caixa-concentrado",
+    "pos": [
+     -1.8000000000000007,
+     0,
+     -4
+    ],
+    "rot": 90
+   },
+   {
+    "id": "cx4",
+    "type": "caixa-concentrado",
+    "pos": [
+     -0.6000000000000005,
+     0,
+     -4
+    ],
+    "rot": 90
+   },
+   {
+    "id": "cx5",
+    "type": "caixa-concentrado",
+    "pos": [
+     0.5999999999999996,
+     0,
+     -4
+    ],
+    "rot": 90
+   },
+   {
+    "id": "cx6",
+    "type": "caixa-concentrado",
+    "pos": [
+     1.799999999999999,
+     0,
+     -4
+    ],
+    "rot": 90
+   },
+   {
+    "id": "cx7",
+    "type": "caixa-concentrado",
+    "pos": [
+     3,
+     0,
+     -4
+    ],
+    "rot": 90
+   },
+   {
+    "id": "cx8",
+    "type": "caixa-concentrado",
+    "pos": [
+     4.199999999999999,
+     0,
+     -4
+    ],
+    "rot": 90
+   },
+   {
+    "id": "cx9",
+    "type": "caixa-concentrado",
+    "pos": [
+     5.399999999999999,
+     0,
+     -4
+    ],
+    "rot": 90
+   },
+   {
+    "type": "turbina-anim",
+    "pos": [
+     -16,
+     -0.3,
+     -30
+    ],
+    "s": 1,
+    "water": true
+   },
+   {
+    "type": "turbina-anim",
+    "pos": [
+     -6,
+     -0.3,
+     -36
+    ],
+    "s": 1,
+    "water": true
+   },
+   {
+    "type": "turbina-anim",
+    "pos": [
+     4,
+     -0.3,
+     -42
+    ],
+    "s": 1,
+    "water": true
+   },
+   {
+    "type": "carregador-ev",
+    "pos": [
+     5.4,
+     0,
+     1.4
+    ],
+    "rot": -30
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     -9,
+     0,
+     5
+    ]
+   }
+  ],
+  "fx": [
+   {
+    "type": "smoke",
+    "at": [
+     16,
+     9,
+     -8
+    ],
+    "n": 10,
+    "size": 0.9,
+    "rise": 5
+   }
+  ]
+ }
+}

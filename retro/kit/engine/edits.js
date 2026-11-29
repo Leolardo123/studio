@@ -1,5 +1,5 @@
 // Per-episode edits overlay (web/edits.json), applied on top of story.js without touching it. Pure functions (no three.js): usable in the page and in node.
-//   { shots:  { <shotId>: { env, tin, tout, tinF, toutF, tcol, crt:{...}, captions:{...}, cam:{dpos:[x,y,z], dlook:[x,y,z], dfov, roll, shake} } },
+//   { shots:  { <shotId>: { env, tin, tout, tinF, toutF, tcol, crt:{...}, captions:{...}, cam:{dpos:[x,y,z], dlook:[x,y,z], dfov, roll, shake, dof} } },
 //     actors: { <shotId>: { <actorId>: { at, rot, scale, pose, face, hidden, look } } },
 //     faces:  { <shotId>: { <actorId>: [ {f0, f1, face} ] } },
 //     hud:    { hide: [text...], add: [ {f0, f1, text, x, y, size, color, align, blink, bg} ] },
@@ -28,6 +28,7 @@ export function makeView(S) {
       if (v(o.dfov)) c.fov = (c.fov || 45) + Number(o.dfov);
       if (v(o.roll)) c.roll = (c.roll || 0) + Number(o.roll);
       if (v(o.shake)) c.shake = Number(o.shake);
+      if (v(o.dof)) c.dof = Number(o.dof);   // profundidade de campo (0 = tudo nítido)
       return c;
     },
     actorsAt(f) {

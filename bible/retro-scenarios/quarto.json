@@ -1,0 +1,62 @@
+{
+ "id": "quarto",
+ "name": "Quarto bagunçado",
+ "description": "Quarto com roupas jogadas pelo chão, escrivaninha e notebook.",
+ "palette": {},
+ "source": "episodio:cidade-escondida-amazonia",
+ "env": {
+  "name": "Quarto bagunçado",
+  "description": "Quarto com roupas jogadas pelo chão, escrivaninha e notebook.",
+  "preset": "office",
+  "layout": {
+   "type": "interior",
+   "kind": "home"
+  },
+  "props": [
+   {
+    "type": "roupa-pilha",
+    "pos": [
+     -0.9,
+     0,
+     0.6
+    ],
+    "rot": 20
+   },
+   {
+    "type": "roupa-pilha",
+    "pos": [
+     0.8,
+     0,
+     1.1
+    ],
+    "rot": -40
+   },
+   {
+    "type": "roupa-pilha",
+    "pos": [
+     0.2,
+     0,
+     -0.6
+    ],
+    "rot": 80
+   },
+   {
+    "type": "roupa-pilha",
+    "pos": [
+     -1.6,
+     0,
+     -0.9
+    ],
+    "rot": 140
+   },
+   {
+    "type": "plant",
+    "pos": [
+     2.2,
+     0,
+     -2.2
+    ]
+   }
+  ]
+ }
+}

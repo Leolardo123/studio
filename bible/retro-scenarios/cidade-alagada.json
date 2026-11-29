@@ -1,0 +1,52 @@
+{
+ "id": "cidade-alagada",
+ "name": "Cidade litorânea alagada",
+ "description": "Cidade à beira-mar à noite com a maré gigante cobrindo as ruas.",
+ "palette": {
+  "fog": "#262a5a",
+  "light": "#a8b8ff"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "env": {
+  "name": "Cidade litorânea alagada",
+  "description": "Cidade à beira-mar à noite com a maré gigante cobrindo as ruas.",
+  "preset": "coast",
+  "time": "night",
+  "moon": false,
+  "weather": "rain",
+  "light": {
+   "amb": 0.95,
+   "sun": 0.8,
+   "dir": [
+    -3,
+    6,
+    4
+   ],
+   "col": "#a8b8ff"
+  },
+  "fog": [
+   "#262a5a",
+   30,
+   260
+  ],
+  "water": {
+   "y": 1.1
+  },
+  "terrain": {
+   "type": "plain",
+   "flat": 60
+  },
+  "layout": {
+   "type": "city",
+   "nx": 3,
+   "nz": 3,
+   "cars": 4,
+   "people": 0,
+   "trees": 2
+  },
+  "backdrop": [
+   "city",
+   "hills"
+  ]
+ }
+}

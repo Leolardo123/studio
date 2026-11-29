@@ -1,0 +1,123 @@
+{
+ "id": "cidade-mato-chuva",
+ "name": "Cidade tomada pelo mato, na chuva",
+ "description": "A cidade abandonada sob chuva, com um prédio de vidros quebrados no cruzamento.",
+ "palette": {},
+ "source": "episodio:ultima-pessoa-da-terra",
+ "env": {
+  "name": "Cidade tomada pelo mato, na chuva",
+  "description": "A cidade abandonada sob chuva, com um prédio de vidros quebrados no cruzamento.",
+  "preset": "city",
+  "time": "day",
+  "weather": "rain",
+  "layout": {
+   "type": "city",
+   "people": false,
+   "signals": false,
+   "lampColor": "#2a2c38"
+  },
+  "scatter": [
+   {
+    "type": "bush",
+    "n": 60,
+    "r0": 2,
+    "r1": 45
+   },
+   {
+    "type": "tree",
+    "n": 26,
+    "r0": 5,
+    "r1": 45,
+    "s": [
+     0.7,
+     1.3
+    ]
+   },
+   {
+    "type": "flower",
+    "n": 50,
+    "r0": 1,
+    "r1": 22,
+    "color": [
+     "#ffd93b",
+     "#ffffff",
+     "#ff8ab8"
+    ]
+   }
+  ],
+  "props": [
+   {
+    "type": "mato-asfalto",
+    "pos": [
+     0,
+     0,
+     5.6
+    ],
+    "rot": 0
+   },
+   {
+    "type": "mato-asfalto-b",
+    "pos": [
+     -1.4,
+     0,
+     1.5
+    ],
+    "rot": 37
+   },
+   {
+    "type": "mato-asfalto",
+    "pos": [
+     1.2,
+     0,
+     -4
+    ],
+    "rot": 74
+   },
+   {
+    "type": "mato-asfalto-b",
+    "pos": [
+     -0.8,
+     0,
+     -11
+    ],
+    "rot": 111
+   },
+   {
+    "type": "mato-asfalto-b",
+    "pos": [
+     1,
+     0,
+     11
+    ],
+    "rot": 148
+   },
+   {
+    "type": "mato-asfalto",
+    "pos": [
+     -1.5,
+     0,
+     -20
+    ],
+    "rot": 185
+   },
+   {
+    "type": "mato-asfalto-b",
+    "pos": [
+     1.3,
+     0,
+     -30
+    ],
+    "rot": 222
+   },
+   {
+    "type": "predio-quebrado",
+    "pos": [
+     9.4,
+     0,
+     0.75
+    ],
+    "rot": -90
+   }
+  ]
+ }
+}

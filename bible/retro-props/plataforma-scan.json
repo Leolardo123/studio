@@ -1,0 +1,66 @@
+{
+ "id": "plataforma-scan",
+ "name": "Plataforma (varredura LiDAR)",
+ "description": "Plataforma de terra vista no modelo de terreno do LiDAR, em verde fósforo.",
+ "palette": {
+  "0": "#1fae4a",
+  "1": "#1fae4a",
+  "2": "#1fae4a"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    4,
+    0.9,
+    2.4
+   ],
+   "pos": [
+    0,
+    0.45,
+    0
+   ],
+   "color": "#1fae4a",
+   "tile": [
+    2,
+    1
+   ],
+   "emissive": "#0a5a20"
+  },
+  {
+   "shape": "box",
+   "size": [
+    3.5,
+    0.14,
+    1.95
+   ],
+   "pos": [
+    0,
+    0.96,
+    0
+   ],
+   "color": "#1fae4a",
+   "tile": [
+    2,
+    1
+   ],
+   "emissive": "#0a5a20"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.9,
+    0.5,
+    0.6
+   ],
+   "pos": [
+    0,
+    0.2,
+    1.45
+   ],
+   "color": "#1fae4a",
+   "emissive": "#0a5a20"
+  }
+ ]
+}

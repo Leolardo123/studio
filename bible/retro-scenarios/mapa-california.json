@@ -1,0 +1,52 @@
+{
+ "id": "mapa-california",
+ "name": "Mapa da Califórnia",
+ "description": "Mapa real (Natural Earth) da Califórnia e vizinhos.",
+ "palette": {
+  "sky": "#05081a",
+  "horizon": "#0e1a3a",
+  "fog": "#0e1a3a",
+  "light": "#ffffff"
+ },
+ "source": "episodio:falha-de-san-andreas-v2",
+ "env": {
+  "name": "Mapa da Califórnia",
+  "description": "Mapa real (Natural Earth) da Califórnia e vizinhos.",
+  "preset": "space",
+  "terrain": null,
+  "backdrop": null,
+  "sun": false,
+  "scatter": [],
+  "sky": [
+   "#05081a",
+   "#0e1a3a"
+  ],
+  "fog": [
+   "#0e1a3a",
+   60,
+   200
+  ],
+  "light": {
+   "amb": 1.2,
+   "sun": 1,
+   "dir": [
+    2,
+    6,
+    3
+   ],
+   "col": "#ffffff"
+  },
+  "props": [
+   {
+    "type": "geomap",
+    "map": "california",
+    "pos": [
+     0,
+     0,
+     -1
+    ],
+    "w": 7.5
+   }
+  ]
+ }
+}

@@ -44,7 +44,7 @@ def main():
         bak = web / ".engine-backup" / datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
         changed = []
         for f in (KIT / "engine").iterdir():
-            if not f.is_file() or f.name in ("story.js", "bible.js"):   # story.js é do episódio; bible.js é gerado
+            if not f.is_file() or f.name in ("story.js", "bible.js", "maps.js"):   # story.js é do episódio; bible.js e maps.js (retro_map.py) são gerados
                 continue
             dst = web / f.name
             if dst.exists() and dst.read_bytes() != f.read_bytes():

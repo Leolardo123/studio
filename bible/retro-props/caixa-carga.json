@@ -1,0 +1,56 @@
+{
+ "id": "caixa-carga",
+ "name": "Caixa de carga",
+ "description": "Caixote metálico com etiqueta de preço.",
+ "palette": {
+  "0": "#c8a050",
+  "1": "#8a6a2e",
+  "2": "#ffffff"
+ },
+ "source": "episodio:lego-poeira-da-lua",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "pos": [
+    0,
+    0.5,
+    0
+   ],
+   "color": "#c8a050"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.02,
+    0.12,
+    1.02
+   ],
+   "pos": [
+    0,
+    0.85,
+    0
+   ],
+   "color": "#8a6a2e"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.3,
+    0.02
+   ],
+   "pos": [
+    0.1,
+    0.5,
+    0.52
+   ],
+   "color": "#ffffff",
+   "basic": true
+  }
+ ]
+}

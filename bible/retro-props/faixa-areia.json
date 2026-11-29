@@ -1,0 +1,75 @@
+{
+ "id": "faixa-areia",
+ "name": "Faixa de areia fofa",
+ "description": "Caixa de areia clara com montinhos.",
+ "palette": {
+  "0": "#f0d8a0",
+  "1": "#e8cc90",
+  "2": "#e8cc90",
+  "3": "#e8cc90"
+ },
+ "source": "episodio:robo-que-corre-sem-eletronica",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    5,
+    0.08,
+    2.2
+   ],
+   "pos": [
+    0,
+    0.04,
+    0
+   ],
+   "color": "#f0d8a0",
+   "tex": "sand",
+   "tile": [
+    6,
+    3
+   ]
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.4,
+    0.15,
+    7
+   ],
+   "pos": [
+    -1.4,
+    0.15,
+    0.5
+   ],
+   "color": "#e8cc90"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.4,
+    0.15,
+    7
+   ],
+   "pos": [
+    0.6,
+    0.15,
+    -0.6
+   ],
+   "color": "#e8cc90"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.4,
+    0.15,
+    7
+   ],
+   "pos": [
+    1.7,
+    0.15,
+    0.3
+   ],
+   "color": "#e8cc90"
+  }
+ ]
+}

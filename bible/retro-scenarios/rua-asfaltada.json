@@ -1,0 +1,13 @@
+{
+ "id": "rua-asfaltada",
+ "name": "Rua asfaltada",
+ "description": "Rua comercial de dia, asfalto novo, carros e prédios.",
+ "palette": {},
+ "source": "episodio:processo-do-asfalto",
+ "env": {
+  "name": "Rua asfaltada",
+  "description": "Rua comercial de dia, asfalto novo, carros e prédios.",
+  "preset": "city",
+  "time": "day"
+ }
+}

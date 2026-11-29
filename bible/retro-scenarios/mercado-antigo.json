@@ -1,0 +1,13 @@
+{
+ "id": "mercado-antigo",
+ "name": "Mercado antigo",
+ "description": "Cidade antiga de pedra ao entardecer, com mercado.",
+ "palette": {},
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "env": {
+  "name": "Mercado antigo",
+  "description": "Cidade antiga de pedra ao entardecer, com mercado.",
+  "preset": "oldtown",
+  "time": "dusk"
+ }
+}

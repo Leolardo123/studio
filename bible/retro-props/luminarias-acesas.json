@@ -1,0 +1,240 @@
+{
+ "id": "luminarias-acesas",
+ "name": "Luminárias acesas",
+ "description": "Fileiras de luminárias fluorescentes acesas no teto.",
+ "palette": {
+  "0": "#f4fbff",
+  "1": "#f4fbff",
+  "2": "#f4fbff",
+  "3": "#f4fbff",
+  "4": "#f4fbff"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    -6,
+    5.05,
+    -5.5
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    -6,
+    5.05,
+    0
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    -6,
+    5.05,
+    5.5
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    -3,
+    5.05,
+    -5.5
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    -3,
+    5.05,
+    0
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    -3,
+    5.05,
+    5.5
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    0,
+    5.05,
+    -5.5
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    0,
+    5.05,
+    0
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    0,
+    5.05,
+    5.5
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    3,
+    5.05,
+    -5.5
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    3,
+    5.05,
+    0
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    3,
+    5.05,
+    5.5
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    6,
+    5.05,
+    -5.5
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    6,
+    5.05,
+    0
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    4.2
+   ],
+   "pos": [
+    6,
+    5.05,
+    5.5
+   ],
+   "color": "#f4fbff",
+   "basic": true
+  }
+ ]
+}

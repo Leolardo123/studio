@@ -1,0 +1,29 @@
+{
+ "id": "heroi",
+ "name": "Herói atrasado",
+ "description": "Rapaz de jaqueta azul com faixa amarela, mochila e tênis vermelhos.",
+ "palette": {
+  "skin": "#e8b890",
+  "body": "#2a6ad8",
+  "legs": "#3a3f4a",
+  "hair": "#3a2414",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:atrasado-para-casa",
+ "def": {
+  "name": "Herói atrasado",
+  "description": "Rapaz de jaqueta azul com faixa amarela, mochila e tênis vermelhos.",
+  "skin": "#e8b890",
+  "outfit": "jacket",
+  "body": "#2a6ad8",
+  "accent": "#ffd93b",
+  "legs": "#3a3f4a",
+  "shoes": "#d8302a",
+  "hairStyle": "short",
+  "hair": "#3a2414",
+  "build": "average",
+  "accessories": [
+   "backpack"
+  ]
+ }
+}

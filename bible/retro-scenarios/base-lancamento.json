@@ -1,0 +1,13 @@
+{
+ "id": "base-lancamento",
+ "name": "Base de lançamento",
+ "description": "Litoral com plataforma de foguete ao entardecer.",
+ "palette": {},
+ "source": "episodio:missao-dart-asteroide",
+ "env": {
+  "name": "Base de lançamento",
+  "description": "Litoral com plataforma de foguete ao entardecer.",
+  "preset": "coast",
+  "time": "dusk"
+ }
+}

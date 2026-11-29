@@ -1,0 +1,10 @@
+{
+ "id": "fire",
+ "name": "Fogo",
+ "description": "Só o fogo em sprites 2D (use sobre prédios, carros, floresta). Opção fx: {size, rise, spread, n}.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "fire",
+ "options": {}
+}

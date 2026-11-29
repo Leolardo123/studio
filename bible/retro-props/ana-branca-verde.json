@@ -1,0 +1,42 @@
+{
+ "id": "ana-branca-verde",
+ "name": "Anã branca verde",
+ "description": "Anã branca de cor verde-amarelada, poluída por rochas.",
+ "palette": {
+  "0": "#8ad04a",
+  "1": "#d8f8a0"
+ },
+ "source": "episodio:estrela-verde-ana-branca",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    1,
+    20,
+    14
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#8ad04a",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.75,
+    16,
+    12
+   ],
+   "pos": [
+    0,
+    0,
+    0.3
+   ],
+   "color": "#d8f8a0",
+   "basic": true
+  }
+ ]
+}

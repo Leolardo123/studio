@@ -1,0 +1,13 @@
+{
+ "id": "litoral-california",
+ "name": "Litoral da Califórnia",
+ "description": "Costa com mar, barcos e colinas ao entardecer.",
+ "palette": {},
+ "source": "episodio:falha-de-san-andreas-v2",
+ "env": {
+  "name": "Litoral da Califórnia",
+  "description": "Costa com mar, barcos e colinas ao entardecer.",
+  "preset": "coast",
+  "time": "dusk"
+ }
+}

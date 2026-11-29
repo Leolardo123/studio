@@ -1,0 +1,29 @@
+{
+ "id": "aviador",
+ "name": "Herói aviador (1903)",
+ "description": "O herói de touca de couro, óculos e cachecol branco.",
+ "palette": {
+  "skin": "#e8b890",
+  "body": "#7a4a2a",
+  "legs": "#3a3f4a",
+  "hair": "#3a2414",
+  "accent": "#6a3a1a"
+ },
+ "source": "episodio:atrasado-para-casa",
+ "def": {
+  "name": "Herói aviador (1903)",
+  "description": "O herói de touca de couro, óculos e cachecol branco.",
+  "skin": "#e8b890",
+  "outfit": "jacket",
+  "body": "#7a4a2a",
+  "accent": "#6a3a1a",
+  "legs": "#3a3f4a",
+  "hat": "beanie",
+  "hair": "#3a2414",
+  "hairStyle": "short",
+  "build": "average",
+  "accessories": [
+   "glasses"
+  ]
+ }
+}

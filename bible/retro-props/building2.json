@@ -1,0 +1,10 @@
+{
+ "id": "building2",
+ "name": "Prédio (fachada)",
+ "description": "Prédio com fachada em pixel art, platibanda, caixa d'água e antena. Opções: w, d, h, style (modern, glass, brick, old, concrete, wood), shop.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "building2",
+ "options": {}
+}

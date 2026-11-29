@@ -1,0 +1,46 @@
+{
+ "id": "cidade-amanhecer",
+ "name": "Cidade vazia ao amanhecer",
+ "description": "Avenida sem ninguém ao amanhecer, névoa rosada, semáforos ainda trocando de cor.",
+ "palette": {
+  "fog": "#c8a8a8"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "env": {
+  "name": "Cidade vazia ao amanhecer",
+  "description": "Avenida sem ninguém ao amanhecer, névoa rosada, semáforos ainda trocando de cor.",
+  "preset": "city",
+  "time": "dawn",
+  "fog": [
+   "#c8a8a8",
+   20,
+   130
+  ],
+  "layout": {
+   "type": "city",
+   "people": false
+  },
+  "clouds": {
+   "n": 8
+  },
+  "fx": [
+   {
+    "type": "leaves",
+    "n": 10
+   },
+   {
+    "type": "dust",
+    "at": [
+     0,
+     0.4,
+     2
+    ],
+    "n": 10,
+    "size": 0.18,
+    "spread": 6,
+    "rise": 0.2,
+    "opacity": 0.4
+   }
+  ]
+ }
+}

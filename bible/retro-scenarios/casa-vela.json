@@ -1,0 +1,39 @@
+{
+ "id": "casa-vela",
+ "name": "Sala à luz de vela",
+ "description": "A mesma sala anos depois, de noite, só com a luz de uma vela.",
+ "palette": {
+  "light": "#ffb070"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "env": {
+  "name": "Sala à luz de vela",
+  "description": "A mesma sala anos depois, de noite, só com a luz de uma vela.",
+  "preset": "office",
+  "time": "night",
+  "layout": {
+   "type": "interior",
+   "kind": "home"
+  },
+  "light": {
+   "amb": 0.6,
+   "sun": 0.45,
+   "dir": [
+    4,
+    5,
+    2
+   ],
+   "col": "#ffb070"
+  },
+  "props": [
+   {
+    "type": "geladeira-podre",
+    "pos": [
+     -4.3,
+     0,
+     -5.3
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "id": "dimorphos",
+ "name": "Dimorphos",
+ "description": "Pequena lua-asteroide feita de pedras soltas.",
+ "palette": {
+  "0": "#8a8478",
+  "1": "#8a8680",
+  "2": "#6a6058",
+  "3": "#8a8680"
+ },
+ "source": "episodio:missao-dart-asteroide",
+ "parts": [
+  {
+   "shape": "ico",
+   "size": [
+    0.6,
+    1
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#8a8478"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.35,
+    1
+   ],
+   "pos": [
+    0.35,
+    0.2,
+    0.2
+   ],
+   "color": "#8a8680"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.3,
+    1
+   ],
+   "pos": [
+    -0.3,
+    -0.15,
+    0.25
+   ],
+   "color": "#6a6058"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.25,
+    1
+   ],
+   "pos": [
+    0.1,
+    0.4,
+    -0.2
+   ],
+   "color": "#8a8680"
+  }
+ ]
+}

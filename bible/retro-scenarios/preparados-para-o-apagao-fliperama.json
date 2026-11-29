@@ -1,0 +1,13 @@
+{
+ "id": "preparados-para-o-apagao-fliperama",
+ "name": "Fliperama sem sol",
+ "description": "Grade neon do fliperama, sem o sol atrás do personagem.",
+ "palette": {},
+ "source": "episodio:preparados-para-o-apagao",
+ "env": {
+  "name": "Fliperama sem sol",
+  "description": "Grade neon do fliperama, sem o sol atrás do personagem.",
+  "preset": "arcade",
+  "sun": false
+ }
+}

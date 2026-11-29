@@ -1,0 +1,57 @@
+{
+ "id": "era-dos-dinossauros",
+ "name": "Era dos dinossauros",
+ "description": "Planície com samambaias e vulcão ao fundo, ao entardecer.",
+ "palette": {},
+ "source": "episodio:missao-dart-asteroide",
+ "env": {
+  "name": "Era dos dinossauros",
+  "description": "Planície com samambaias e vulcão ao fundo, ao entardecer.",
+  "preset": "farm",
+  "layout": null,
+  "terrain": "hills",
+  "time": "dusk",
+  "backdrop": [
+   "forest",
+   "mountains"
+  ],
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 18,
+    "r0": 12,
+    "r1": 50
+   },
+   {
+    "type": "bush",
+    "n": 14,
+    "r0": 6,
+    "r1": 30
+   }
+  ],
+  "props": [
+   {
+    "type": "volcano",
+    "pos": [
+     20,
+     0,
+     -70
+    ],
+    "s": 1.6
+   }
+  ],
+  "fx": [
+   {
+    "type": "smoke",
+    "at": [
+     20,
+     13,
+     -70
+    ],
+    "n": 8,
+    "size": 1,
+    "rise": 6
+   }
+  ]
+ }
+}

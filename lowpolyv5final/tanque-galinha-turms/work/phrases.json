@@ -1,0 +1,212 @@
+{
+ "duration": 89.954,
+ "fps": 30,
+ "total": 2723,
+ "phrases": [
+  {
+   "text": "Já viu um tanque que balança o corpo inteiro,",
+   "f0": 0,
+   "f1": 81
+  },
+  {
+   "text": "mas o canhão fica parado no ar,",
+   "f0": 91,
+   "f1": 149
+  },
+  {
+   "text": "igual cabeça de galinha?",
+   "f0": 152,
+   "f1": 196
+  },
+  {
+   "text": "Esse é o famoso tanque galinha.",
+   "f0": 208,
+   "f1": 266
+  },
+  {
+   "text": "Por trás do truque está o TURMS,",
+   "f0": 275,
+   "f1": 363
+  },
+  {
+   "text": "um sistema de controle de tiro italiano,",
+   "f0": 368,
+   "f1": 451
+  },
+  {
+   "text": "da Galileo Avionica,",
+   "f0": 455,
+   "f1": 504
+  },
+  {
+   "text": "usado no tanque Ariete e no blindado Centauro.",
+   "f0": 508,
+   "f1": 609
+  },
+  {
+   "text": "Passo um:",
+   "f0": 614,
+   "f1": 636
+  },
+  {
+   "text": "os sensores.",
+   "f0": 644,
+   "f1": 675
+  },
+  {
+   "text": "Giroscópios medem cada balanço do casco,",
+   "f0": 681,
+   "f1": 756
+  },
+  {
+   "text": "para cima,",
+   "f0": 757,
+   "f1": 782
+  },
+  {
+   "text": "para baixo e para os lados.",
+   "f0": 787,
+   "f1": 846
+  },
+  {
+   "text": "Passo dois:",
+   "f0": 850,
+   "f1": 875
+  },
+  {
+   "text": "os motores.",
+   "f0": 878,
+   "f1": 906
+  },
+  {
+   "text": "A torre e o canhão giram ao contrário do balanço,",
+   "f0": 911,
+   "f1": 1018
+  },
+  {
+   "text": "na mesma hora.",
+   "f0": 1020,
+   "f1": 1052
+  },
+  {
+   "text": "O casco pula,",
+   "f0": 1059,
+   "f1": 1090
+  },
+  {
+   "text": "e o canhão continua no alvo.",
+   "f0": 1095,
+   "f1": 1150
+  },
+  {
+   "text": "A galinha faz isso de graça,",
+   "f0": 1157,
+   "f1": 1212
+  },
+  {
+   "text": "só com o pescoço.",
+   "f0": 1215,
+   "f1": 1253
+  },
+  {
+   "text": "O tanque precisou de engenheiros e de muita eletrônica.",
+   "f0": 1260,
+   "f1": 1364
+  },
+  {
+   "text": "Passo três:",
+   "f0": 1372,
+   "f1": 1401
+  },
+  {
+   "text": "as miras.",
+   "f0": 1406,
+   "f1": 1432
+  },
+  {
+   "text": "O comandante tem um periscópio panorâmico estabilizado,",
+   "f0": 1438,
+   "f1": 1545
+  },
+  {
+   "text": "e o atirador tem uma mira com câmera térmica e telêmetro a laser.",
+   "f0": 1549,
+   "f1": 1699
+  },
+  {
+   "text": "Passo quatro:",
+   "f0": 1708,
+   "f1": 1737
+  },
+  {
+   "text": "o computador balístico.",
+   "f0": 1748,
+   "f1": 1799
+  },
+  {
+   "text": "Ele considera vento,",
+   "f0": 1808,
+   "f1": 1849
+  },
+  {
+   "text": "temperatura,",
+   "f0": 1852,
+   "f1": 1881
+  },
+  {
+   "text": "a inclinação do tanque e até o desgaste do cano,",
+   "f0": 1884,
+   "f1": 1989
+  },
+  {
+   "text": "e corrige o tiro.",
+   "f0": 1992,
+   "f1": 2032
+  },
+  {
+   "text": "O resultado é atirar em movimento.",
+   "f0": 2041,
+   "f1": 2143
+  },
+  {
+   "text": "O comandante procura o próximo alvo enquanto o atirador acerta o atual.",
+   "f0": 2152,
+   "f1": 2289
+  },
+  {
+   "text": "Isso se chama caçador e matador.",
+   "f0": 2299,
+   "f1": 2369
+  },
+  {
+   "text": "Então,",
+   "f0": 2378,
+   "f1": 2404
+  },
+  {
+   "text": "da próxima vez que vir uma galinha,",
+   "f0": 2407,
+   "f1": 2465
+  },
+  {
+   "text": "lembre:",
+   "f0": 2466,
+   "f1": 2487
+  },
+  {
+   "text": "ela tem estabilizador de nível militar.",
+   "f0": 2496,
+   "f1": 2586
+  },
+  {
+   "text": "Gostou?",
+   "f0": 2593,
+   "f1": 2612
+  },
+  {
+   "text": "Nos siga para mais conteúdos como este.",
+   "f0": 2625,
+   "f1": 2698
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "pacote-agua",
+ "name": "Fardo de água",
+ "description": "Fardo de garrafas de água.",
+ "palette": {
+  "0": "#8ad0ff",
+  "1": "#8ad0ff",
+  "2": "#8ad0ff",
+  "3": "#8ad0ff",
+  "4": "#3a7ad8"
+ },
+ "source": "episodio:preparados-para-o-apagao",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.12,
+    0.12,
+    0.5,
+    8
+   ],
+   "pos": [
+    -0.13,
+    0.25,
+    -0.13
+   ],
+   "color": "#8ad0ff"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.12,
+    0.12,
+    0.5,
+    8
+   ],
+   "pos": [
+    0.13,
+    0.25,
+    -0.13
+   ],
+   "color": "#8ad0ff"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.12,
+    0.12,
+    0.5,
+    8
+   ],
+   "pos": [
+    -0.13,
+    0.25,
+    0.13
+   ],
+   "color": "#8ad0ff"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.12,
+    0.12,
+    0.5,
+    8
+   ],
+   "pos": [
+    0.13,
+    0.25,
+    0.13
+   ],
+   "color": "#8ad0ff"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.55,
+    0.2,
+    0.55
+   ],
+   "pos": [
+    0,
+    0.12,
+    0
+   ],
+   "color": "#3a7ad8"
+  }
+ ]
+}

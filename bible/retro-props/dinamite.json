@@ -1,0 +1,108 @@
+{
+ "id": "dinamite",
+ "name": "Dinamite",
+ "description": "Três bananas de dinamite vermelhas amarradas, com pavio.",
+ "palette": {
+  "0": "#d8302a",
+  "1": "#d8302a",
+  "2": "#d8302a",
+  "3": "#2a2a30",
+  "4": "#2a2a30"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.08,
+    0.08,
+    0.7,
+    8
+   ],
+   "pos": [
+    -0.16,
+    0.35,
+    0
+   ],
+   "color": "#d8302a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.08,
+    0.08,
+    0.7,
+    8
+   ],
+   "pos": [
+    0,
+    0.35,
+    0
+   ],
+   "color": "#d8302a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.08,
+    0.08,
+    0.7,
+    8
+   ],
+   "pos": [
+    0.16,
+    0.35,
+    0
+   ],
+   "color": "#d8302a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.08,
+    0.18
+   ],
+   "pos": [
+    0,
+    0.2,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.08,
+    0.18
+   ],
+   "pos": [
+    0,
+    0.5,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.015,
+    0.015,
+    0.35,
+    4
+   ],
+   "pos": [
+    0.05,
+    0.85,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    25
+   ],
+   "color": "#e8d8a0"
+  }
+ ]
+}

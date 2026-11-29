@@ -1,0 +1,195 @@
+{
+ "id": "tambor-secador",
+ "name": "Tambor secador",
+ "description": "Cilindro giratório inclinado com queimador e chaminé.",
+ "palette": {
+  "0": "#d8d2c0",
+  "1": "#3a3f4a",
+  "2": "#3a3f4a",
+  "3": "#3a3f4a",
+  "4": "#d94a3c"
+ },
+ "source": "episodio:processo-do-asfalto",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    1.1,
+    1.1,
+    7,
+    12
+   ],
+   "pos": [
+    0,
+    2.2,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    84
+   ],
+   "color": "#d8d2c0",
+   "tex": "metal"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    1.18,
+    1.18,
+    0.25,
+    12
+   ],
+   "pos": [
+    -2.4,
+    1.9600000000000002,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    84
+   ],
+   "color": "#3a3f4a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    1.18,
+    1.18,
+    0.25,
+    12
+   ],
+   "pos": [
+    0,
+    2.2,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    84
+   ],
+   "color": "#3a3f4a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    1.18,
+    1.18,
+    0.25,
+    12
+   ],
+   "pos": [
+    2.4,
+    2.4400000000000004,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    84
+   ],
+   "color": "#3a3f4a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.2,
+    1.6,
+    1.6
+   ],
+   "pos": [
+    -4,
+    1.8,
+    0
+   ],
+   "color": "#d94a3c"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.4,
+    0.6
+   ],
+   "pos": [
+    -3.5,
+    1.8,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.3,
+    1.8,
+    0.3
+   ],
+   "pos": [
+    -2.6,
+    0.9,
+    0.9
+   ],
+   "color": "#3a3f4a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.3,
+    1.8,
+    0.3
+   ],
+   "pos": [
+    2.6,
+    1.4,
+    0.9
+   ],
+   "color": "#3a3f4a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.3,
+    1.8,
+    0.3
+   ],
+   "pos": [
+    -2.6,
+    0.9,
+    -0.9
+   ],
+   "color": "#3a3f4a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.3,
+    1.8,
+    0.3
+   ],
+   "pos": [
+    2.6,
+    1.4,
+    -0.9
+   ],
+   "color": "#3a3f4a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.4,
+    0.4,
+    3,
+    8
+   ],
+   "pos": [
+    3.8,
+    4.2,
+    0
+   ],
+   "color": "#8a8f9c"
+  }
+ ]
+}

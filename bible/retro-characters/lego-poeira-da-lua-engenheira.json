@@ -1,0 +1,26 @@
+{
+ "id": "lego-poeira-da-lua-engenheira",
+ "name": "Engenheira",
+ "description": "Personagem do episódio lego-poeira-da-lua.",
+ "palette": {
+  "skin": "#c98a5a",
+  "body": "#e8e8f0",
+  "legs": "#30343c",
+  "hair": "#1a1410",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:lego-poeira-da-lua",
+ "def": {
+  "skin": "#c98a5a",
+  "outfit": "labcoat",
+  "body": "#e8e8f0",
+  "accent": "#ffd93b",
+  "legs": "#30343c",
+  "hairStyle": "pony",
+  "hair": "#1a1410",
+  "build": "slim",
+  "accessories": [
+   "glasses"
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "estrela-neutrons",
+ "name": "Estrela de nêutrons",
+ "description": "Esfera azul-branca brilhante.",
+ "palette": {
+  "0": "#bfe8ff"
+ },
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    1,
+    12,
+    10
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#bfe8ff",
+   "basic": true
+  }
+ ]
+}

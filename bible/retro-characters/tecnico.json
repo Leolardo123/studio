@@ -1,0 +1,26 @@
+{
+ "id": "tecnico",
+ "name": "Tecnico",
+ "description": "Personagem low poly do episódio preparados-para-o-apagao: chapéu/cabelo hardhat, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#f0c8a0",
+  "body": "#f08a2a",
+  "legs": "#2f3f6a",
+  "hair": "#5a3418",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:preparados-para-o-apagao",
+ "def": {
+  "skin": "#f0c8a0",
+  "outfit": "overalls",
+  "body": "#f08a2a",
+  "accent": "#ffd93b",
+  "legs": "#2f3f6a",
+  "hat": "hardhat",
+  "hairStyle": "short",
+  "hair": "#5a3418",
+  "accessories": [
+   "gloves"
+  ]
+ }
+}

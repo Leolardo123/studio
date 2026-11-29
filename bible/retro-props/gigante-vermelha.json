@@ -1,0 +1,42 @@
+{
+ "id": "gigante-vermelha",
+ "name": "Gigante vermelha",
+ "description": "Estrela inchada vermelho-alaranjada.",
+ "palette": {
+  "0": "#d83a1a",
+  "1": "#ff8a3a"
+ },
+ "source": "episodio:estrela-verde-ana-branca",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    1,
+    20,
+    14
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#d83a1a",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.75,
+    16,
+    12
+   ],
+   "pos": [
+    0,
+    0,
+    0.3
+   ],
+   "color": "#ff8a3a",
+   "basic": true
+  }
+ ]
+}

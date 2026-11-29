@@ -1,0 +1,28 @@
+{
+ "id": "lobo",
+ "name": "Lobo",
+ "description": "Personagem low poly do episódio lua-trocada-sistema-solar: chapéu/cabelo hair, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#7a5a3a",
+  "body": "#4a5a7a",
+  "legs": "#3a2a1a",
+  "hair": "#5a3a1a",
+  "accent": "#c8a060"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "def": {
+  "skin": "#7a5a3a",
+  "outfit": "jacket",
+  "body": "#4a5a7a",
+  "accent": "#c8a060",
+  "legs": "#3a2a1a",
+  "shoes": "#2a1a10",
+  "hairStyle": "afro",
+  "hair": "#5a3a1a",
+  "build": "strong",
+  "accessories": [
+   "beard",
+   "scarf"
+  ]
+ }
+}

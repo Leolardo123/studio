@@ -1,0 +1,62 @@
+{
+ "id": "calcada-scan",
+ "name": "Calçada (varredura LiDAR)",
+ "description": "Estrada elevada reta no modelo de terreno do LiDAR.",
+ "palette": {
+  "0": "#1fae4a",
+  "1": "#1fae4a",
+  "2": "#1fae4a"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    3,
+    0.45,
+    60
+   ],
+   "pos": [
+    0,
+    0.22,
+    -30
+   ],
+   "color": "#1fae4a",
+   "tile": [
+    1,
+    20
+   ],
+   "emissive": "#0a5a20"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.9,
+    0.06,
+    60
+   ],
+   "pos": [
+    -2.1,
+    0.03,
+    -30
+   ],
+   "color": "#1fae4a",
+   "emissive": "#0a5a20"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.9,
+    0.06,
+    60
+   ],
+   "pos": [
+    2.1,
+    0.03,
+    -30
+   ],
+   "color": "#1fae4a",
+   "emissive": "#0a5a20"
+  }
+ ]
+}

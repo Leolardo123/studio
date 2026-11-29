@@ -1,0 +1,78 @@
+{
+ "id": "cofre-apollo",
+ "name": "Cofre de amostras Apollo",
+ "description": "Cofre de metal com porta redonda aberta e um frasquinho de poeira lunar.",
+ "palette": {
+  "0": "#6a7080",
+  "1": "#3a3e4a",
+  "2": "#cfe8ff",
+  "3": "#8a8a92"
+ },
+ "source": "episodio:lego-poeira-da-lua",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    1.4,
+    1.4,
+    1.2
+   ],
+   "pos": [
+    0,
+    0.7,
+    0
+   ],
+   "color": "#6a7080"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.5,
+    0.5,
+    0.08,
+    18
+   ],
+   "pos": [
+    0,
+    0.75,
+    0.62
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#3a3e4a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.14,
+    0.14,
+    0.3,
+    10
+   ],
+   "pos": [
+    0,
+    1.55,
+    0.2
+   ],
+   "color": "#cfe8ff"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.12,
+    0.12,
+    0.08,
+    10
+   ],
+   "pos": [
+    0,
+    1.46,
+    0.2
+   ],
+   "color": "#8a8a92"
+  }
+ ]
+}

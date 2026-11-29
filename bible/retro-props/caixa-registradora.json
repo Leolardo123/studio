@@ -1,0 +1,112 @@
+{
+ "id": "caixa-registradora",
+ "name": "Caixa de supermercado",
+ "description": "Balcão de caixa com esteira preta, registradora e tela verde.",
+ "palette": {
+  "0": "#c8ccd4",
+  "1": "#1c1c20",
+  "2": "#30343c",
+  "3": "#3aff7a",
+  "4": "#30343c"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.8,
+    0.85,
+    2.4
+   ],
+   "pos": [
+    0,
+    0.43,
+    0
+   ],
+   "color": "#c8ccd4",
+   "tex": "metal",
+   "tile": [
+    1,
+    2
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.04,
+    1.6
+   ],
+   "pos": [
+    0,
+    0.88,
+    0.3
+   ],
+   "color": "#1c1c20"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.4,
+    0.25,
+    0.35
+   ],
+   "pos": [
+    -0.1,
+    1,
+    -0.8
+   ],
+   "color": "#30343c"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.3,
+    0.2,
+    0.03
+   ],
+   "pos": [
+    -0.1,
+    1.28,
+    -0.66
+   ],
+   "rot": [
+    -15,
+    0,
+    0
+   ],
+   "color": "#3aff7a",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.04,
+    0.04,
+    1.4,
+    6
+   ],
+   "pos": [
+    0.35,
+    1.5,
+    -1.1
+   ],
+   "color": "#30343c"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.35,
+    0.3,
+    0.05
+   ],
+   "pos": [
+    0.35,
+    2.3,
+    -1.1
+   ],
+   "color": "#d8362a",
+   "basic": true
+  }
+ ]
+}

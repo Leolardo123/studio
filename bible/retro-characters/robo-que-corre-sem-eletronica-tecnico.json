@@ -1,0 +1,28 @@
+{
+ "id": "robo-que-corre-sem-eletronica-tecnico",
+ "name": "Tecnico",
+ "description": "Personagem do episódio robo-que-corre-sem-eletronica.",
+ "palette": {
+  "skin": "#e0b090",
+  "body": "#f08a2a",
+  "legs": "#3a3f4a",
+  "hair": "#6a3a1a",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:robo-que-corre-sem-eletronica",
+ "def": {
+  "skin": "#e0b090",
+  "outfit": "vest",
+  "body": "#f08a2a",
+  "accent": "#ffd93b",
+  "legs": "#3a3f4a",
+  "hat": "cap",
+  "hairStyle": "short",
+  "hair": "#6a3a1a",
+  "build": "strong",
+  "accessories": [
+   "gloves",
+   "headphones"
+  ]
+ }
+}

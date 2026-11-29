@@ -1,0 +1,28 @@
+{
+ "id": "operario",
+ "name": "Operario",
+ "description": "Personagem low poly do episódio processo-do-asfalto: chapéu/cabelo hardhat, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#c98a5a",
+  "body": "#f08a2a",
+  "legs": "#2f3f6a",
+  "hair": "#2a1810",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:processo-do-asfalto",
+ "def": {
+  "skin": "#c98a5a",
+  "outfit": "overalls",
+  "body": "#f08a2a",
+  "accent": "#ffd93b",
+  "legs": "#2f3f6a",
+  "hat": "hardhat",
+  "hairStyle": "short",
+  "hair": "#2a1810",
+  "build": "strong",
+  "accessories": [
+   "gloves",
+   "boots"
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "mercador",
+ "name": "Mercador",
+ "description": "Personagem low poly do episódio por-que-o-ouro-vale-tanto: chapéu/cabelo headband, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#d9a074",
+  "body": "#8a2a5a",
+  "legs": "#4a2a1a",
+  "hair": "#2a1810",
+  "accent": "#f2c230"
+ },
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "def": {
+  "skin": "#d9a074",
+  "outfit": "robe",
+  "body": "#8a2a5a",
+  "accent": "#f2c230",
+  "legs": "#4a2a1a",
+  "hairStyle": "short",
+  "hair": "#2a1810",
+  "hat": "headband",
+  "accessories": [
+   "beard",
+   "bag"
+  ]
+ }
+}

@@ -12,7 +12,9 @@ const P = (...a) => path.join(ROOT, ...a);
 export const loadEpisode = (slug) => rj(P("episodes", slug, "episode.json"));
 export const engineOf = (ep) => ep?.engine || "lowpoly";
 /** Pasta do projeto de motores próprios: retro/<slug> (skill retro-crt-short) ou cartoon/<slug>. */
-export const projDir = (slug) => (loadEpisode(slug)?.engine === "retro" ? "retro" : "cartoon");
+/** Motores próprios (<engine>/kit, ex.: ps2, animacao-melhoria-continua) usam a pasta do próprio motor, com o mesmo contrato de story.js do cartoon. */
+const customEngine = (e) => !!e && !["cartoon", "retro", "lowpoly", "explainer", "imported"].includes(e) && fs.existsSync(P(e, "kit"));
+export const projDir = (slug) => { const e = loadEpisode(slug)?.engine; return e === "retro" ? "retro" : customEngine(e) ? e : "cartoon"; };
 
 /** Palavras (s) do episódio: words.json do episódio ou work/words.json do cartoon. */
 function wordsOf(slug) {
@@ -36,7 +38,7 @@ export async function buildScenes(slug) {
   if (!ep) return { engine: "", fps: 30, total: 0, scenes: [], errors: [`episodes/${slug}/episode.json não existe`] };
   const engine = engineOf(ep), words = wordsOf(slug), errors = [], warnings = [];
   let fps = 30, total = 0, raw = [];
-  if (engine === "cartoon" || engine === "retro") {
+  if (engine === "cartoon" || engine === "retro" || customEngine(engine)) {
     const st = await storyOf(slug);
     if (st.error) errors.push(st.error);
     else {

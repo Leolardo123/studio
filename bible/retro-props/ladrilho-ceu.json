@@ -1,0 +1,135 @@
+{
+ "id": "ladrilho-ceu",
+ "name": "Ladrilho do céu",
+ "description": "Quadrado de céu fotografado com estrelinhas.",
+ "palette": {
+  "0": "#1a2050",
+  "1": "#ffffff",
+  "2": "#ffffff",
+  "3": "#ffffff",
+  "4": "#ffffff"
+ },
+ "source": "episodio:euclid-bilhao-de-objetos",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    0.04
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#1a2050",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.07,
+    0.07,
+    0.02
+   ],
+   "pos": [
+    -0.3,
+    0.2,
+    0.04
+   ],
+   "color": "#ffffff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.07,
+    0.07,
+    0.02
+   ],
+   "pos": [
+    0.25,
+    -0.25,
+    0.04
+   ],
+   "color": "#ffffff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.07,
+    0.07,
+    0.02
+   ],
+   "pos": [
+    0.1,
+    0.3,
+    0.04
+   ],
+   "color": "#ffffff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.07,
+    0.07,
+    0.02
+   ],
+   "pos": [
+    -0.2,
+    -0.3,
+    0.04
+   ],
+   "color": "#ffffff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.07,
+    0.07,
+    0.02
+   ],
+   "pos": [
+    0.35,
+    0.1,
+    0.04
+   ],
+   "color": "#ffffff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    1,
+    0.04,
+    0.05
+   ],
+   "pos": [
+    0,
+    0.5,
+    0
+   ],
+   "color": "#3ff0ff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.04,
+    1,
+    0.05
+   ],
+   "pos": [
+    0.5,
+    0,
+    0
+   ],
+   "color": "#3ff0ff",
+   "basic": true
+  }
+ ]
+}

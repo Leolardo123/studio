@@ -1,0 +1,42 @@
+{
+ "id": "estrela-sol",
+ "name": "Estrela tipo Sol",
+ "description": "Estrela amarela brilhante.",
+ "palette": {
+  "0": "#ffc040",
+  "1": "#fff0a0"
+ },
+ "source": "episodio:estrela-verde-ana-branca",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    1,
+    20,
+    14
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#ffc040",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.75,
+    16,
+    12
+   ],
+   "pos": [
+    0,
+    0,
+    0.3
+   ],
+   "color": "#fff0a0",
+   "basic": true
+  }
+ ]
+}

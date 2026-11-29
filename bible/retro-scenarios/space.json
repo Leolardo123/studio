@@ -1,0 +1,11 @@
+{
+ "id": "space",
+ "name": "Superfície lunar",
+ "description": "Solo de basalto com crateras suaves sob céu estrelado.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "space"
+ }
+}

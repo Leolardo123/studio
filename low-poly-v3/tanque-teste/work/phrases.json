@@ -1,0 +1,52 @@
+{
+ "duration": 16.161,
+ "fps": 30,
+ "total": 509,
+ "phrases": [
+  {
+   "text": "Já pensou em ir de tanque até a padaria?",
+   "f0": 0,
+   "f1": 78
+  },
+  {
+   "text": "Não faça isso em casa.",
+   "f0": 83,
+   "f1": 122
+  },
+  {
+   "text": "Ele anda devagar,",
+   "f0": 126,
+   "f1": 157
+  },
+  {
+   "text": "bebe combustível como um navio,",
+   "f0": 158,
+   "f1": 211
+  },
+  {
+   "text": "e cada buraco vira uma cratera.",
+   "f0": 213,
+   "f1": 275
+  },
+  {
+   "text": "E se alguém fechar você no trânsito…",
+   "f0": 281,
+   "f1": 347
+  },
+  {
+   "text": "bom,",
+   "f0": 355,
+   "f1": 369
+  },
+  {
+   "text": "a padaria não existe mais.",
+   "f0": 380,
+   "f1": 431
+  },
+  {
+   "text": "Não faça isso em casa.",
+   "f0": 437,
+   "f1": 484
+  }
+ ]
+}

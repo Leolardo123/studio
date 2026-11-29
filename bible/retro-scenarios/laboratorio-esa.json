@@ -1,0 +1,12 @@
+{
+ "id": "laboratorio-esa",
+ "name": "Laboratório da ESA",
+ "description": "Laboratório claro com bancadas e telas.",
+ "palette": {},
+ "source": "episodio:lego-poeira-da-lua",
+ "env": {
+  "name": "Laboratório da ESA",
+  "description": "Laboratório claro com bancadas e telas.",
+  "preset": "lab"
+ }
+}

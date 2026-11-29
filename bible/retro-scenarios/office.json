@@ -1,0 +1,11 @@
+{
+ "id": "office",
+ "name": "Escritório",
+ "description": "Sala com piso de tábuas, mesa, notebook, estantes e planta.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "office"
+ }
+}

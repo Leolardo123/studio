@@ -1,0 +1,66 @@
+{
+ "id": "dente-ouro",
+ "name": "Dente de ouro",
+ "description": "Dente grande dourado.",
+ "palette": {
+  "0": "#f2c230",
+  "1": "#f2c230",
+  "2": "#f2c230"
+ },
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.45,
+    0.4
+   ],
+   "pos": [
+    0,
+    0.6,
+    0
+   ],
+   "color": "#f2c230",
+   "emissive": "#7a5a00"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.14,
+    0.4,
+    5
+   ],
+   "pos": [
+    -0.12,
+    0.2,
+    0
+   ],
+   "rot": [
+    180,
+    0,
+    0
+   ],
+   "color": "#f2c230"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.14,
+    0.4,
+    5
+   ],
+   "pos": [
+    0.12,
+    0.2,
+    0
+   ],
+   "rot": [
+    180,
+    0,
+    0
+   ],
+   "color": "#f2c230"
+  }
+ ]
+}

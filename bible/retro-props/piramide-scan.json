@@ -1,0 +1,71 @@
+{
+ "id": "piramide-scan",
+ "name": "Pirâmide (varredura LiDAR)",
+ "description": "Pirâmide cônica de terra no modelo de terreno do LiDAR, verde fósforo.",
+ "palette": {
+  "0": "#1fae4a",
+  "1": "#1fae4a",
+  "2": "#1fae4a"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    20,
+    1.8,
+    20
+   ],
+   "pos": [
+    0,
+    0.9,
+    0
+   ],
+   "color": "#1fae4a",
+   "tile": [
+    6,
+    1
+   ],
+   "emissive": "#0a5a20"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    8,
+    20,
+    10
+   ],
+   "pos": [
+    0,
+    11.8,
+    0
+   ],
+   "color": "#1fae4a",
+   "tile": [
+    4,
+    4
+   ],
+   "emissive": "#0a5a20"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.2,
+    0.2,
+    9
+   ],
+   "pos": [
+    0,
+    0.3,
+    13.5
+   ],
+   "rot": [
+    -10,
+    0,
+    0
+   ],
+   "color": "#1fae4a",
+   "emissive": "#0a5a20"
+  }
+ ]
+}

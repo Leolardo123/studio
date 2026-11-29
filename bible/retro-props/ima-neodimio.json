@@ -1,0 +1,75 @@
+{
+ "id": "ima-neodimio",
+ "name": "Ímã de neodímio",
+ "description": "Disco de ímã NdFeB niquelado, com polo norte vermelho e sul azul marcados no topo.",
+ "palette": {
+  "0": "#d0d4dc",
+  "1": "#e84a3a",
+  "2": "#3a7ae8",
+  "3": "#f0f0f4"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.5,
+    0.5,
+    0.26,
+    16
+   ],
+   "pos": [
+    0,
+    0.13,
+    0
+   ],
+   "color": "#d0d4dc"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.48,
+    0.02,
+    0.66
+   ],
+   "pos": [
+    -0.25,
+    0.27,
+    0
+   ],
+   "color": "#e84a3a",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.48,
+    0.02,
+    0.66
+   ],
+   "pos": [
+    0.25,
+    0.27,
+    0
+   ],
+   "color": "#3a7ae8",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.14,
+    0.14,
+    0.03,
+    10
+   ],
+   "pos": [
+    0,
+    0.28,
+    0
+   ],
+   "color": "#f0f0f4",
+   "basic": true
+  }
+ ]
+}

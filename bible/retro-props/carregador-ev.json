@@ -1,0 +1,78 @@
+{
+ "id": "carregador-ev",
+ "name": "Carregador de carro elétrico",
+ "description": "Totem de recarga com tela verde de raio, cabo espiral e plugue.",
+ "palette": {
+  "0": "#e8ecf0",
+  "1": "#3aff7a",
+  "2": "#0a3a1a",
+  "3": "#1a1a20"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    1.5,
+    0.35
+   ],
+   "pos": [
+    0,
+    0.75,
+    0
+   ],
+   "color": "#e8ecf0"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.36,
+    0.36,
+    0.02
+   ],
+   "pos": [
+    0,
+    1.15,
+    0.18
+   ],
+   "color": "#3aff7a",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.12,
+    0.2,
+    0.03
+   ],
+   "pos": [
+    0,
+    1.15,
+    0.2
+   ],
+   "color": "#0a3a1a",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.05,
+    0.05,
+    1.2,
+    6
+   ],
+   "pos": [
+    0.5,
+    0.7,
+    0.2
+   ],
+   "rot": [
+    0,
+    0,
+    70
+   ],
+   "color": "#1a1a20"
+  }
+ ]
+}

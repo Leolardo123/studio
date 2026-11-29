@@ -1,0 +1,25 @@
+{
+ "id": "agricultor",
+ "name": "Agricultor",
+ "description": "Personagem low poly do episódio cidade-escondida-amazonia: chapéu/cabelo headband, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#7a4a2c",
+  "body": "#c8b080",
+  "legs": "#9a7a4a",
+  "hair": "#100a08",
+  "accent": "#8a3a2a"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "def": {
+  "skin": "#7a4a2c",
+  "outfit": "tank",
+  "body": "#c8b080",
+  "accent": "#8a3a2a",
+  "legs": "#9a7a4a",
+  "build": "strong",
+  "hairStyle": "short",
+  "hair": "#100a08",
+  "hat": "headband",
+  "accessories": []
+ }
+}

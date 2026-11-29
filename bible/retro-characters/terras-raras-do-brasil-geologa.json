@@ -1,0 +1,27 @@
+{
+ "id": "terras-raras-do-brasil-geologa",
+ "name": "Geologa",
+ "description": "Personagem do episódio terras-raras-do-brasil.",
+ "palette": {
+  "skin": "#c98a5a",
+  "body": "#e8a82a",
+  "legs": "#4a5a30",
+  "hair": "#2a1a12",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "def": {
+  "skin": "#c98a5a",
+  "outfit": "vest",
+  "body": "#e8a82a",
+  "legs": "#4a5a30",
+  "hat": "hardhat",
+  "accent": "#ffd93b",
+  "hairStyle": "pony",
+  "hair": "#2a1a12",
+  "accessories": [
+   "boots",
+   "glasses"
+  ]
+ }
+}

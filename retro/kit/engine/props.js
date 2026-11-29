@@ -3,9 +3,14 @@ import * as THREE from './lib/three.module.js';
 import { tex, PAL } from './pixeltex.js';
 import { makeTornado, makeHurricane, makeDustDevil } from './vortex.js';
 import { PROP_INFO } from './catalog.js';
+import { makeTerrain, makeWater, makeBackdrop, makeSun, makeClouds, applyTimeWeather, mergeStatic } from './world.js';
+import { installPlaces } from './places.js';
+import { makeGeomap } from './geomap.js';
 
-const lam = (color, extra = {}) => new THREE.MeshLambertMaterial({ color, flatShading: true, ...extra });
-const texm = (name, tile, opts = {}, extra = {}) => new THREE.MeshLambertMaterial({ map: tex(name, { tile, ...opts }), flatShading: true, ...extra });
+// materiais compartilhados (mesma cor/textura = mesmo material): permite fundir as malhas estáticas do cenário por material (world.js mergeStatic)
+const MATS = new Map();
+const lam = (color, extra = {}) => { const k = 'L' + color + JSON.stringify(extra); let m = MATS.get(k); if (!m) MATS.set(k, (m = new THREE.MeshLambertMaterial({ color, flatShading: true, ...extra }))); return m; };
+const texm = (name, tile, opts = {}, extra = {}) => { const k = 'T' + name + tile + JSON.stringify(opts) + JSON.stringify(extra); let m = MATS.get(k); if (!m) MATS.set(k, (m = new THREE.MeshLambertMaterial({ map: tex(name, { tile, ...opts }), flatShading: true, ...extra }))); return m; };
 const mesh = (geo, mat, x = 0, y = 0, z = 0, p) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); if (p) p.add(m); return m; };
 const rngOf = (seed) => { let s = seed >>> 0; return () => { s = (s + 0x6d2b79f5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
 
@@ -79,8 +84,46 @@ export function registerBible(B) {
 }
 export { PROP_INFO };
 
-/** Environment presets. ground: {tex, tile, size}; sky: [top, horizon]; fog: [color, near, far]; light: {amb, sun, dir, col}. */
+/** Environment presets. ground: {tex, tile, size}; sky: [top, horizon]; fog: [color, near, far]; light: {amb, sun, dir, col}.
+ *  Todos já vêm "vastos": relevo (terrain), horizonte em camadas (backdrop), sol/lua e nuvens. Um env do story.js herda o preset e sobrescreve o que quiser. */
+const ASPH = { tex: 'asphalt', tile: 70, size: 300, size_px: 32 };
 export const ENV_PRESETS = {
+  meadow: { sky: ['#4aa8ff', '#bfe8ff'], fog: ['#bfe8ff', 26, 120], ground: { tex: 'grass', tile: 40, size: 160 }, light: { amb: 1.15, sun: 1.6, dir: [3, 6, 4], col: '#fff3d0' }, terrain: 'hills', backdrop: ['hills', 'mountains'], sun: true, clouds: true,
+    scatter: [{ type: 'tree', n: 46, r0: 6, r1: 70 }, { type: 'bush', n: 30, r0: 3, r1: 40 }, { type: 'rock', n: 12, r0: 4, r1: 45 }, { type: 'flower', n: 60, r0: 2, r1: 22, color: ['#ff5a8a', '#ffd93b', '#fff'] }] },
+  desert: { sky: ['#ff9a4a', '#ffe0a0'], fog: ['#ffe0a0', 24, 110], ground: { tex: 'sand', tile: 40, size: 160 }, light: { amb: 1.2, sun: 1.7, dir: [-4, 6, 3], col: '#ffd9a0' }, terrain: 'dunes', backdrop: ['dunes', 'mesas'], sun: { az: -35, el: 38, color: '#fff0c0', size: 56 },
+    scatter: [{ type: 'cactus', n: 30, r0: 4, r1: 50 }, { type: 'rock', n: 24, r0: 4, r1: 55, color: '#e8a860' }] },
+  snow: { sky: ['#6a88c8', '#dfe9fb'], fog: ['#dfe9fb', 20, 100], ground: { tex: 'snow', tile: 40, size: 160 }, light: { amb: 1.3, sun: 1.2, dir: [2, 5, 4], col: '#e8f0ff' }, terrain: 'hills', backdrop: ['mountains', 'mountains'], clouds: { n: 10 },
+    scatter: [{ type: 'snowpine', n: 70, r0: 5, r1: 70 }, { type: 'rock', n: 12, r0: 5, r1: 45, color: '#d0d8f0' }] },
+  cave: { sky: ['#0a0614', '#1a0f2a'], fog: ['#120a1e', 6, 34], ground: { tex: 'stone', tile: 30, size: 120 }, light: { amb: 1.0, sun: 0.85, dir: [1, 5, 2], col: '#9a8aff' }, terrain: { type: 'canyon', corridor: 9, amp: 16, mats: [[1, 'rock']], steep: 'rock' },
+    scatter: [{ type: 'stalagmite', n: 40, r0: 4, r1: 30 }, { type: 'crystal', n: 18, r0: 3, r1: 24, color: ['#6af0ff', '#ff6ae0', '#8aff6a'] }, { type: 'rock', n: 16, r0: 3, r1: 26 }] },
+  night: { time: 'night', sky: ['#05051a', '#2a1a5a'], fog: ['#1a1040', 20, 95], ground: ASPH, light: { amb: 0.8, sun: 0.7, dir: [-2, 5, 3], col: '#9ab0ff' }, stars: 0.8, moon: { az: -30, el: 42 }, night: true, layout: 'city', backdrop: ['city'], scatter: [] },
+  arcade: { stars: 0.6, sky: ['#12002a', '#5a0a6a'], fog: ['#3a0a5a', 18, 90], ground: { tex: 'neon', tile: 60, size: 200, size_px: 32 }, light: { amb: 1.0, sun: 1.0, dir: [2, 5, 3], col: '#ffb0ff' }, backdrop: ['neon'], sun: { az: 0, el: 9, color: '#ff5fa8', size: 90 },
+    scatter: [{ type: 'crystal', n: 16, r0: 5, r1: 30, color: ['#3ff0ff', '#ff3fa0', '#ffd93b'] }, { type: 'coin', n: 14, r0: 3, r1: 20 }, { type: 'pillar', n: 10, r0: 8, r1: 34 }] },
+  // ---- lugares prontos (cenários vastos) ----
+  city: { sky: ['#4aa8ff', '#cfe8ff'], fog: ['#cfe8ff', 30, 130], ground: ASPH, light: { amb: 1.15, sun: 1.5, dir: [4, 6, 3], col: '#fff3d8' }, layout: 'city', backdrop: ['city', 'hills'], clouds: true, sun: { az: 25, el: 55 }, scatter: [] },
+  oldtown: { sky: ['#8ab4e0', '#e8dcc0'], fog: ['#e8dcc0', 26, 110], ground: { tex: 'cobble', tile: 60, size: 300, size_px: 32 }, light: { amb: 1.1, sun: 1.4, dir: [3, 5, 4], col: '#ffe8c0' }, layout: { type: 'city', era: 'old', h: [2.2, 7], nx: 2 }, backdrop: ['town', 'hills'], clouds: true, scatter: [] },
+  village: { sky: ['#4aa8ff', '#bfe8ff'], fog: ['#bfe8ff', 26, 120], ground: { tex: 'grass', tile: 40, size: 160 }, light: { amb: 1.15, sun: 1.6, dir: [3, 6, 4], col: '#fff3d0' }, terrain: 'hills', layout: 'village', backdrop: ['forest', 'mountains'], clouds: true, sun: true,
+    scatter: [{ type: 'tree', n: 40, r0: 14, r1: 70 }, { type: 'bush', n: 20, r0: 8, r1: 40 }, { type: 'flower', n: 40, r0: 3, r1: 20, color: ['#ff5a8a', '#ffd93b', '#fff'] }] },
+  farm: { sky: ['#4aa8ff', '#bfe8ff'], fog: ['#bfe8ff', 30, 140], ground: { tex: 'grass', tile: 40, size: 160 }, light: { amb: 1.15, sun: 1.6, dir: [3, 6, 4], col: '#fff3d0' }, terrain: 'plain', layout: ['farm', { type: 'road', x: 15, cars: 2 }], backdrop: ['hills', 'forest'], clouds: true, sun: true, scatter: [{ type: 'tree', n: 30, r0: 22, r1: 80 }] },
+  forest: { sky: ['#5a9ae0', '#c8e8d0'], fog: ['#c8e8d0', 12, 60], ground: { tex: 'grass', tile: 40, size: 160 }, light: { amb: 0.95, sun: 1.3, dir: [2, 6, 3], col: '#e8ffd8' }, terrain: 'hills', layout: 'forest', backdrop: ['forest', 'mountains'], scatter: [{ type: 'mushroom', n: 24, r0: 3, r1: 16 }, { type: 'rock', n: 14, r0: 4, r1: 30 }], fx: [{ type: 'leaves', n: 10 }] },
+  coast: { sky: ['#3f9af0', '#c8ecff'], fog: ['#c8ecff', 30, 150], ground: { tex: 'grass', tile: 40, size: 160 }, light: { amb: 1.2, sun: 1.6, dir: [3, 6, 2], col: '#fff6e0' }, terrain: 'coast', backdrop: ['hills'], clouds: true, sun: { az: 15, el: 30 },
+    scatter: [{ type: 'tree', n: 24, r0: 14, r1: 60 }, { type: 'rock', n: 16, r0: 6, r1: 30 }, { type: 'boat', n: 4, r0: 22, r1: 40, water: true, s: [1, 1.4] }] },
+  harbor: { sky: ['#3f9af0', '#c8ecff'], fog: ['#c8ecff', 30, 150], ground: { tex: 'pave', tile: 60, size: 200, size_px: 32 }, light: { amb: 1.2, sun: 1.6, dir: [3, 6, 2], col: '#fff6e0' }, terrain: 'coast', layout: 'harbor', backdrop: ['town', 'hills'], clouds: true, sun: { az: 15, el: 30 }, scatter: [] },
+  mountains: { sky: ['#4a8ae0', '#d8ecff'], fog: ['#d8ecff', 40, 190], ground: { tex: 'grass', tile: 40, size: 160 }, light: { amb: 1.15, sun: 1.5, dir: [4, 6, 3], col: '#fff6e8' }, terrain: 'mountains', backdrop: ['mountains', 'mountains'], clouds: true, sun: true,
+    scatter: [{ type: 'pine', n: 60, r0: 6, r1: 60 }, { type: 'rock', n: 24, r0: 5, r1: 50 }] },
+  canyon: { sky: ['#ff9a4a', '#ffe0a0'], fog: ['#ffe0a0', 30, 150], ground: { tex: 'sand', tile: 40, size: 160 }, light: { amb: 1.2, sun: 1.7, dir: [-4, 6, 3], col: '#ffd9a0' }, terrain: 'canyon', backdrop: ['mesas'], sun: { az: -30, el: 45 },
+    scatter: [{ type: 'cactus', n: 14, r0: 3, r1: 30 }, { type: 'rock', n: 22, r0: 3, r1: 40, color: '#e8a860' }] },
+  volcano: { sky: ['#1a0a12', '#5a1a14'], fog: ['#3a1410', 24, 130], ground: { tex: 'basalt', tile: 40, size: 160, size_px: 32 }, light: { amb: 0.85, sun: 0.9, dir: [0, 4, -6], col: '#ff9a6a' }, terrain: 'volcanic', backdrop: ['mountains'],
+    scatter: [{ type: 'rock', n: 34, r0: 4, r1: 45, color: '#4a4048' }], props: [{ type: 'volcano', pos: [0, 0, -62], s: 2.4 }], fx: [{ type: 'embers', n: 16, spread: 22, rise: 9, size: 0.1 }] },
+  lab: { sky: ['#20242c', '#30343c'], fog: ['#30343c', 40, 120], ground: { tex: 'tiles', tile: 60, size: 160, size_px: 32 }, light: { amb: 1.25, sun: 0.9, dir: [2, 6, 5], col: '#fff3e0' }, layout: { type: 'interior', kind: 'lab' }, scatter: [] },
+  office: { sky: ['#20242c', '#30343c'], fog: ['#30343c', 40, 120], ground: { tex: 'planks', tile: 60, size: 160 }, light: { amb: 1.25, sun: 0.9, dir: [2, 6, 5], col: '#fff3e0' }, layout: { type: 'interior', kind: 'office' }, scatter: [] },
+  classroom: { sky: ['#20242c', '#30343c'], fog: ['#30343c', 40, 120], ground: { tex: 'planks', tile: 60, size: 160 }, light: { amb: 1.3, sun: 0.9, dir: [2, 6, 5], col: '#fff6e8' }, layout: { type: 'interior', kind: 'class' }, scatter: [] },
+  space: { stars: 1, sky: ['#000008', '#0a0a2a'], fog: ['#05051a', 60, 300], ground: { tex: 'basalt', tile: 40, size: 160, size_px: 32 }, light: { amb: 0.7, sun: 1.4, dir: [5, 4, 2], col: '#ffffff' }, terrain: { type: 'hills', amp: 3, mats: [[1, 'basalt']] }, backdrop: [{ type: 'hills', color: '#3a3a44', hi: '#6a6a78' }], sun: { az: -40, el: 35, color: '#bfe0ff', size: 70 },
+    scatter: [{ type: 'rock', n: 40, r0: 4, r1: 50, color: '#6a6a78' }] },
+};
+
+/** Presets do kit antigo (v1): usados por story.js sem `export const KIT = 2`, para que um episódio antigo com o motor atualizado não mude de cenário. */
+export const LEGACY_PRESETS = {
   meadow: { sky: ['#4aa8ff', '#bfe8ff'], fog: ['#bfe8ff', 18, 60], ground: { tex: 'grass', tile: 40, size: 160 }, light: { amb: 1.15, sun: 1.6, dir: [3, 6, 4], col: '#fff3d0' },
     scatter: [{ type: 'tree', n: 26, r0: 5, r1: 38 }, { type: 'bush', n: 20, r0: 3, r1: 30 }, { type: 'rock', n: 8, r0: 4, r1: 30 }, { type: 'flower', n: 40, r0: 2, r1: 20, color: ['#ff5a8a', '#ffd93b', '#fff'] }, { type: 'cloud', n: 8, r0: 25, r1: 55, y: [14, 22] }] },
   desert: { sky: ['#ff9a4a', '#ffe0a0'], fog: ['#ffe0a0', 16, 55], ground: { tex: 'sand', tile: 40, size: 160 }, light: { amb: 1.2, sun: 1.7, dir: [-4, 6, 3], col: '#ffd9a0' },
@@ -97,22 +140,46 @@ export const ENV_PRESETS = {
 
 const pick = (r, v) => (Array.isArray(v) ? v[(r() * v.length) | 0] : v);
 
-/** spec: 'meadow' | { preset, ground, sky, fog, light, scatter[], props[{type,pos,s,rot,color}], seed } */
-export function buildEnv(spec) {
-  const base = typeof spec === 'string' ? ENV_PRESETS[spec] : { ...(ENV_PRESETS[spec.preset] || ENV_PRESETS.meadow), ...spec };
-  const env = { ...base, group: new THREE.Group(), anim: [] };
-  const r = rngOf(base.seed || 7), g = env.group;
-  const gr = base.ground, gm = mesh(new THREE.PlaneGeometry(gr.size, gr.size), texm(gr.tex, [gr.tile, gr.tile], { size: gr.size_px || 16 }, gr.color ? { color: gr.color } : {}), 0, 0, 0, g);
-  gm.rotation.x = -Math.PI / 2;
-  const place = (type, x, z, o = {}) => { const f = PROPS[type]; if (!f) return; const p = f(o); p.position.set(x, o.y || 0, z); p.rotation.y = o.rot ?? r() * Math.PI * 2; p.scale.setScalar(o.s ?? 0.8 + r() * 0.6); g.add(p); if (p.userData.spin || p.userData.envAnim) env.anim.push(p); return p; };
+/** spec: 'meadow' | { preset, ground, sky, fog, light, scatter[], props[{type,pos,s,rot,color}], seed,
+ *  terrain, backdrop, water, clouds, sun, moon, time, weather, layout, fx[] }  (campos da 2ª linha: cenários vastos, ver references/retro.md) */
+export function buildEnv(spec0, opt = {}) {
+  const spec = typeof spec0 === 'string' ? { preset: spec0 } : spec0, PR = opt.legacy ? { ...ENV_PRESETS, ...LEGACY_PRESETS } : ENV_PRESETS;   // legacy: story.js do kit antigo mantém os presets antigos
+  let base = { ...(PR[spec.preset] || PR.meadow), ...spec };
+  base = applyTimeWeather({ ...spec, time: base.time, weather: base.weather }, base);
+  const env = { ...base, group: new THREE.Group(), anim: [], fx: [...(base.fx || []), ...(base.wfx || [])], follow: [] };
+  const r = rngOf(base.seed || 7), g = env.group, layouts = [].concat(base.layout || []).map((l) => (typeof l === 'string' ? { type: l } : l));
+  const gr = base.ground;
+  let hAt = () => 0, waterY = null;
+  if (base.terrain) { const need = Math.max(0, ...layouts.map((l) => ({ city: 95, farm: 85, road: 60, village: 46, harbor: 0, forest: 0 })[l.type] ?? 0)); const T = makeTerrain(base.terrain, gr, need); g.add(T.mesh); hAt = T.heightAt; waterY = T.waterY; }
+  else { const gm = mesh(new THREE.PlaneGeometry(gr.size, gr.size), texm(gr.tex, [gr.tile, gr.tile], { size: gr.size_px || 16 }, gr.color ? { color: gr.color } : {}), 0, 0, 0, g); gm.rotation.x = -Math.PI / 2; gm.userData.keep = true; }
+  if (base.water || waterY != null) { const wo = typeof base.water === 'object' ? base.water : {}; waterY = wo.y ?? waterY ?? -0.3; const w = makeWater({ ...wo, y: waterY }, 340); g.add(w); env.anim.push(w); }
+  env.heightAt = hAt; env.waterY = waterY;
+  const addSky = (o) => { g.add(o); env.follow.push(o); if (o.userData.envAnim) env.anim.push(o); };
+  if (base.backdrop) makeBackdrop(base.backdrop, base.sky[1], env).forEach(addSky);
+  if (base.sun) addSky(makeSun(base.sun === true ? {} : base.sun, 'sun'));
+  if (base.moon) addSky(makeSun(base.moon === true ? {} : base.moon, 'moon'));
+  if (base.clouds || base.cloudCover) addSky(makeClouds({ ...(typeof base.clouds === 'object' ? base.clouds : {}), ...(base.cloudCover ? { n: 30, color: '#9aa3b4' } : {}) }, base.sky[1]));
+  const place = (type, x, z, o = {}) => {
+    const f = PROPS[type]; if (!f) return;
+    const hy = hAt(x, z); if (waterY != null && !o.water && hy < waterY + 0.2) return;          // nada de árvore dentro d'água
+    const p = f({ ...o, night: o.night ?? env.night }); p.position.set(x, (o.water ? 0 : hy) + (o.y || 0), z); p.rotation.y = o.rot ?? r() * Math.PI * 2; p.scale.setScalar(o.s ?? 0.8 + r() * 0.6); g.add(p);
+    if (p.userData.spin || p.userData.envAnim) env.anim.push(p); return p;
+  };
   for (const s of base.scatter || []) {
     for (let i = 0; i < s.n; i++) {
       const a = r() * Math.PI * 2, d = s.r0 + r() * (s.r1 - s.r0);
-      const o = { color: pick(r, s.color), h: s.h ? s.h[0] + ((r() * (s.h[1] - s.h[0])) | 0) : undefined, y: s.y ? s.y[0] + r() * (s.y[1] - s.y[0]) : 0 };
+      const o = { color: pick(r, s.color), h: s.h ? s.h[0] + ((r() * (s.h[1] - s.h[0])) | 0) : undefined, y: s.y ? s.y[0] + r() * (s.y[1] - s.y[0]) : 0, s: s.s ? s.s[0] + r() * (s.s[1] - s.s[0]) : undefined, seed: (r() * 9999) | 0, water: s.water };
       place(s.type, Math.cos(a) * d, Math.sin(a) * d, o);
     }
   }
-  for (const p of base.props || []) { const o = place(p.type, p.pos[0], p.pos[2], { color: p.color, s: p.s, rot: p.rot != null ? (p.rot * Math.PI) / 180 : 0, y: p.pos[1] || 0, h: p.h }); if (o && p.id) env.named = { ...(env.named || {}), [p.id]: o }; }
+  for (const L of layouts) { const fn = LAYOUTS[L.type]; if (fn) fn({ g, env, r, put: place, hAt, night: env.night }, L); }
+  for (const p of base.props || []) { const o = place(p.type, p.pos[0], p.pos[2], { ...p, color: p.color, s: p.s ?? 1, rot: p.rot != null ? (p.rot * Math.PI) / 180 : 0, y: p.pos[1] || 0, h: p.h, pos: undefined, type: undefined }); if (o && p.id) { o.userData.keep = true; env.named = { ...(env.named || {}), [p.id]: o }; } }
+  // efeitos 2D presos a props do cenário (fogueira, chaminé, vulcão...): viram itens fixos de env.fx, na posição do mundo
+  g.updateMatrixWorld(true);
+  g.traverse((o) => { if (!o.userData?.fx) return; const wp = new THREE.Vector3(), sc = new THREE.Vector3(); o.getWorldPosition(wp); o.getWorldScale(sc);
+    for (const e of [].concat(o.userData.fx)) env.fx.push({ ...e, at: [wp.x + (e.at?.[0] || 0) * sc.x, wp.y + (e.at?.[1] || 0) * sc.y, wp.z + (e.at?.[2] || 0) * sc.z], size: (e.size ?? 0.8) * sc.x, rise: (e.rise ?? 1.5) * sc.x, spread: (e.spread ?? 0.45) * sc.x, seed: e.seed ?? ((wp.x * 7.3 + wp.z * 3.1) | 0) + 1 });
+    o.userData.fxStatic = o.userData.fx; delete o.userData.fx; });
+  if (base.merge !== false) mergeStatic(g);
   return env;
 }
 
@@ -158,3 +225,8 @@ PROPS.mapBRplain = (o) => PROPS.mapBR({ ...o, marker: false, sea: true }); // se
 // ---- aparelhos reconhecíveis (servidor, smartphone, notebook, telefone de disco, TV, rádio, tábua de argila): devices.js ----
 import { installDevices } from './devices.js';
 installDevices(PROPS);
+
+// ---- cenários vastos: props novos (veículos, construções, móveis...) e geradores de lugar (places.js) ----
+const { LAYOUTS } = installPlaces(PROPS, { lam, texm, mesh });
+PROPS.geomap = (o) => makeGeomap(o);   // mapa real (Natural Earth) gerado por scripts/retro_map.py
+export { LAYOUTS };

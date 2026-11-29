@@ -1,0 +1,88 @@
+{
+ "id": "pripyat",
+ "name": "Pripyat abandonada",
+ "description": "Blocos soviéticos de concreto tomados pela mata, roda-gigante amarela parada ao fundo, céu cinza.",
+ "palette": {
+  "sky": "#5a5a6a",
+  "horizon": "#c8b8a0",
+  "fog": "#8a8478"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "env": {
+  "name": "Pripyat abandonada",
+  "description": "Blocos soviéticos de concreto tomados pela mata, roda-gigante amarela parada ao fundo, céu cinza.",
+  "preset": "city",
+  "time": "dusk",
+  "sky": [
+   "#5a5a6a",
+   "#c8b8a0"
+  ],
+  "fog": [
+   "#8a8478",
+   20,
+   120
+  ],
+  "layout": {
+   "type": "city",
+   "nx": 2,
+   "nz": 4,
+   "styles": [
+    "concrete",
+    "concrete",
+    "modern"
+   ],
+   "h": [
+    10,
+    22
+   ],
+   "people": false,
+   "cars": false,
+   "signals": false,
+   "lampColor": "#3a3c44"
+  },
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 60,
+    "r0": 2,
+    "r1": 50,
+    "s": [
+     0.8,
+     1.5
+    ]
+   },
+   {
+    "type": "bush",
+    "n": 40,
+    "r0": 1,
+    "r1": 30
+   }
+  ],
+  "props": [
+   {
+    "type": "roda-gigante",
+    "pos": [
+     0,
+     0,
+     -66
+    ],
+    "s": 1.4
+   },
+   {
+    "type": "placa-radiacao",
+    "pos": [
+     3.1,
+     0,
+     1.5
+    ],
+    "rot": -40
+   }
+  ],
+  "fx": [
+   {
+    "type": "leaves",
+    "n": 10
+   }
+  ]
+ }
+}

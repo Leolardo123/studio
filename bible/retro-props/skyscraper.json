@@ -1,0 +1,10 @@
+{
+ "id": "skyscraper",
+ "name": "Arranha-céu",
+ "description": "Torre de vidro (h configurável).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "skyscraper",
+ "options": {}
+}

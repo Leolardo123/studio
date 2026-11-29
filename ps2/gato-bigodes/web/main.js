@@ -1,5 +1,5 @@
 // Motor ps2 (estilo "PS2/Sims": modelos simples com TEXTURA fotográfica, filtro bilinear borrado, FOV largo, câmera POV, efeitos de edição estilo Sims).
-// Contrato com o driver (scripts/ps2_render.mjs): canvas #c 1080x1920, window.renderFrame(f), window.ready. Independente dos motores lowpoly/cartoon/retro.
+// Contrato com o driver (scripts/engine_render.mjs): canvas #c 1080x1920, window.renderFrame(f), window.ready. Independente dos motores lowpoly/cartoon/retro.
 import * as THREE from './lib/three.module.js';
 import * as M from './models.js';
 import { FX } from './fx.js';

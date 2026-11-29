@@ -1,0 +1,10 @@
+{
+ "id": "bench",
+ "name": "Banco de praça",
+ "description": "Banco de tábuas com pés de ferro.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "bench",
+ "options": {}
+}

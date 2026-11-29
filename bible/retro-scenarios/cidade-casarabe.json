@@ -1,0 +1,437 @@
+{
+ "id": "cidade-casarabe",
+ "name": "Llanos de Mojos (reconstrução Casarabe)",
+ "description": "Savana plana com pirâmide de terra, calçadas em raio, canais, campos elevados e palmeiras.",
+ "palette": {
+  "sky": "#5aa0e0",
+  "horizon": "#e8f0d8",
+  "fog": "#e0ead0"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "env": {
+  "name": "Llanos de Mojos (reconstrução Casarabe)",
+  "description": "Savana plana com pirâmide de terra, calçadas em raio, canais, campos elevados e palmeiras.",
+  "preset": "meadow",
+  "terrain": {
+   "type": "plain",
+   "amp": 0.6,
+   "flat": 30
+  },
+  "sky": [
+   "#5aa0e0",
+   "#e8f0d8"
+  ],
+  "fog": [
+   "#e0ead0",
+   30,
+   140
+  ],
+  "clouds": true,
+  "sun": {
+   "az": 30,
+   "el": 40
+  },
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 50,
+    "r0": 34,
+    "r1": 80
+   },
+   {
+    "type": "palmeira",
+    "n": 24,
+    "r0": 24,
+    "r1": 60
+   },
+   {
+    "type": "bush",
+    "n": 30,
+    "r0": 8,
+    "r1": 30
+   },
+   {
+    "type": "flower",
+    "n": 30,
+    "r0": 3,
+    "r1": 16,
+    "color": [
+     "#ffd93b",
+     "#fff"
+    ]
+   }
+  ],
+  "backdrop": [
+   "forest",
+   "hills"
+  ],
+  "props": [
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     -5,
+     0,
+     -4
+    ],
+    "rot": 0
+   },
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     5,
+     0,
+     -4
+    ],
+    "rot": 0
+   },
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     -5,
+     0,
+     -10
+    ],
+    "rot": 0
+   },
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     5,
+     0,
+     -10
+    ],
+    "rot": 0
+   },
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     0,
+     0,
+     -15
+    ],
+    "rot": 90
+   },
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     -11,
+     0,
+     -7
+    ],
+    "rot": 90
+   },
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     11,
+     0,
+     -7
+    ],
+    "rot": 90
+   },
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     -15,
+     0,
+     -22
+    ],
+    "rot": 20
+   },
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     16,
+     0,
+     -25
+    ],
+    "rot": -15
+   },
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     -22,
+     0,
+     -40
+    ],
+    "rot": 0
+   },
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     20,
+     0,
+     -44
+    ],
+    "rot": 30
+   },
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     -9,
+     0,
+     -30
+    ],
+    "rot": 90
+   },
+   {
+    "type": "plataforma-terra",
+    "pos": [
+     9,
+     0,
+     -32
+    ],
+    "rot": 90
+   },
+   {
+    "id": "pyr",
+    "type": "piramide-terra",
+    "pos": [
+     0,
+     0,
+     -52
+    ]
+   },
+   {
+    "type": "calcada-terra",
+    "pos": [
+     0,
+     0,
+     -18
+    ],
+    "rot": 0
+   },
+   {
+    "type": "calcada-terra",
+    "pos": [
+     0,
+     0,
+     -52
+    ],
+    "rot": 72
+   },
+   {
+    "type": "calcada-terra",
+    "pos": [
+     0,
+     0,
+     -52
+    ],
+    "rot": 144
+   },
+   {
+    "type": "calcada-terra",
+    "pos": [
+     0,
+     0,
+     -52
+    ],
+    "rot": 216
+   },
+   {
+    "type": "calcada-terra",
+    "pos": [
+     0,
+     0,
+     -52
+    ],
+    "rot": 288
+   },
+   {
+    "type": "canal-agua",
+    "pos": [
+     6.5,
+     0,
+     -18
+    ],
+    "rot": 0
+   },
+   {
+    "type": "canal-agua",
+    "pos": [
+     -6.5,
+     0,
+     -18
+    ],
+    "rot": 0
+   },
+   {
+    "type": "cabana-palha",
+    "pos": [
+     -4.4,
+     1.03,
+     -4
+    ],
+    "rot": -65
+   },
+   {
+    "type": "cabana-palha",
+    "pos": [
+     5.6,
+     1.03,
+     -4
+    ],
+    "rot": 65
+   },
+   {
+    "type": "cabana-palha",
+    "pos": [
+     -4.4,
+     1.03,
+     -10
+    ],
+    "rot": -65
+   },
+   {
+    "type": "cabana-palha",
+    "pos": [
+     5.6,
+     1.03,
+     -10
+    ],
+    "rot": 65
+   },
+   {
+    "type": "cabana-palha",
+    "pos": [
+     -10.4,
+     1.03,
+     -7
+    ],
+    "rot": -143
+   },
+   {
+    "type": "cabana-palha",
+    "pos": [
+     11.6,
+     1.03,
+     -7
+    ],
+    "rot": 143
+   },
+   {
+    "type": "campo-elevado",
+    "pos": [
+     -18,
+     0,
+     4
+    ],
+    "rot": 10
+   },
+   {
+    "type": "campo-elevado",
+    "pos": [
+     18,
+     0,
+     6
+    ],
+    "rot": -8
+   },
+   {
+    "type": "campo-elevado",
+    "pos": [
+     -24,
+     0,
+     -14
+    ],
+    "rot": 80
+   },
+   {
+    "type": "campo-elevado",
+    "pos": [
+     26,
+     0,
+     -12
+    ],
+    "rot": 95
+   },
+   {
+    "type": "palmeira",
+    "pos": [
+     -8,
+     0,
+     2
+    ],
+    "rot": -248
+   },
+   {
+    "type": "palmeira",
+    "pos": [
+     8.5,
+     0,
+     1
+    ],
+    "rot": 263.5
+   },
+   {
+    "type": "palmeira",
+    "pos": [
+     -14,
+     0,
+     -2
+    ],
+    "rot": -434
+   },
+   {
+    "type": "palmeira",
+    "pos": [
+     13,
+     0,
+     -1
+    ],
+    "rot": 403
+   },
+   {
+    "type": "palmeira",
+    "pos": [
+     -3,
+     0,
+     4.5
+    ],
+    "rot": -93
+   },
+   {
+    "type": "palmeira",
+    "pos": [
+     17,
+     0,
+     -16
+    ],
+    "rot": 527
+   },
+   {
+    "type": "palmeira",
+    "pos": [
+     -18,
+     0,
+     -30
+    ],
+    "rot": -558
+   }
+  ],
+  "fx": [
+   {
+    "type": "smoke",
+    "at": [
+     5.6,
+     1.2,
+     -3
+    ],
+    "n": 6,
+    "size": 0.5,
+    "rise": 2.4
+   },
+   {
+    "type": "smoke",
+    "at": [
+     -10.4,
+     1.2,
+     -7
+    ],
+    "n": 6,
+    "size": 0.5,
+    "rise": 2.4
+   }
+  ]
+ }
+}

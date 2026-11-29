@@ -1,0 +1,164 @@
+{
+ "id": "ceu-noite",
+ "name": "Céu noturno sobre defesas",
+ "description": "Noite estrelada com lua sobre montanhas; lá embaixo, radares, lançadores e canhões antiaéreos com luzes acesas.",
+ "palette": {
+  "sky": "#1c2c62",
+  "horizon": "#6a7ab8",
+  "fog": "#3a4a80",
+  "light": "#b8c8ff"
+ },
+ "source": "episodio:atrasado-para-casa",
+ "env": {
+  "name": "Céu noturno sobre defesas",
+  "description": "Noite estrelada com lua sobre montanhas; lá embaixo, radares, lançadores e canhões antiaéreos com luzes acesas.",
+  "preset": "mountains",
+  "time": "night",
+  "terrain": {
+   "type": "mountains",
+   "flat": 18
+  },
+  "sky": [
+   "#1c2c62",
+   "#6a7ab8"
+  ],
+  "fog": [
+   "#3a4a80",
+   40,
+   190
+  ],
+  "light": {
+   "amb": 1.35,
+   "sun": 1.2,
+   "dir": [
+    2,
+    6,
+    3
+   ],
+   "col": "#b8c8ff"
+  },
+  "stars": 0.6,
+  "clouds": {
+   "n": 12,
+   "y": [
+    20,
+    30
+   ],
+   "color": "#6a7aa8"
+  },
+  "moon": {
+   "az": 10,
+   "el": 38,
+   "size": 60
+  },
+  "props": [
+   {
+    "id": "radar",
+    "type": "radar-girando",
+    "pos": [
+     -4,
+     0,
+     -7
+    ]
+   },
+   {
+    "type": "lancador-misseis",
+    "pos": [
+     3.2,
+     0,
+     -5
+    ],
+    "rot": -30
+   },
+   {
+    "type": "lancador-misseis",
+    "pos": [
+     -1.2,
+     0,
+     -12
+    ],
+    "rot": 20
+   },
+   {
+    "type": "antenna",
+    "pos": [
+     8,
+     0,
+     -14
+    ]
+   },
+   {
+    "type": "canhao-aa",
+    "pos": [
+     6,
+     0,
+     -3
+    ]
+   },
+   {
+    "type": "canhao-aa",
+    "pos": [
+     -7,
+     0,
+     -3
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -6,
+     0,
+     2.6
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -3.6,
+     0,
+     2.6
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -1.2,
+     0,
+     2.6
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     1.2,
+     0,
+     2.6
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     3.6,
+     0,
+     2.6
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     6,
+     0,
+     2.6
+    ]
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     1,
+     0,
+     1.8
+    ]
+   }
+  ]
+ }
+}

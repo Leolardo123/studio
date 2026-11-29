@@ -1,0 +1,26 @@
+{
+ "id": "cientista",
+ "name": "Cientista",
+ "description": "Personagem low poly do episódio por-que-o-ouro-vale-tanto: chapéu/cabelo hair, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#c98a5a",
+  "body": "#e8e8f0",
+  "legs": "#30343c",
+  "hair": "#1a1410",
+  "accent": "#f2c230"
+ },
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "def": {
+  "skin": "#c98a5a",
+  "outfit": "labcoat",
+  "body": "#e8e8f0",
+  "accent": "#f2c230",
+  "legs": "#30343c",
+  "hairStyle": "afro",
+  "hair": "#1a1410",
+  "build": "average",
+  "accessories": [
+   "glasses"
+  ]
+ }
+}

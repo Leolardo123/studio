@@ -1,0 +1,89 @@
+{
+ "id": "floresta-amazonica",
+ "name": "Floresta amazônica",
+ "description": "Mata fechada de terra firme: árvores, palmeiras, arbustos, névoa úmida e serras baixas ao fundo.",
+ "palette": {
+  "sky": "#6aa8d8",
+  "horizon": "#d8f0e0",
+  "fog": "#cfe8d8"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "env": {
+  "name": "Floresta amazônica",
+  "description": "Mata fechada de terra firme: árvores, palmeiras, arbustos, névoa úmida e serras baixas ao fundo.",
+  "preset": "forest",
+  "terrain": {
+   "type": "hills",
+   "amp": 2.2,
+   "flat": 9
+  },
+  "sky": [
+   "#6aa8d8",
+   "#d8f0e0"
+  ],
+  "fog": [
+   "#cfe8d8",
+   16,
+   80
+  ],
+  "backdrop": [
+   "forest",
+   "forest",
+   "hills"
+  ],
+  "clouds": true,
+  "layout": {
+   "type": "forest",
+   "n": 240,
+   "r0": 6,
+   "r1": 70,
+   "kinds": [
+    "tree",
+    "tree",
+    "palmeira",
+    "tree",
+    "bush",
+    "palmeira"
+   ]
+  },
+  "scatter": [
+   {
+    "type": "bush",
+    "n": 30,
+    "r0": 2.5,
+    "r1": 14
+   },
+   {
+    "type": "mushroom",
+    "n": 14,
+    "r0": 2,
+    "r1": 10
+   },
+   {
+    "type": "rock",
+    "n": 8,
+    "r0": 3,
+    "r1": 20
+   }
+  ],
+  "fx": [
+   {
+    "type": "leaves",
+    "n": 12
+   },
+   {
+    "type": "steam",
+    "at": [
+     0,
+     2,
+     -26
+    ],
+    "n": 14,
+    "size": 4,
+    "rise": 0.4,
+    "spread": 36,
+    "opacity": 0.35
+   }
+  ]
+ }
+}

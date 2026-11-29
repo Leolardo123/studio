@@ -1,0 +1,62 @@
+{
+ "id": "linhas-de-transmissao",
+ "name": "Linhas de transmissão",
+ "description": "Campo com torres de alta tensão e usina ao fundo, ao entardecer.",
+ "palette": {},
+ "source": "episodio:preparados-para-o-apagao",
+ "env": {
+  "name": "Linhas de transmissão",
+  "description": "Campo com torres de alta tensão e usina ao fundo, ao entardecer.",
+  "preset": "farm",
+  "time": "dusk",
+  "layout": null,
+  "terrain": "hills",
+  "props": [
+   {
+    "type": "smokestack",
+    "pos": [
+     -14,
+     0,
+     -30
+    ],
+    "s": 1.6
+   },
+   {
+    "type": "factory",
+    "pos": [
+     -8,
+     0,
+     -28
+    ],
+    "s": 1.4
+   }
+  ],
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 24,
+    "r0": 14,
+    "r1": 60
+   },
+   {
+    "type": "bush",
+    "n": 10,
+    "r0": 6,
+    "r1": 26
+   }
+  ],
+  "fx": [
+   {
+    "type": "smoke",
+    "at": [
+     -14,
+     9.5,
+     -30
+    ],
+    "n": 8,
+    "size": 0.8,
+    "rise": 4
+   }
+  ]
+ }
+}

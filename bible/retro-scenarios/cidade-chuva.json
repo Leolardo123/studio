@@ -1,0 +1,31 @@
+{
+ "id": "cidade-chuva",
+ "name": "Cidade vazia na chuva",
+ "description": "Avenida vazia sob chuva forte, poças e entrada do metrô na esquina.",
+ "palette": {},
+ "source": "episodio:ultima-pessoa-da-terra",
+ "env": {
+  "name": "Cidade vazia na chuva",
+  "description": "Avenida vazia sob chuva forte, poças e entrada do metrô na esquina.",
+  "preset": "city",
+  "time": "day",
+  "weather": "rain",
+  "layout": {
+   "type": "city",
+   "people": false,
+   "signals": false,
+   "lampColor": "#2a2c38"
+  },
+  "props": [
+   {
+    "type": "entrada-metro",
+    "pos": [
+     5.5,
+     0,
+     0.75
+    ],
+    "rot": -90
+   }
+  ]
+ }
+}

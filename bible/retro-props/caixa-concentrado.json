@@ -1,0 +1,45 @@
+{
+ "id": "caixa-concentrado",
+ "name": "Contêiner de concentrado",
+ "description": "Contêiner de carga com faixa e tampa, para concentrado de terras raras.",
+ "palette": {
+  "0": "#c8502e",
+  "1": "#f0e8d8"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    2.4,
+    1.1,
+    1
+   ],
+   "pos": [
+    0,
+    0.55,
+    0
+   ],
+   "color": "#c8502e",
+   "tex": "metal",
+   "tile": [
+    3,
+    1
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.42,
+    0.12,
+    1.02
+   ],
+   "pos": [
+    0,
+    0.95,
+    0
+   ],
+   "color": "#f0e8d8"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "id": "guindaste-porto",
+ "name": "Guindaste de contêiner",
+ "description": "Pórtico amarelo de porto com lança horizontal e cabine.",
+ "palette": {
+  "0": "#f0c020",
+  "1": "#f0c020",
+  "2": "#f0c020",
+  "3": "#f0c020",
+  "4": "#f0c020"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.35,
+    9,
+    0.35
+   ],
+   "pos": [
+    -2,
+    4.5,
+    -1.5
+   ],
+   "color": "#f0c020"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.35,
+    9,
+    0.35
+   ],
+   "pos": [
+    2,
+    4.5,
+    -1.5
+   ],
+   "color": "#f0c020"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.35,
+    9,
+    0.35
+   ],
+   "pos": [
+    -2,
+    4.5,
+    1.5
+   ],
+   "color": "#f0c020"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.35,
+    9,
+    0.35
+   ],
+   "pos": [
+    2,
+    4.5,
+    1.5
+   ],
+   "color": "#f0c020"
+  },
+  {
+   "shape": "box",
+   "size": [
+    4.4,
+    0.6,
+    3.4
+   ],
+   "pos": [
+    0,
+    9.2,
+    0
+   ],
+   "color": "#f0c020"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.8,
+    0.6,
+    16
+   ],
+   "pos": [
+    0,
+    9.8,
+    -4
+   ],
+   "color": "#f0c020"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.2,
+    1,
+    1.4
+   ],
+   "pos": [
+    0,
+    8.3,
+    -3
+   ],
+   "color": "#3a4250"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    3,
+    0.05
+   ],
+   "pos": [
+    0,
+    7.2,
+    -8
+   ],
+   "color": "#2a2a30"
+  }
+ ]
+}

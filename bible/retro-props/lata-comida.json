@@ -1,0 +1,105 @@
+{
+ "id": "lata-comida",
+ "name": "Latas de comida",
+ "description": "Três latas empilhadas.",
+ "palette": {
+  "0": "#c8ccd4",
+  "1": "#d94a3c",
+  "2": "#c8ccd4",
+  "3": "#3ac86a",
+  "4": "#c8ccd4"
+ },
+ "source": "episodio:preparados-para-o-apagao",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.12,
+    0.12,
+    0.18,
+    10
+   ],
+   "pos": [
+    0,
+    0.09,
+    0
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.121,
+    0.121,
+    0.1,
+    10
+   ],
+   "pos": [
+    0,
+    0.09,
+    0
+   ],
+   "color": "#d94a3c"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.12,
+    0.12,
+    0.18,
+    10
+   ],
+   "pos": [
+    0.26,
+    0.09,
+    0
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.121,
+    0.121,
+    0.1,
+    10
+   ],
+   "pos": [
+    0.26,
+    0.09,
+    0
+   ],
+   "color": "#3ac86a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.12,
+    0.12,
+    0.18,
+    10
+   ],
+   "pos": [
+    0.13,
+    0.27,
+    0
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.121,
+    0.121,
+    0.1,
+    10
+   ],
+   "pos": [
+    0.13,
+    0.27,
+    0
+   ],
+   "color": "#ffd93b"
+  }
+ ]
+}

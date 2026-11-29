@@ -1,0 +1,347 @@
+{
+ "id": "campo-testes",
+ "name": "Campo de testes no litoral de San Diego",
+ "description": "Área de testes de robôs perto do campus: pista de concreto, cascalho, grama, areia fofa, plataforma com escada e tanque d’água; prédios, colinas secas e mar ao fundo.",
+ "palette": {
+  "sky": "#3f9af0",
+  "horizon": "#d8f0ff",
+  "fog": "#d8f0ff"
+ },
+ "source": "episodio:robo-que-corre-sem-eletronica",
+ "env": {
+  "name": "Campo de testes no litoral de San Diego",
+  "description": "Área de testes de robôs perto do campus: pista de concreto, cascalho, grama, areia fofa, plataforma com escada e tanque d’água; prédios, colinas secas e mar ao fundo.",
+  "preset": "coast",
+  "terrain": {
+   "type": "coast",
+   "flat": 34
+  },
+  "ground": {
+   "tex": "grass",
+   "tile": 40,
+   "size": 160,
+   "color": "#9ac060"
+  },
+  "sky": [
+   "#3f9af0",
+   "#d8f0ff"
+  ],
+  "fog": [
+   "#d8f0ff",
+   34,
+   160
+  ],
+  "backdrop": [
+   "hills"
+  ],
+  "clouds": true,
+  "sun": {
+   "az": 15,
+   "el": 34
+  },
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 26,
+    "r0": 27,
+    "r1": 60,
+    "s": [
+     0.8,
+     1.2
+    ]
+   },
+   {
+    "type": "bush",
+    "n": 26,
+    "r0": 24,
+    "r1": 45,
+    "color": "#7a9a4a"
+   },
+   {
+    "type": "rock",
+    "n": 14,
+    "r0": 15,
+    "r1": 40,
+    "color": "#c8b898"
+   }
+  ],
+  "props": [
+   {
+    "type": "pista-concreto",
+    "pos": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -30,
+     0,
+     2.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -24,
+     0,
+     2.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -18,
+     0,
+     2.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -12,
+     0,
+     2.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -6,
+     0,
+     2.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     0,
+     0,
+     2.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     6,
+     0,
+     2.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     12,
+     0,
+     2.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     18,
+     0,
+     2.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     24,
+     0,
+     2.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     30,
+     0,
+     2.4
+    ]
+   },
+   {
+    "type": "faixa-cascalho",
+    "pos": [
+     0.5,
+     0,
+     8
+    ]
+   },
+   {
+    "type": "faixa-areia",
+    "pos": [
+     10.5,
+     0,
+     8
+    ]
+   },
+   {
+    "type": "plataforma-escada",
+    "pos": [
+     0,
+     0,
+     16
+    ]
+   },
+   {
+    "type": "tanque-agua",
+    "pos": [
+     5,
+     0,
+     16
+    ]
+   },
+   {
+    "type": "building2",
+    "pos": [
+     -30,
+     0,
+     8
+    ],
+    "s": 1
+   },
+   {
+    "type": "building2",
+    "pos": [
+     -26,
+     0,
+     18
+    ],
+    "s": 1.3
+   },
+   {
+    "type": "building2",
+    "pos": [
+     28,
+     0,
+     10
+    ],
+    "s": 1
+   },
+   {
+    "type": "building2",
+    "pos": [
+     24,
+     0,
+     22
+    ],
+    "s": 1.3
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     -16,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     -10,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     12,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     26,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "bench",
+    "pos": [
+     4,
+     0,
+     4.2
+    ]
+   },
+   {
+    "type": "bench",
+    "pos": [
+     -9,
+     0,
+     4.2
+    ]
+   },
+   {
+    "type": "person_bg",
+    "pos": [
+     -8,
+     0,
+     4.8
+    ]
+   },
+   {
+    "type": "person_bg",
+    "pos": [
+     -7.2,
+     0,
+     4.6
+    ]
+   },
+   {
+    "type": "person_bg",
+    "pos": [
+     17,
+     0,
+     4.8
+    ]
+   },
+   {
+    "type": "person_bg",
+    "pos": [
+     19,
+     0,
+     4.6
+    ]
+   },
+   {
+    "type": "person_bg",
+    "pos": [
+     -12,
+     0,
+     5
+    ]
+   },
+   {
+    "type": "crate",
+    "pos": [
+     -3,
+     0,
+     -3.4
+    ],
+    "s": 0.7
+   },
+   {
+    "type": "crate",
+    "pos": [
+     -2.2,
+     0,
+     -3.6
+    ],
+    "s": 0.5
+   }
+  ],
+  "fx": [
+   {
+    "type": "leaves",
+    "n": 6
+   }
+  ]
+ }
+}

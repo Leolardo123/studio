@@ -1,0 +1,10 @@
+{
+ "id": "car",
+ "name": "Carro",
+ "description": "Carro low poly com rodas, vidros e faróis (cor aleatória ou color).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "car",
+ "options": {}
+}

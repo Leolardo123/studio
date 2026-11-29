@@ -1,0 +1,30 @@
+{
+ "id": "agua-mare",
+ "name": "Nível do mar",
+ "description": "Bloco de água azul que sobe e desce para mostrar a maré.",
+ "palette": {
+  "0": "#2f7fd6"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    60,
+    10,
+    30
+   ],
+   "pos": [
+    0,
+    -5,
+    0
+   ],
+   "color": "#2f7fd6",
+   "tex": "water",
+   "tile": [
+    20,
+    4
+   ]
+  }
+ ]
+}

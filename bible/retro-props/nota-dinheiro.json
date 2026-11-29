@@ -1,0 +1,41 @@
+{
+ "id": "nota-dinheiro",
+ "name": "Nota de papel",
+ "description": "Cédula verde antiga.",
+ "palette": {
+  "0": "#5a9a5a",
+  "1": "#2a5a2a"
+ },
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    1.2,
+    0.02,
+    0.55
+   ],
+   "pos": [
+    0,
+    0.01,
+    0
+   ],
+   "color": "#5a9a5a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.15,
+    0.15,
+    0.025,
+    10
+   ],
+   "pos": [
+    0,
+    0.02,
+    0
+   ],
+   "color": "#2a5a2a"
+  }
+ ]
+}

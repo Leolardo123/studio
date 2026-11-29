@@ -1,0 +1,13 @@
+{
+ "id": "por-que-o-ouro-vale-tanto-fliperama",
+ "name": "Fliperama sem sol",
+ "description": "Grade neon do fliperama, sem o sol atrás do personagem.",
+ "palette": {},
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "env": {
+  "name": "Fliperama sem sol",
+  "description": "Grade neon do fliperama, sem o sol atrás do personagem.",
+  "preset": "arcade",
+  "sun": false
+ }
+}

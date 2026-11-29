@@ -1,0 +1,24 @@
+{
+ "id": "vizinha",
+ "name": "Vizinha",
+ "description": "Personagem low poly do episódio preparados-para-o-apagao: chapéu/cabelo hair, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#d9a074",
+  "body": "#3f6ad8",
+  "legs": "#30343c",
+  "hair": "#2a1810",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:preparados-para-o-apagao",
+ "def": {
+  "skin": "#d9a074",
+  "outfit": "hoodie",
+  "body": "#3f6ad8",
+  "accent": "#ffd93b",
+  "legs": "#30343c",
+  "hairStyle": "bun",
+  "hair": "#2a1810",
+  "build": "average",
+  "accessories": []
+ }
+}

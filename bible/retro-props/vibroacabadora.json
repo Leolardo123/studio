@@ -1,0 +1,147 @@
+{
+ "id": "vibroacabadora",
+ "name": "Vibroacabadora",
+ "description": "Máquina baixa com funil na frente, mesa alisadora atrás e cobertura do operador.",
+ "palette": {
+  "0": "#ffd93b",
+  "1": "#e8c02a",
+  "2": "#3a3f4a",
+  "3": "#2a2a30",
+  "4": "#2a2a30"
+ },
+ "source": "episodio:processo-do-asfalto",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    2.6,
+    1,
+    3
+   ],
+   "pos": [
+    0,
+    0.9,
+    0
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.8,
+    0.7,
+    1.2
+   ],
+   "pos": [
+    0,
+    1.25,
+    2
+   ],
+   "rot": [
+    20,
+    0,
+    0
+   ],
+   "color": "#e8c02a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    3.4,
+    0.4,
+    0.8
+   ],
+   "pos": [
+    0,
+    0.3,
+    -1.9
+   ],
+   "color": "#3a3f4a",
+   "tex": "metal"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    1.6,
+    0.1
+   ],
+   "pos": [
+    -1,
+    2.2,
+    -0.8
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    1.6,
+    0.1
+   ],
+   "pos": [
+    1,
+    2.2,
+    -0.8
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.4,
+    0.1,
+    1.4
+   ],
+   "pos": [
+    0,
+    3,
+    -0.6
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.8,
+    0.5,
+    0.6
+   ],
+   "pos": [
+    0,
+    1.65,
+    -0.5
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.6,
+    2.8
+   ],
+   "pos": [
+    -1.2,
+    0.35,
+    0.2
+   ],
+   "color": "#1c1c20"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.6,
+    2.8
+   ],
+   "pos": [
+    1.2,
+    0.35,
+    0.2
+   ],
+   "color": "#1c1c20"
+  }
+ ]
+}

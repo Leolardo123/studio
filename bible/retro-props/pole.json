@@ -1,0 +1,10 @@
+{
+ "id": "pole",
+ "name": "Poste de fios",
+ "description": "Poste de madeira com cruzeta e isoladores.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "pole",
+ "options": {}
+}

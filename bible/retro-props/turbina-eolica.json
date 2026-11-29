@@ -1,0 +1,187 @@
+{
+ "id": "turbina-eolica",
+ "name": "Turbina eólica",
+ "description": "Aerogerador branco de três pás com pontas vermelhas, nacele no topo e torre cônica.",
+ "palette": {
+  "0": "#eef0f4",
+  "1": "#c8ccd4",
+  "2": "#eef0f4",
+  "3": "#eef0f4",
+  "4": "#f6f6fa"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.22,
+    0.42,
+    14,
+    8
+   ],
+   "pos": [
+    0,
+    7,
+    0
+   ],
+   "color": "#eef0f4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.6,
+    0.6,
+    0.6,
+    8
+   ],
+   "pos": [
+    0,
+    0.3,
+    0
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.7,
+    0.66,
+    1.7
+   ],
+   "pos": [
+    0,
+    14.2,
+    -0.3
+   ],
+   "color": "#eef0f4"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.38,
+    8,
+    6
+   ],
+   "pos": [
+    0,
+    14.2,
+    0.62
+   ],
+   "color": "#eef0f4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    5.6,
+    0.08
+   ],
+   "pos": [
+    0,
+    17.099999999999998,
+    0.62
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "color": "#f6f6fa"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    5.6,
+    0.08
+   ],
+   "pos": [
+    -2.51,
+    12.75,
+    0.62
+   ],
+   "rot": [
+    0,
+    0,
+    120
+   ],
+   "color": "#f6f6fa"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    5.6,
+    0.08
+   ],
+   "pos": [
+    2.51,
+    12.75,
+    0.62
+   ],
+   "rot": [
+    0,
+    0,
+    240
+   ],
+   "color": "#f6f6fa"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.36,
+    0.5,
+    0.09
+   ],
+   "pos": [
+    0,
+    19.6,
+    0.62
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "color": "#e84a3a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.36,
+    0.5,
+    0.09
+   ],
+   "pos": [
+    -4.68,
+    11.5,
+    0.62
+   ],
+   "rot": [
+    0,
+    0,
+    120
+   ],
+   "color": "#e84a3a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.36,
+    0.5,
+    0.09
+   ],
+   "pos": [
+    4.68,
+    11.5,
+    0.62
+   ],
+   "rot": [
+    0,
+    0,
+    240
+   ],
+   "color": "#e84a3a"
+  }
+ ]
+}

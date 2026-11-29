@@ -1,0 +1,11 @@
+{
+ "id": "lab",
+ "name": "Laboratório",
+ "description": "Sala com piso de ladrilho, janelas, estantes, servidor e quadro.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "lab"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "ceu-alto",
+ "name": "Céu alto ao entardecer",
+ "description": "Acima das nuvens, céu laranja e roxo do fim de tarde, cordilheira nevada lá embaixo.",
+ "palette": {},
+ "source": "episodio:atrasado-para-casa",
+ "env": {
+  "name": "Céu alto ao entardecer",
+  "description": "Acima das nuvens, céu laranja e roxo do fim de tarde, cordilheira nevada lá embaixo.",
+  "preset": "mountains",
+  "time": "dusk",
+  "clouds": {
+   "n": 26,
+   "y": [
+    12,
+    22
+   ],
+   "color": "#ffd0b0"
+  },
+  "sun": {
+   "az": 20,
+   "el": 10,
+   "color": "#ffc080",
+   "size": 90
+  }
+ }
+}

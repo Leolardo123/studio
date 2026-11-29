@@ -1,0 +1,10 @@
+{
+ "id": "lighthouse",
+ "name": "Farol",
+ "description": "Farol listrado com facho de luz que gira.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "lighthouse",
+ "options": {}
+}

@@ -1,4 +1,4 @@
-"""Provedores de TTS (elevenlabs, cartesia): synthesize(text, prof, key) -> dict(audio=bytes, ext, words|alignment, ...). Erros viram TTSError(kind)."""
+"""Provedores de TTS (elevenlabs, cartesia, voicestudio = local, sem chave): synthesize(text, prof, key) -> dict(audio=bytes, ext, words|alignment, ...). Erros viram TTSError(kind)."""
 
 
 class TTSError(Exception):

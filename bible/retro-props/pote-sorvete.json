@@ -1,0 +1,120 @@
+{
+ "id": "pote-sorvete",
+ "name": "Pote de sorvete de flocos",
+ "description": "Pote branco de 2 litros com tampa marrom e colher.",
+ "palette": {
+  "0": "#f8f4ea",
+  "1": "#5a3418",
+  "2": "#c8ccd4",
+  "3": "#2a1408",
+  "4": "#2a1408"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.14,
+    0.12,
+    0.17,
+    10
+   ],
+   "pos": [
+    0,
+    0.085,
+    0
+   ],
+   "color": "#f8f4ea"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.15,
+    0.15,
+    0.02,
+    10
+   ],
+   "pos": [
+    0.1,
+    0.01,
+    0.12
+   ],
+   "color": "#5a3418"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.02,
+    0.22,
+    0.03
+   ],
+   "pos": [
+    0.03,
+    0.22,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    20
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.025,
+    0.02,
+    0.025
+   ],
+   "pos": [
+    -0.06,
+    0.17,
+    -0.02
+   ],
+   "color": "#2a1408"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.025,
+    0.02,
+    0.025
+   ],
+   "pos": [
+    -0.019999999999999997,
+    0.17,
+    0.02
+   ],
+   "color": "#2a1408"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.025,
+    0.02,
+    0.025
+   ],
+   "pos": [
+    0.020000000000000004,
+    0.17,
+    -0.02
+   ],
+   "color": "#2a1408"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.025,
+    0.02,
+    0.025
+   ],
+   "pos": [
+    0.06,
+    0.17,
+    0.02
+   ],
+   "color": "#2a1408"
+  }
+ ]
+}

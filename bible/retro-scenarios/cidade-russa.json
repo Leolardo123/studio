@@ -1,0 +1,14 @@
+{
+ "id": "cidade-russa",
+ "name": "Cidade russa no inverno",
+ "description": "Cidade com prédios baixos sob neve, de manhã.",
+ "palette": {},
+ "source": "episodio:missao-dart-asteroide",
+ "env": {
+  "name": "Cidade russa no inverno",
+  "description": "Cidade com prédios baixos sob neve, de manhã.",
+  "preset": "city",
+  "time": "dawn",
+  "weather": "snow"
+ }
+}

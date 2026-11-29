@@ -1,0 +1,11 @@
+{
+ "id": "farm",
+ "name": "Fazenda",
+ "description": "Plantações em retalhos, celeiro, silo, moinho, fardos e estrada com postes.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "farm"
+ }
+}

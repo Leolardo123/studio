@@ -1,0 +1,13 @@
+{
+ "id": "vale-da-falha",
+ "name": "Vale da falha",
+ "description": "Cânion de rocha estratificada: a falha corre pelo meio do vale.",
+ "palette": {},
+ "source": "episodio:falha-de-san-andreas-v2",
+ "env": {
+  "name": "Vale da falha",
+  "description": "Cânion de rocha estratificada: a falha corre pelo meio do vale.",
+  "preset": "canyon",
+  "time": "dusk"
+ }
+}

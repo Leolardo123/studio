@@ -3,6 +3,8 @@ import { createRoot } from "react-dom/client";
 import { Player, PlayerRef } from "@remotion/player";
 import data from "../generated/data.json";
 import { Episode } from "../engine/episode";
+import { Preview } from "../engine/preview";
+import { LookPreview } from "../explainer/episode";
 import "./editor.css";
 
 /* Editor de vídeo embutido: Remotion Player + timeline. Fala com o servidor local do app (main.js) via /api. */
@@ -370,4 +372,50 @@ const PreviewHost: React.FC = () => {
   );
 };
 
-createRoot(document.getElementById("root")!).render(q.get("mode") === "preview" ? <PreviewHost /> : <App />);
+/* ---- modo modelo (?mode=model&kind=characters|scenarios|styles|looks&id=…): janela de prévia do app ----
+   Player em loop com a composição Preview (ou LookPreview); o host manda {type:"orbit",yaw,zoom} ao arrastar. Enquadramento como scripts/preview.mjs. */
+const ModelHost: React.FC = () => {
+  const kind = q.get("kind") || "characters", id = q.get("id") || "";
+  const [bible, setBible] = useState<any>(null);
+  const [view, setView] = useState({ yaw: 0, zoom: 1 });
+  const [err, setErr] = useState("");
+  useEffect(() => { api("/api/bible").then((j) => { (data as any).bible = j.bible; (data as any).config = j.config; setBible(j.bible); }).catch((e) => setErr(String(e.message || e))); }, []);
+  useEffect(() => {
+    const on = (e: MessageEvent) => { const m: any = e.data || {}; if (m.type === "orbit") setView({ yaw: Number(m.yaw) || 0, zoom: Math.max(0.3, Math.min(4, Number(m.zoom) || 1)) }); };
+    window.addEventListener("message", on);
+    try { window.parent.postMessage({ type: "preview-ready" }, "*"); } catch {}
+    return () => window.removeEventListener("message", on);
+  }, []);
+  const props = useMemo(() => {
+    if (!bible) return null;
+    const ids = (k: string) => Object.keys(bible[k] || {}), pick = (k: string, pref: string) => (ids(k).includes(pref) ? pref : ids(k)[0]);
+    if (kind === "looks") return { look: id };
+    const extent = (c: string) => {
+      const j = bible.characters?.[c]?.joints || {}, world: any = {};
+      const at = (n: string): number[] => (world[n] ??= j[n].parent ? at(j[n].parent).map((v: number, i: number) => v + j[n].pos[i]) : [...j[n].pos]);
+      let h = 0, w = 0; for (const n of Object.keys(j)) { const p = at(n); h = Math.max(h, p[1]); w = Math.max(w, Math.abs(p[0]), Math.abs(p[2])); }
+      return { h: Math.max(h, 0.3), w: Math.max(w, 0.2) };
+    };
+    const frame = (c: string) => { const { h, w } = extent(c), size = Math.max(h * 1.15, w * 1.5); return { dist: size * 2.3 + 1, camY: h * 0.6, lookY: h * 0.45 }; };
+    const base: any = { scenario: pick("scenarios", "campina-ensolarada"), style: pick("styles", "lowpoly-dia"), chars: [], yaw: 35 };
+    if (kind === "characters") Object.assign(base, { chars: [id] }, frame(id));
+    else if (kind === "scenarios") Object.assign(base, { scenario: id, dist: 16, camY: 3.2, lookY: 1.6 });
+    else { const c = pick("characters", "raposa-guia"); Object.assign(base, { style: id, chars: c ? [c] : [] }, c ? frame(c) : {}); }
+    return base;
+  }, [bible, kind, id]);
+  if (err) return <div className="boot">✗ {err}</div>;
+  if (!props) return <div className="boot">Carregando…</div>;
+  const look = kind === "looks";
+  const inputProps = look ? props : { ...props, camYaw: view.yaw, dist: props.dist / view.zoom };
+  return (
+    <div style={{ width: "100vw", height: "100vh", background: "#000", display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <div style={{ aspectRatio: "1080/1920", height: "100%", maxWidth: "100%" }}>
+        <Player component={(look ? LookPreview : Preview) as any} inputProps={inputProps} durationInFrames={90} fps={30} compositionWidth={1080} compositionHeight={1920}
+          style={{ width: "100%", height: "100%" }} acknowledgeRemotionLicense autoPlay loop initiallyMuted controls={false} clickToPlay={false} />
+      </div>
+    </div>
+  );
+};
+
+const MODE = q.get("mode");
+createRoot(document.getElementById("root")!).render(MODE === "preview" ? <PreviewHost /> : MODE === "model" ? <ModelHost /> : <App />);

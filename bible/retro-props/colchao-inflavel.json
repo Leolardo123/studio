@@ -1,0 +1,113 @@
+{
+ "id": "colchao-inflavel",
+ "name": "Colchão inflável",
+ "description": "Colchão inflável azul com gomos e travesseiro.",
+ "palette": {
+  "0": "#2f6ad8",
+  "1": "#5a8ae8",
+  "2": "#5a8ae8",
+  "3": "#5a8ae8",
+  "4": "#5a8ae8"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    1,
+    0.26,
+    2
+   ],
+   "pos": [
+    0,
+    0.13,
+    0
+   ],
+   "color": "#2f6ad8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.96,
+    0.05,
+    0.08
+   ],
+   "pos": [
+    0,
+    0.27,
+    -0.8
+   ],
+   "color": "#5a8ae8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.96,
+    0.05,
+    0.08
+   ],
+   "pos": [
+    0,
+    0.27,
+    -0.4
+   ],
+   "color": "#5a8ae8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.96,
+    0.05,
+    0.08
+   ],
+   "pos": [
+    0,
+    0.27,
+    0
+   ],
+   "color": "#5a8ae8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.96,
+    0.05,
+    0.08
+   ],
+   "pos": [
+    0,
+    0.27,
+    0.40000000000000013
+   ],
+   "color": "#5a8ae8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.96,
+    0.05,
+    0.08
+   ],
+   "pos": [
+    0,
+    0.27,
+    0.8
+   ],
+   "color": "#5a8ae8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.12,
+    0.35
+   ],
+   "pos": [
+    0,
+    0.32,
+    -0.75
+   ],
+   "color": "#f2f2f2"
+  }
+ ]
+}

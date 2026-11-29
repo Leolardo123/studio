@@ -1,0 +1,30 @@
+{
+ "id": "faixa-base",
+ "name": "Faixa de base",
+ "description": "Trecho de estrada com base de brita compactada.",
+ "palette": {
+  "0": "#b8b0a4"
+ },
+ "source": "episodio:processo-do-asfalto",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    5,
+    0.2,
+    10
+   ],
+   "pos": [
+    0,
+    0.1,
+    0
+   ],
+   "color": "#b8b0a4",
+   "tex": "cobble",
+   "tile": [
+    3,
+    6
+   ]
+  }
+ ]
+}

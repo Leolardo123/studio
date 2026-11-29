@@ -1,0 +1,21 @@
+{
+ "id": "terras-raras-do-brasil-mapa-mesa",
+ "name": "Mesa de mapa",
+ "description": "Fundo escuro para mapas reais.",
+ "palette": {},
+ "source": "episodio:terras-raras-do-brasil",
+ "env": {
+  "name": "Mesa de mapa",
+  "description": "Fundo escuro para mapas reais.",
+  "preset": "space",
+  "terrain": null,
+  "backdrop": null,
+  "ground": {
+   "tex": "checker",
+   "tile": 40,
+   "size": 160,
+   "color": "#10241a"
+  },
+  "scatter": []
+ }
+}

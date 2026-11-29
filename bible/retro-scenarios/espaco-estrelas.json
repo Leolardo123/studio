@@ -1,0 +1,12 @@
+{
+ "id": "espaco-estrelas",
+ "name": "Espaço com estrelas",
+ "description": "Espaço profundo, estrelas e a Terra ao fundo.",
+ "palette": {},
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "env": {
+  "name": "Espaço com estrelas",
+  "description": "Espaço profundo, estrelas e a Terra ao fundo.",
+  "preset": "space"
+ }
+}

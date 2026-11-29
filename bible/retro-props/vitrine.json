@@ -1,0 +1,40 @@
+{
+ "id": "vitrine",
+ "name": "Vitrine",
+ "description": "Pedestal com tampo de vidro.",
+ "palette": {
+  "0": "#e8dcc0",
+  "1": "#5a3a2a"
+ },
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    1.4,
+    1,
+    1
+   ],
+   "pos": [
+    0,
+    0.5,
+    0
+   ],
+   "color": "#e8dcc0"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.5,
+    0.08,
+    1.1
+   ],
+   "pos": [
+    0,
+    1.04,
+    0
+   ],
+   "color": "#5a3a2a"
+  }
+ ]
+}

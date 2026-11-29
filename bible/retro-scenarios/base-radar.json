@@ -1,0 +1,220 @@
+{
+ "id": "base-radar",
+ "name": "Base de radar no deserto",
+ "description": "Base militar no deserto ao entardecer: radar de prato girando, lançador de mísseis, antena, galpões, caminhão, cerca e operadores.",
+ "palette": {},
+ "source": "episodio:atrasado-para-casa",
+ "env": {
+  "name": "Base de radar no deserto",
+  "description": "Base militar no deserto ao entardecer: radar de prato girando, lançador de mísseis, antena, galpões, caminhão, cerca e operadores.",
+  "preset": "desert",
+  "time": "dusk",
+  "terrain": {
+   "type": "dunes",
+   "flat": 22
+  },
+  "backdrop": [
+   "dunes",
+   "mesas"
+  ],
+  "props": [
+   {
+    "id": "radar",
+    "type": "radar-girando",
+    "pos": [
+     -3.5,
+     0,
+     -5
+    ]
+   },
+   {
+    "type": "lancador-misseis",
+    "pos": [
+     2.4,
+     0,
+     -2.2
+    ],
+    "rot": -20
+   },
+   {
+    "type": "antenna",
+    "pos": [
+     -9,
+     0,
+     -10
+    ]
+   },
+   {
+    "type": "building2",
+    "pos": [
+     8,
+     0,
+     -10
+    ],
+    "s": 1.1
+   },
+   {
+    "type": "building2",
+    "pos": [
+     -12,
+     0,
+     -4
+    ],
+    "s": 0.9
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -10,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -7.6,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -5.2,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -2.8,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     -0.4,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     2,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     4.4,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     6.8,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "fence",
+    "pos": [
+     9.2,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "crate",
+    "pos": [
+     4.6,
+     0,
+     0.4
+    ],
+    "s": 0.8
+   },
+   {
+    "type": "crate",
+    "pos": [
+     5.3,
+     0,
+     0.9
+    ],
+    "s": 0.6
+   },
+   {
+    "type": "truck",
+    "pos": [
+     -6,
+     0,
+     0.5
+    ],
+    "rot": 90
+   },
+   {
+    "type": "person_bg",
+    "pos": [
+     -1.5,
+     0,
+     0.6
+    ]
+   },
+   {
+    "type": "person_bg",
+    "pos": [
+     5.5,
+     0,
+     -4
+    ]
+   },
+   {
+    "type": "person_bg",
+    "pos": [
+     -7,
+     0,
+     -2
+    ]
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     0.4,
+     0,
+     2.6
+    ]
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     -4.8,
+     0,
+     2.6
+    ]
+   }
+  ],
+  "fx": [
+   {
+    "type": "dust",
+    "at": [
+     0,
+     0.2,
+     0
+    ],
+    "n": 4,
+    "size": 0.8,
+    "spread": 8,
+    "rise": 0.4
+   }
+  ]
+ }
+}

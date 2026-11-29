@@ -1,0 +1,10 @@
+{
+ "id": "blackboard",
+ "name": "Quadro-negro",
+ "description": "Quadro verde com escrita e gráfico em giz.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "blackboard",
+ "options": {}
+}

@@ -1,0 +1,66 @@
+{
+ "id": "asteroide",
+ "name": "Asteroide",
+ "description": "Rocha espacial irregular e cinzenta.",
+ "palette": {
+  "0": "#8a8680",
+  "1": "#8a8076",
+  "2": "#6a6058",
+  "3": "#7a7066"
+ },
+ "source": "episodio:missao-dart-asteroide",
+ "parts": [
+  {
+   "shape": "ico",
+   "size": [
+    1.2,
+    1
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#8a8680"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.7,
+    1
+   ],
+   "pos": [
+    0.8,
+    0.4,
+    0.3
+   ],
+   "color": "#8a8076"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.6,
+    1
+   ],
+   "pos": [
+    -0.7,
+    -0.3,
+    0.4
+   ],
+   "color": "#6a6058"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.5,
+    1
+   ],
+   "pos": [
+    0.2,
+    0.8,
+    -0.5
+   ],
+   "color": "#7a7066"
+  }
+ ]
+}

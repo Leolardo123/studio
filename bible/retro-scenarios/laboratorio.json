@@ -1,0 +1,12 @@
+{
+ "id": "laboratorio",
+ "name": "Laboratório",
+ "description": "Laboratório de eletrônica com bancadas.",
+ "palette": {},
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "env": {
+  "name": "Laboratório",
+  "description": "Laboratório de eletrônica com bancadas.",
+  "preset": "lab"
+ }
+}

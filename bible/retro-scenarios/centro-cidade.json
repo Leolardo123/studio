@@ -1,0 +1,13 @@
+{
+ "id": "centro-cidade",
+ "name": "Centro da cidade",
+ "description": "Centro com prédios altos e banco de colunas, de dia.",
+ "palette": {},
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "env": {
+  "name": "Centro da cidade",
+  "description": "Centro com prédios altos e banco de colunas, de dia.",
+  "preset": "city",
+  "time": "day"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "poca-rua",
+ "name": "Poça na rua",
+ "description": "Poça redonda de água da chuva.",
+ "palette": {
+  "0": "#7ab0d8"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    1,
+    1,
+    0.02,
+    14
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#7ab0d8",
+   "tex": "water",
+   "tile": [
+    2,
+    2
+   ]
+  }
+ ]
+}

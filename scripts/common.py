@@ -111,6 +111,8 @@ def resolve_profile(ep, cfg):
     """Perfil de voz do episódio: episode.voice.profile -> bible/voices/<id>.json; senão voice.default.json; senão o bloco `voice` antigo (ElevenLabs).
     Campos do episode.voice (speed, model, id...) sobrescrevem o perfil. Retorna dict com provider, voiceId, model, ..., creditsPerChar e `legacy` (True = formato antigo)."""
     ev = dict(ep.get("voice") or {})
+    if ev.get("provider") == "proprio":      # áudio próprio: o usuário grava/gera a narração e envia o arquivo (voice.py só alinha as palavras)
+        return {"provider": "proprio", "voiceId": "audio-proprio", "legacy": False, "creditsPerChar": 0}
     pid = ev.pop("profile", None)
     if not pid:
         try:
@@ -124,9 +126,14 @@ def resolve_profile(ep, cfg):
         if not f.exists():
             sys.exit(f"Perfil de voz '{pid}' não existe em bible/voices/")
         prof = json.loads(f.read_text(encoding="utf-8"))
-        prof = {**prof, **{k: v for k, v in ev.items() if k != "id"}}
-        if ev.get("id"):
-            prof["voiceId"] = ev["id"]
+        prof = {**prof, **{k: v for k, v in ev.items() if k not in ("id", "override")}}
+        # trocar a voz do perfil exige "override": true no episode.voice (evita a IA substituir a voz escolhida por uma genérica sem o usuário saber)
+        if ev.get("id") and ev["id"] != prof.get("voiceId"):
+            if ev.get("override") is True:
+                prof["voiceId"] = ev["id"]
+                print(f"voz: o episódio troca a voz do perfil '{pid}' por {ev['id']} (override)", file=sys.stderr)
+            else:
+                print(f"voz: AVISO: episode.voice.id={ev['id']} ignorado; usando a voz do perfil '{pid}' ({prof.get('voiceId')}). Para trocar de voz, troque o perfil no app.", file=sys.stderr)
         prof["profile"] = pid
         prof["legacy"] = False
     else:

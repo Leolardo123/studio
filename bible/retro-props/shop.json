@@ -1,0 +1,10 @@
+{
+ "id": "shop",
+ "name": "Loja",
+ "description": "Sobrado de tijolos com toldo listrado, vitrine e porta.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "shop",
+ "options": {}
+}

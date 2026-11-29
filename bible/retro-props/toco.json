@@ -1,0 +1,44 @@
+{
+ "id": "toco",
+ "name": "Toco de árvore cortada",
+ "description": "Toco de tronco com o anel claro do corte.",
+ "palette": {
+  "0": "#6a4528",
+  "1": "#e0b880"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.42,
+    0.55,
+    0.6,
+    7
+   ],
+   "pos": [
+    0,
+    0.3,
+    0
+   ],
+   "color": "#6a4528",
+   "tex": "wood"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.41,
+    0.41,
+    0.02,
+    7
+   ],
+   "pos": [
+    0,
+    0.61,
+    0
+   ],
+   "color": "#e0b880",
+   "basic": true
+  }
+ ]
+}

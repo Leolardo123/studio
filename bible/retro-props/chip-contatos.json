@@ -1,0 +1,163 @@
+{
+ "id": "chip-contatos",
+ "name": "Placa com contatos de ouro",
+ "description": "Placa verde de circuito com fileira de contatos dourados.",
+ "palette": {
+  "0": "#2f7a3a",
+  "1": "#1c1c20",
+  "2": "#f2c230",
+  "3": "#f2c230",
+  "4": "#f2c230"
+ },
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    1.6,
+    0.06,
+    0.9
+   ],
+   "pos": [
+    0,
+    0.4,
+    0
+   ],
+   "color": "#2f7a3a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.08,
+    0.5
+   ],
+   "pos": [
+    0,
+    0.46,
+    0.05
+   ],
+   "color": "#1c1c20"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.07,
+    0.18
+   ],
+   "pos": [
+    -0.56,
+    0.45,
+    -0.38
+   ],
+   "color": "#f2c230",
+   "emissive": "#7a5a00"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.07,
+    0.18
+   ],
+   "pos": [
+    -0.4,
+    0.45,
+    -0.38
+   ],
+   "color": "#f2c230",
+   "emissive": "#7a5a00"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.07,
+    0.18
+   ],
+   "pos": [
+    -0.24000000000000005,
+    0.45,
+    -0.38
+   ],
+   "color": "#f2c230",
+   "emissive": "#7a5a00"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.07,
+    0.18
+   ],
+   "pos": [
+    -0.08000000000000007,
+    0.45,
+    -0.38
+   ],
+   "color": "#f2c230",
+   "emissive": "#7a5a00"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.07,
+    0.18
+   ],
+   "pos": [
+    0.07999999999999996,
+    0.45,
+    -0.38
+   ],
+   "color": "#f2c230",
+   "emissive": "#7a5a00"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.07,
+    0.18
+   ],
+   "pos": [
+    0.24,
+    0.45,
+    -0.38
+   ],
+   "color": "#f2c230",
+   "emissive": "#7a5a00"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.07,
+    0.18
+   ],
+   "pos": [
+    0.3999999999999999,
+    0.45,
+    -0.38
+   ],
+   "color": "#f2c230",
+   "emissive": "#7a5a00"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.07,
+    0.18
+   ],
+   "pos": [
+    0.56,
+    0.45,
+    -0.38
+   ],
+   "color": "#f2c230",
+   "emissive": "#7a5a00"
+  }
+ ]
+}

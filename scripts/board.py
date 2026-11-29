@@ -1,7 +1,16 @@
 #!/usr/bin/env python3
 """Monta out/<slug>/storyboard.jpg: um still legendado por shot (requer Pillow)."""
 import json, sys
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFont
+
+
+def _font(size=15):
+    for f in ("/usr/share/fonts/TTF/DejaVuSans.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "/usr/share/fonts/dejavu/DejaVuSans.ttf"):
+        try:
+            return ImageFont.truetype(f, size)
+        except OSError:
+            pass
+    return ImageFont.load_default()   # sem TTF: fonte bitmap (sem acentos)
 from common import ROOT, load_config, load_episode, out_dir, episode_dir
 
 
@@ -9,7 +18,8 @@ def board_cartoon(slug):
     board = out_dir(slug) / "board"
     idx = json.loads((board / "index.json").read_text())
     ep = load_episode(slug)
-    phr = json.loads((ROOT / ("retro" if ep.get("engine") == "retro" else "cartoon") / slug / "work" / "phrases.json").read_text())["phrases"]
+    eng = ep.get("engine") if ep.get("engine") in ("retro", "cartoon") or (ROOT / str(ep.get("engine")) / slug / "work" / "phrases.json").exists() else "cartoon"
+    phr = json.loads((ROOT / eng / slug / "work" / "phrases.json").read_text())["phrases"]
     cells = []
     for s in idx["shots"]:
         f = board / f"{s['id']}.jpg"
@@ -26,7 +36,7 @@ def board_cartoon(slug):
     for i, (im, label) in enumerate(cells):
         x, y = (i % cols) * tw, (i // cols) * (th + cap)
         sheet.paste(im.resize((tw, th)), (x, y))
-        d.text((x + 6, y + th + 4), label[:42], fill=(235, 235, 235))
+        d.text((x + 6, y + th + 4), label[:30], fill=(235, 235, 235), font=_font(13)); d.text((x + 6, y + th + 24), label[30:62], fill=(200, 200, 200), font=_font(13))
     out = out_dir(slug) / "storyboard.jpg"
     sheet.save(out, quality=88)
     print("storyboard:", out)
@@ -34,7 +44,8 @@ def board_cartoon(slug):
 
 def main():
     slug = sys.argv[1]
-    if load_episode(slug).get("engine") in ("cartoon", "retro"):
+    eng = load_episode(slug).get("engine")
+    if eng in ("cartoon", "retro") or (eng and (ROOT / eng / slug / "work" / "phrases.json").exists()):
         return board_cartoon(slug)
     ep, tl = load_episode(slug), json.loads((episode_dir(slug) / "timeline.json").read_text())
     board = out_dir(slug) / "board"
@@ -56,7 +67,7 @@ def main():
     for i, (im, label) in enumerate(cells):
         x, y = (i % cols) * tw, (i // cols) * (th + cap)
         sheet.paste(im.resize((tw, th)), (x, y))
-        d.text((x + 6, y + th + 4), label[:60], fill=(235, 235, 235))
+        d.text((x + 6, y + th + 4), label[:60], fill=(235, 235, 235), font=_font())
     out = out_dir(slug) / "storyboard.jpg"
     sheet.save(out, quality=88)
     print("storyboard:", out)

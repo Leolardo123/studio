@@ -1,0 +1,40 @@
+{
+ "id": "dinheiro",
+ "name": "Dinheiro em espécie",
+ "description": "Maço de notas.",
+ "palette": {
+  "0": "#5a9a5a",
+  "1": "#f0e0a0"
+ },
+ "source": "episodio:preparados-para-o-apagao",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    0.16
+   ],
+   "pos": [
+    0,
+    0.03,
+    0
+   ],
+   "color": "#5a9a5a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    0.065,
+    0.17
+   ],
+   "pos": [
+    0,
+    0.03,
+    0
+   ],
+   "color": "#f0e0a0"
+  }
+ ]
+}

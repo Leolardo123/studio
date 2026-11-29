@@ -1,0 +1,27 @@
+{
+ "id": "robo-que-corre-sem-eletronica-engenheira",
+ "name": "Engenheira",
+ "description": "Personagem do episódio robo-que-corre-sem-eletronica.",
+ "palette": {
+  "skin": "#c98a5a",
+  "body": "#eef0f4",
+  "legs": "#2f3f6a",
+  "hair": "#2a1a12",
+  "accent": "#3ff0ff"
+ },
+ "source": "episodio:robo-que-corre-sem-eletronica",
+ "def": {
+  "skin": "#c98a5a",
+  "outfit": "labcoat",
+  "body": "#eef0f4",
+  "accent": "#3ff0ff",
+  "legs": "#2f3f6a",
+  "hairStyle": "bun",
+  "hair": "#2a1a12",
+  "build": "slim",
+  "accessories": [
+   "glasses",
+   "badge"
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "observatorio",
+ "name": "Observatório na montanha",
+ "description": "Topo de montanha à noite com cúpula de telescópio.",
+ "palette": {},
+ "source": "episodio:missao-dart-asteroide",
+ "env": {
+  "name": "Observatório na montanha",
+  "description": "Topo de montanha à noite com cúpula de telescópio.",
+  "preset": "mountains",
+  "time": "night"
+ }
+}

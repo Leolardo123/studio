@@ -1,0 +1,141 @@
+{
+ "id": "jupiter-gigante",
+ "name": "Júpiter gigante",
+ "description": "Júpiter com faixas creme e marrom e a Grande Mancha Vermelha.",
+ "palette": {
+  "0": "#e0b07a",
+  "1": "#c88a5a",
+  "2": "#f0d8b0",
+  "3": "#b8784a",
+  "4": "#f0d0a0"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    1,
+    28,
+    18
+   ],
+   "color": "#e0b07a",
+   "emissive": "#9a7048"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.797,
+    0.797,
+    0.13,
+    24
+   ],
+   "pos": [
+    0,
+    0.62,
+    0
+   ],
+   "color": "#c88a5a",
+   "emissive": "#c88a5a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.972,
+    0.972,
+    0.13,
+    24
+   ],
+   "pos": [
+    0,
+    0.28,
+    0
+   ],
+   "color": "#f0d8b0",
+   "emissive": "#f0d8b0"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    1.011,
+    1.011,
+    0.13,
+    24
+   ],
+   "pos": [
+    0,
+    0.05,
+    0
+   ],
+   "color": "#b8784a",
+   "emissive": "#b8784a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.987,
+    0.987,
+    0.13,
+    24
+   ],
+   "pos": [
+    0,
+    -0.22,
+    0
+   ],
+   "color": "#f0d0a0",
+   "emissive": "#f0d0a0"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.889,
+    0.889,
+    0.13,
+    24
+   ],
+   "pos": [
+    0,
+    -0.48,
+    0
+   ],
+   "color": "#a86a40",
+   "emissive": "#a86a40"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.673,
+    0.673,
+    0.13,
+    24
+   ],
+   "pos": [
+    0,
+    -0.75,
+    0
+   ],
+   "color": "#d8a878",
+   "emissive": "#d8a878"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.18,
+    10,
+    8
+   ],
+   "pos": [
+    0.45,
+    -0.36,
+    0.83
+   ],
+   "scale": [
+    1.6,
+    0.9,
+    0.5
+   ],
+   "color": "#c8402a",
+   "emissive": "#8a2a1a"
+  }
+ ]
+}

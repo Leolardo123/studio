@@ -1,0 +1,30 @@
+{
+ "id": "voce-barba",
+ "name": "Você, dia 20+",
+ "description": "Protagonista com barba de semanas e capacete de bicicleta.",
+ "palette": {
+  "skin": "#f0c39a",
+  "body": "#c8642a",
+  "legs": "#2f3f8f",
+  "hair": "#3a2418",
+  "accent": "#2fb8e8"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "def": {
+  "name": "Você, dia 20+",
+  "description": "Protagonista com barba de semanas e capacete de bicicleta.",
+  "skin": "#f0c39a",
+  "body": "#c8642a",
+  "legs": "#2f3f8f",
+  "hair": "#3a2418",
+  "accent": "#2fb8e8",
+  "shoes": "#d8d4c8",
+  "build": "average",
+  "outfit": "hoodie",
+  "hairStyle": "spiky",
+  "hat": "helmet",
+  "accessories": [
+   "beard"
+  ]
+ }
+}

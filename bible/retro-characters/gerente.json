@@ -1,0 +1,30 @@
+{
+ "id": "gerente",
+ "name": "Gerente do mercado",
+ "description": "Gerente de colete verde da loja, careca, óculos e crachá.",
+ "palette": {
+  "skin": "#c98a5a",
+  "body": "#2f8a4a",
+  "legs": "#30343c",
+  "hair": "#1c1c20",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "def": {
+  "name": "Gerente do mercado",
+  "description": "Gerente de colete verde da loja, careca, óculos e crachá.",
+  "skin": "#c98a5a",
+  "body": "#2f8a4a",
+  "legs": "#30343c",
+  "hair": "#1c1c20",
+  "accent": "#ffd93b",
+  "shoes": "#1c1c20",
+  "build": "chubby",
+  "outfit": "vest",
+  "hairStyle": "bald",
+  "accessories": [
+   "glasses",
+   "badge"
+  ]
+ }
+}

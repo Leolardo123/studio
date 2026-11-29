@@ -1,0 +1,129 @@
+{
+ "id": "chocolate",
+ "name": "Pilha de chocolates",
+ "description": "Barras de chocolate empilhadas.",
+ "palette": {
+  "0": "#c83a2a",
+  "1": "#6a3a1a",
+  "2": "#c83a2a",
+  "3": "#6a3a1a",
+  "4": "#c83a2a"
+ },
+ "source": "episodio:preparados-para-o-apagao",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.36,
+    0.05,
+    0.16
+   ],
+   "pos": [
+    -0.1,
+    0.025,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "color": "#c83a2a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.36,
+    0.05,
+    0.16
+   ],
+   "pos": [
+    0.1,
+    0.025,
+    0
+   ],
+   "rot": [
+    0,
+    20,
+    0
+   ],
+   "color": "#6a3a1a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.36,
+    0.05,
+    0.16
+   ],
+   "pos": [
+    -0.1,
+    0.07500000000000001,
+    0
+   ],
+   "rot": [
+    0,
+    40,
+    0
+   ],
+   "color": "#c83a2a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.36,
+    0.05,
+    0.16
+   ],
+   "pos": [
+    0.1,
+    0.07500000000000001,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "color": "#6a3a1a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.36,
+    0.05,
+    0.16
+   ],
+   "pos": [
+    -0.1,
+    0.125,
+    0
+   ],
+   "rot": [
+    0,
+    20,
+    0
+   ],
+   "color": "#c83a2a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.36,
+    0.05,
+    0.16
+   ],
+   "pos": [
+    0.1,
+    0.125,
+    0
+   ],
+   "rot": [
+    0,
+    40,
+    0
+   ],
+   "color": "#6a3a1a"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "lab-robotica",
+ "name": "Laboratório de robótica",
+ "description": "Laboratório com impressora 3D grande, bancada de testes, compressor de ar, quadro com desenhos de pernas e prateleiras.",
+ "palette": {},
+ "source": "episodio:robo-que-corre-sem-eletronica",
+ "env": {
+  "name": "Laboratório de robótica",
+  "description": "Laboratório com impressora 3D grande, bancada de testes, compressor de ar, quadro com desenhos de pernas e prateleiras.",
+  "preset": "lab",
+  "layout": {
+   "type": "interior",
+   "kind": "lab",
+   "w": 12,
+   "d": 10
+  },
+  "props": [
+   {
+    "id": "imp",
+    "type": "impressora-3d",
+    "pos": [
+     -2.4,
+     0,
+     -2.6
+    ]
+   },
+   {
+    "id": "bancada",
+    "type": "table",
+    "pos": [
+     1.2,
+     0,
+     0.8
+    ],
+    "s": 1.2
+   },
+   {
+    "type": "compressor",
+    "pos": [
+     4.2,
+     0,
+     -3.2
+    ],
+    "rot": -20
+   },
+   {
+    "type": "blackboard",
+    "pos": [
+     1.6,
+     0,
+     -4.6
+    ]
+   },
+   {
+    "type": "shelf",
+    "pos": [
+     -5.2,
+     0,
+     -3
+    ]
+   },
+   {
+    "type": "plant",
+    "pos": [
+     -5,
+     0,
+     2.6
+    ]
+   },
+   {
+    "type": "desk",
+    "pos": [
+     4.4,
+     0,
+     1.6
+    ],
+    "rot": -90
+   },
+   {
+    "type": "chair",
+    "pos": [
+     3.6,
+     0,
+     2.2
+    ]
+   }
+  ],
+  "fx": [
+   {
+    "type": "steam",
+    "at": [
+     -2.4,
+     1.5,
+     -2.6
+    ],
+    "n": 3,
+    "size": 0.3,
+    "rise": 0.5,
+    "opacity": 0.25
+   }
+  ]
+ }
+}

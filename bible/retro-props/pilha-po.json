@@ -1,0 +1,25 @@
+{
+ "id": "pilha-po",
+ "name": "Pilha de pó de pedra",
+ "description": "Monte baixo de pó de pedra.",
+ "palette": {
+  "0": "#d8d2c6"
+ },
+ "source": "episodio:processo-do-asfalto",
+ "parts": [
+  {
+   "shape": "cone",
+   "size": [
+    1.4,
+    0.8,
+    9
+   ],
+   "pos": [
+    0,
+    0.4,
+    0
+   ],
+   "color": "#d8d2c6"
+  }
+ ]
+}

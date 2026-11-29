@@ -1,0 +1,52 @@
+{
+ "id": "meteorito",
+ "name": "Meteorito",
+ "description": "Rocha espacial escura, irregular, com crosta queimada.",
+ "palette": {
+  "0": "#3a3430",
+  "1": "#4a4038",
+  "2": "#2a2622"
+ },
+ "source": "episodio:lego-poeira-da-lua",
+ "parts": [
+  {
+   "shape": "ico",
+   "size": [
+    0.8,
+    0
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#3a3430"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.45,
+    0
+   ],
+   "pos": [
+    0.5,
+    0.25,
+    0.2
+   ],
+   "color": "#4a4038"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.35,
+    0
+   ],
+   "pos": [
+    -0.4,
+    -0.3,
+    0.3
+   ],
+   "color": "#2a2622"
+  }
+ ]
+}

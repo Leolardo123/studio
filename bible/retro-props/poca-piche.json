@@ -1,0 +1,45 @@
+{
+ "id": "poca-piche",
+ "name": "Poça de piche",
+ "description": "Gota preta e brilhante de ligante asfáltico.",
+ "palette": {
+  "0": "#16141a",
+  "1": "#6a6a80"
+ },
+ "source": "episodio:processo-do-asfalto",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    1,
+    10,
+    6
+   ],
+   "pos": [
+    0,
+    0.15,
+    0
+   ],
+   "scale": [
+    1.6,
+    0.35,
+    1.2
+   ],
+   "color": "#16141a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.25,
+    8,
+    6
+   ],
+   "pos": [
+    -0.4,
+    0.35,
+    0.3
+   ],
+   "color": "#6a6a80"
+  }
+ ]
+}

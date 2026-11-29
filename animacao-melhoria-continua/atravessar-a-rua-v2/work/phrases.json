@@ -1,0 +1,267 @@
+{
+ "duration": 101.36,
+ "fps": 30,
+ "total": 3065,
+ "phrases": [
+  {
+   "text": "Você precisa atravessar a rua,",
+   "f0": 0,
+   "f1": 44
+  },
+  {
+   "text": "mas os carros não param de passar.",
+   "f0": 49,
+   "f1": 98
+  },
+  {
+   "text": "No fim,",
+   "f0": 108,
+   "f1": 118
+  },
+  {
+   "text": "essa travessia vai passar por cima do asfalto.",
+   "f0": 124,
+   "f1": 189
+  },
+  {
+   "text": "E no caminho,",
+   "f0": 192,
+   "f1": 211
+  },
+  {
+   "text": "uma das peças explode.",
+   "f0": 218,
+   "f1": 249
+  },
+  {
+   "text": "Então você coloca umas pedras no meio da rua,",
+   "f0": 256,
+   "f1": 327
+  },
+  {
+   "text": "formando uma passagem mais alta.",
+   "f0": 333,
+   "f1": 378
+  },
+  {
+   "text": "Quem chega perto precisa frear.",
+   "f0": 385,
+   "f1": 433
+  },
+  {
+   "text": "Essa é a primeira travessia elevada.",
+   "f0": 440,
+   "f1": 499
+  },
+  {
+   "text": "Pompeia já usava pedras assim há quase dois mil anos.",
+   "f0": 506,
+   "f1": 594
+  },
+  {
+   "text": "Mas alguns motoristas passam direto mesmo assim.",
+   "f0": 601,
+   "f1": 676
+  },
+  {
+   "text": "Então você pinta duas linhas brancas no asfalto,",
+   "f0": 682,
+   "f1": 760
+  },
+  {
+   "text": "mostrando onde as pessoas atravessam.",
+   "f0": 765,
+   "f1": 818
+  },
+  {
+   "text": "Agora dá para ver o lugar de longe.",
+   "f0": 824,
+   "f1": 874
+  },
+  {
+   "text": "Essa é a faixa de pedestres.",
+   "f0": 874,
+   "f1": 929
+  },
+  {
+   "text": "As listras de zebra só vieram em 1951,",
+   "f0": 933,
+   "f1": 1036
+  },
+  {
+   "text": "na Inglaterra.",
+   "f0": 1041,
+   "f1": 1058
+  },
+  {
+   "text": "Só que,",
+   "f0": 1065,
+   "f1": 1077
+  },
+  {
+   "text": "em rua movimentada,",
+   "f0": 1083,
+   "f1": 1110
+  },
+  {
+   "text": "a faixa não segura ninguém.",
+   "f0": 1113,
+   "f1": 1152
+  },
+  {
+   "text": "Você põe o pé no asfalto e quase vira enfeite de para-choque.",
+   "f0": 1159,
+   "f1": 1254
+  },
+  {
+   "text": "Então você instala um poste com luzes.",
+   "f0": 1260,
+   "f1": 1321
+  },
+  {
+   "text": "Vermelho é parar,",
+   "f0": 1329,
+   "f1": 1354
+  },
+  {
+   "text": "verde é seguir,",
+   "f0": 1362,
+   "f1": 1390
+  },
+  {
+   "text": "amarelo avisa que vai mudar.",
+   "f0": 1398,
+   "f1": 1441
+  },
+  {
+   "text": "Esse é o semáforo.",
+   "f0": 1449,
+   "f1": 1483
+  },
+  {
+   "text": "O primeiro,",
+   "f0": 1486,
+   "f1": 1503
+  },
+  {
+   "text": "de Londres,",
+   "f0": 1508,
+   "f1": 1521
+  },
+  {
+   "text": "em 1868,",
+   "f0": 1523,
+   "f1": 1567
+  },
+  {
+   "text": "funcionava a gás.",
+   "f0": 1574,
+   "f1": 1607
+  },
+  {
+   "text": "Por sorte,",
+   "f0": 1612,
+   "f1": 1629
+  },
+  {
+   "text": "os veículos obedeciam.",
+   "f0": 1633,
+   "f1": 1668
+  },
+  {
+   "text": "Por azar,",
+   "f0": 1668,
+   "f1": 1690
+  },
+  {
+   "text": "um vazamento fez ele explodir em cima do policial que operava.",
+   "f0": 1693,
+   "f1": 1792
+  },
+  {
+   "text": "Mas e se a rua for larga demais?",
+   "f0": 1798,
+   "f1": 1852
+  },
+  {
+   "text": "O verde acaba antes de você chegar do outro lado.",
+   "f0": 1860,
+   "f1": 1939
+  },
+  {
+   "text": "Então você constrói uma ilhazinha no meio da pista,",
+   "f0": 1945,
+   "f1": 2028
+  },
+  {
+   "text": "para esperar o próximo verde.",
+   "f0": 2034,
+   "f1": 2073
+  },
+  {
+   "text": "Esse é o refúgio de pedestres.",
+   "f0": 2080,
+   "f1": 2130
+  },
+  {
+   "text": "Diz a lenda que o coronel que pagou o primeiro foi atropelado correndo para admirar a obra.",
+   "f0": 2137,
+   "f1": 2274
+  },
+  {
+   "text": "Só que tem avenida tão cheia que nem a ilha resolve.",
+   "f0": 2274,
+   "f1": 2361
+  },
+  {
+   "text": "Então você cava um túnel por baixo da rua.",
+   "f0": 2366,
+   "f1": 2435
+  },
+  {
+   "text": "Essa é a passagem subterrânea.",
+   "f0": 2440,
+   "f1": 2494
+  },
+  {
+   "text": "Ou,",
+   "f0": 2497,
+   "f1": 2506
+  },
+  {
+   "text": "se não quiser escavar,",
+   "f0": 2510,
+   "f1": 2541
+  },
+  {
+   "text": "faz o contrário.",
+   "f0": 2547,
+   "f1": 2568
+  },
+  {
+   "text": "Uma estrutura com escadas e rampas por cima dos carros.",
+   "f0": 2572,
+   "f1": 2662
+  },
+  {
+   "text": "Essa é a passarela de pedestres.",
+   "f0": 2667,
+   "f1": 2722
+  },
+  {
+   "text": "E aquilo que começou com umas pedras virou um sistema inteiro de engenharia para separar gente de carro.",
+   "f0": 2725,
+   "f1": 2893
+  },
+  {
+   "text": "Você finalmente chega do outro lado.",
+   "f0": 2898,
+   "f1": 2956
+  },
+  {
+   "text": "E percebe que esqueceu a carteira lá atrás.",
+   "f0": 2958,
+   "f1": 3032
+  }
+ ]
+}

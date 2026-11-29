@@ -1,0 +1,13 @@
+{
+ "id": "euclid-bilhao-de-objetos-fliperama",
+ "name": "Fliperama sem sol",
+ "description": "Grade neon do fliperama, sem o sol atrás do personagem.",
+ "palette": {},
+ "source": "episodio:euclid-bilhao-de-objetos",
+ "env": {
+  "name": "Fliperama sem sol",
+  "description": "Grade neon do fliperama, sem o sol atrás do personagem.",
+  "preset": "arcade",
+  "sun": false
+ }
+}

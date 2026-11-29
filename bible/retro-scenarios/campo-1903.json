@@ -1,0 +1,65 @@
+{
+ "id": "campo-1903",
+ "name": "Campo de pouso de 1903",
+ "description": "Fazenda em dia claro: celeiro, silo, moinho, fardos de feno e cerca; um campo aberto de grama para a decolagem do biplano.",
+ "palette": {},
+ "source": "episodio:atrasado-para-casa",
+ "env": {
+  "name": "Campo de pouso de 1903",
+  "description": "Fazenda em dia claro: celeiro, silo, moinho, fardos de feno e cerca; um campo aberto de grama para a decolagem do biplano.",
+  "preset": "farm",
+  "time": "day",
+  "backdrop": [
+   "hills",
+   "forest"
+  ],
+  "clouds": true,
+  "sun": {
+   "az": 30,
+   "el": 50
+  },
+  "props": [
+   {
+    "type": "crate",
+    "pos": [
+     3.2,
+     0,
+     2.6
+    ],
+    "s": 0.7
+   },
+   {
+    "type": "crate",
+    "pos": [
+     3.9,
+     0,
+     3
+    ],
+    "s": 0.5
+   },
+   {
+    "type": "caixa-ferramentas",
+    "pos": [
+     2.4,
+     0,
+     3.4
+    ]
+   },
+   {
+    "type": "tent",
+    "pos": [
+     -4,
+     0,
+     4
+    ],
+    "rot": 30
+   }
+  ],
+  "fx": [
+   {
+    "type": "leaves",
+    "n": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "cidade-acesa",
+ "name": "Cidade à noite, luzes acesas",
+ "description": "A cidade vazia ainda com energia: janelas, postes e semáforos acesos.",
+ "palette": {
+  "sky": "#120c2a",
+  "horizon": "#5a3050",
+  "fog": "#3a2440"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "env": {
+  "name": "Cidade à noite, luzes acesas",
+  "description": "A cidade vazia ainda com energia: janelas, postes e semáforos acesos.",
+  "preset": "night",
+  "layout": {
+   "type": "city",
+   "people": false
+  },
+  "backdrop": [
+   "city",
+   "hills"
+  ],
+  "sky": [
+   "#120c2a",
+   "#5a3050"
+  ],
+  "stars": 0.05,
+  "moon": false,
+  "fog": [
+   "#3a2440",
+   30,
+   170
+  ]
+ }
+}

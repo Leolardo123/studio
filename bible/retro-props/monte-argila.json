@@ -1,0 +1,97 @@
+{
+ "id": "monte-argila",
+ "name": "Monte de argila iônica",
+ "description": "Monte facetado de argila laranja-avermelhada recém-escavada, com base escura e torrões.",
+ "palette": {
+  "0": "#5a2412",
+  "1": "#f08a3a",
+  "2": "#ffa860",
+  "3": "#d86a2a",
+  "4": "#d86a2a"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    2.5,
+    2.7,
+    0.3,
+    9
+   ],
+   "pos": [
+    0,
+    0.15,
+    0
+   ],
+   "color": "#5a2412"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    2.4,
+    2,
+    9
+   ],
+   "pos": [
+    0,
+    1.25,
+    0
+   ],
+   "color": "#f08a3a"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    1.3,
+    1.1,
+    7
+   ],
+   "pos": [
+    1.9,
+    0.55,
+    0.9
+   ],
+   "color": "#ffa860"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.28,
+    0
+   ],
+   "pos": [
+    -1.6,
+    0.25,
+    0.9
+   ],
+   "color": "#d86a2a"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.28,
+    0
+   ],
+   "pos": [
+    1.2,
+    0.25,
+    -1.5
+   ],
+   "color": "#d86a2a"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.28,
+    0
+   ],
+   "pos": [
+    -0.6,
+    0.25,
+    2.1
+   ],
+   "color": "#d86a2a"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "geologa",
+ "name": "Geologa",
+ "description": "Personagem low poly do episódio falha-de-san-andreas-v2: chapéu/cabelo hardhat, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#c98a5a",
+  "body": "#e8a82a",
+  "legs": "#4a5a30",
+  "hair": "#2a1a12",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:falha-de-san-andreas-v2",
+ "def": {
+  "skin": "#c98a5a",
+  "outfit": "vest",
+  "body": "#e8a82a",
+  "legs": "#4a5a30",
+  "hat": "hardhat",
+  "accent": "#ffd93b",
+  "hairStyle": "pony",
+  "hair": "#2a1a12",
+  "accessories": [
+   "boots",
+   "glasses"
+  ]
+ }
+}

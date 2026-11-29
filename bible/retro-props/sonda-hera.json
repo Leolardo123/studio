@@ -1,0 +1,71 @@
+{
+ "id": "sonda-hera",
+ "name": "Sonda Hera",
+ "description": "Sonda dourada com dois painéis solares e antena.",
+ "palette": {
+  "0": "#d8b04a",
+  "1": "#2a3a8a",
+  "2": "#2a3a8a",
+  "3": "#f0f0f4"
+ },
+ "source": "episodio:missao-dart-asteroide",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#d8b04a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.8,
+    0.03,
+    0.8
+   ],
+   "pos": [
+    -1.4,
+    0,
+    0
+   ],
+   "color": "#2a3a8a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.8,
+    0.03,
+    0.8
+   ],
+   "pos": [
+    1.4,
+    0,
+    0
+   ],
+   "color": "#2a3a8a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.45,
+    0.1,
+    0.15,
+    12
+   ],
+   "pos": [
+    0,
+    0.5,
+    0
+   ],
+   "color": "#f0f0f4"
+  }
+ ]
+}

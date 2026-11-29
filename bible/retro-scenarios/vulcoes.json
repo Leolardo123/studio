@@ -1,0 +1,63 @@
+{
+ "id": "vulcoes",
+ "name": "Terra sob Júpiter",
+ "description": "Campo de basalto rachado, vulcões em erupção e céu laranja.",
+ "palette": {
+  "sky": "#2a0a10",
+  "horizon": "#c8582a",
+  "fog": "#6a2414"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "env": {
+  "name": "Terra sob Júpiter",
+  "description": "Campo de basalto rachado, vulcões em erupção e céu laranja.",
+  "preset": "volcano",
+  "sky": [
+   "#2a0a10",
+   "#c8582a"
+  ],
+  "fog": [
+   "#6a2414",
+   40,
+   420
+  ],
+  "props": [
+   {
+    "type": "volcano",
+    "pos": [
+     -14,
+     0,
+     -40
+    ],
+    "s": 1.6
+   },
+   {
+    "type": "volcano",
+    "pos": [
+     16,
+     0,
+     -55
+    ],
+    "s": 2
+   },
+   {
+    "type": "rock",
+    "pos": [
+     -2.5,
+     0,
+     1.5
+    ],
+    "s": 1
+   },
+   {
+    "type": "rock",
+    "pos": [
+     2.8,
+     0,
+     0.5
+    ],
+    "s": 1.3
+   }
+  ]
+ }
+}

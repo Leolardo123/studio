@@ -1,0 +1,87 @@
+{
+ "id": "telescopio",
+ "name": "Observatório",
+ "description": "Prédio cilíndrico com cúpula aberta e telescópio.",
+ "palette": {
+  "0": "#e8e8f0",
+  "1": "#d8dce8",
+  "2": "#1c1c24",
+  "3": "#5a6070"
+ },
+ "source": "episodio:missao-dart-asteroide",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    1.6,
+    1.6,
+    2,
+    14
+   ],
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "color": "#e8e8f0"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    1.65,
+    14,
+    8
+   ],
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "scale": [
+    1,
+    0.9,
+    1
+   ],
+   "color": "#d8dce8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    1.6,
+    3.4
+   ],
+   "pos": [
+    0,
+    2.6,
+    0.2
+   ],
+   "rot": [
+    -25,
+    0,
+    0
+   ],
+   "color": "#1c1c24"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.3,
+    0.3,
+    2.2,
+    10
+   ],
+   "pos": [
+    0,
+    3.1,
+    0.6
+   ],
+   "rot": [
+    -40,
+    0,
+    0
+   ],
+   "color": "#5a6070"
+  }
+ ]
+}

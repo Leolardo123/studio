@@ -1,0 +1,52 @@
+{
+ "id": "galaxia-eliptica",
+ "name": "Galáxia elíptica",
+ "description": "Galáxia gigante oval, alaranjada.",
+ "palette": {
+  "0": "#ffb060",
+  "1": "#fff0c0"
+ },
+ "source": "episodio:euclid-bilhao-de-objetos",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    1,
+    12,
+    10
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1.3,
+    1,
+    1
+   ],
+   "color": "#ffb060",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.6,
+    10,
+    8
+   ],
+   "pos": [
+    0,
+    0,
+    0.3
+   ],
+   "scale": [
+    1.3,
+    1,
+    1
+   ],
+   "color": "#fff0c0",
+   "basic": true
+  }
+ ]
+}

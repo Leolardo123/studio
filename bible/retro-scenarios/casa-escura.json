@@ -1,0 +1,29 @@
+{
+ "id": "casa-escura",
+ "name": "Casa no escuro",
+ "description": "Sala de apartamento à noite, sem luz.",
+ "palette": {
+  "light": "#8a9aff"
+ },
+ "source": "episodio:preparados-para-o-apagao",
+ "env": {
+  "name": "Casa no escuro",
+  "description": "Sala de apartamento à noite, sem luz.",
+  "preset": "office",
+  "time": "night",
+  "layout": {
+   "type": "interior",
+   "kind": "home"
+  },
+  "light": {
+   "amb": 0.45,
+   "sun": 0.35,
+   "dir": [
+    2,
+    6,
+    5
+   ],
+   "col": "#8a9aff"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "missao-dart-asteroide-fliperama",
+ "name": "Fliperama sem sol",
+ "description": "Grade neon do fliperama, sem o sol atrás do personagem.",
+ "palette": {},
+ "source": "episodio:missao-dart-asteroide",
+ "env": {
+  "name": "Fliperama sem sol",
+  "description": "Grade neon do fliperama, sem o sol atrás do personagem.",
+  "preset": "arcade",
+  "sun": false
+ }
+}

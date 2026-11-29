@@ -1,0 +1,132 @@
+{
+ "id": "ceu-guerra",
+ "name": "Céu de guerra",
+ "description": "Céu nublado cinza-ocre sobre campos marrons com crateras; nuvens baixas e fumaça de artilharia.",
+ "palette": {
+  "sky": "#5a6070",
+  "horizon": "#b8a888",
+  "fog": "#a89a80",
+  "light": "#f0e0c8"
+ },
+ "source": "episodio:atrasado-para-casa",
+ "env": {
+  "name": "Céu de guerra",
+  "description": "Céu nublado cinza-ocre sobre campos marrons com crateras; nuvens baixas e fumaça de artilharia.",
+  "preset": "meadow",
+  "sky": [
+   "#5a6070",
+   "#b8a888"
+  ],
+  "fog": [
+   "#a89a80",
+   30,
+   150
+  ],
+  "ground": {
+   "tex": "dirt",
+   "tile": 40,
+   "size": 160,
+   "color": "#a08a6a"
+  },
+  "terrain": {
+   "type": "hills",
+   "amp": 3
+  },
+  "backdrop": [
+   "hills",
+   "mountains"
+  ],
+  "clouds": {
+   "n": 22,
+   "y": [
+    16,
+    34
+   ],
+   "color": "#c8c0b0"
+  },
+  "sun": false,
+  "light": {
+   "amb": 1.05,
+   "sun": 1.1,
+   "dir": [
+    3,
+    6,
+    4
+   ],
+   "col": "#f0e0c8"
+  },
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 14,
+    "r0": 10,
+    "r1": 70
+   },
+   {
+    "type": "rock",
+    "n": 20,
+    "r0": 4,
+    "r1": 60,
+    "color": "#7a6a5a"
+   }
+  ],
+  "props": [
+   {
+    "type": "canhao-aa",
+    "pos": [
+     6,
+     0,
+     -6
+    ]
+   },
+   {
+    "type": "canhao-aa",
+    "pos": [
+     -8,
+     0,
+     -14
+    ]
+   },
+   {
+    "type": "canhao-aa",
+    "pos": [
+     20,
+     0,
+     -20
+    ]
+   },
+   {
+    "type": "tent",
+    "pos": [
+     2,
+     0,
+     -10
+    ]
+   }
+  ],
+  "fx": [
+   {
+    "type": "smoke",
+    "at": [
+     6,
+     1,
+     -6
+    ],
+    "n": 6,
+    "size": 1.5,
+    "rise": 5
+   },
+   {
+    "type": "smoke",
+    "at": [
+     -8,
+     1,
+     -14
+    ],
+    "n": 6,
+    "size": 1.5,
+    "rise": 5
+   }
+  ]
+ }
+}

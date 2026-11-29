@@ -36,6 +36,8 @@ if (bg.type === "frame") {
   if (!fs.existsSync(path.join(ROOT, bg.src))) { console.error(`Imagem de fundo não encontrada: ${bg.src}`); process.exit(1); }
   bgUrl = "/" + bg.src.split(path.sep).join("/");
 }
+const srcL = spec.variants?.landscape?.background?.src;   // imagem própria do 16:9 (opcional)
+const bgUrlL = srcL && !path.isAbsolute(srcL) && !srcL.includes("..") && fs.existsSync(path.join(ROOT, srcL)) ? "/" + srcL.split(path.sep).join("/") : null;
 const images = Object.fromEntries((spec.layers || []).filter((l) => l.type === "image" && l.src && fs.existsSync(path.join(ROOT, l.src))).map((l) => [l.src, "/" + l.src.split(path.sep).join("/")]));
 
 // --- fontes (as do @fontsource instalado + library/fonts)
@@ -61,7 +63,7 @@ const gl = process.env.REMOTION_GL || (() => { try { return JSON.parse(fs.readFi
 const browser = await openBrowser("chrome", { browserExecutable: null, chromiumOptions: { gl }, forceDeviceScaleFactor: 1, viewport: { width: 1280, height: 720, deviceScaleFactor: 1 }, indent: false, logLevel: "error" });
 const pg = await browser.newPage({ context: { getOriginalPosition: async () => null }, logLevel: "error", indent: false, pageIndex: 0 });
 await pg.goto({ url: `http://127.0.0.1:${srv.address().port}/`, timeout: 60000 });
-const err = await pg.evaluate((init) => window.setup(init).then(() => "", (e) => String(e.message || e)), { spec, fonts, bg: bgUrl, images });
+const err = await pg.evaluate((init) => window.setup(init).then(() => "", (e) => String(e.message || e)), { spec, fonts, bg: bgUrl, bgL: bgUrlL, images });
 if (err) { console.error("Falha ao preparar a miniatura:", err); process.exit(2); }
 let code = 0;
 for (const [orient, file] of [["portrait", "thumb.jpg"], ["landscape", "thumb-16x9.jpg"]]) {

@@ -1,0 +1,10 @@
+{
+ "id": "desk",
+ "name": "Mesa de trabalho",
+ "description": "Escrivaninha com gaveteiro.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "desk",
+ "options": {}
+}

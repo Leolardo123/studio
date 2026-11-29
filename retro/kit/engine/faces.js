@@ -159,12 +159,27 @@ export function faceCanvas(name) {
   paint(new Painter(ctx), spec);
   cache.set(key, c); return c;
 }
-const texCache = new Map();
-/** Nearest-filtered THREE texture for the expression (shared, do not mutate). */
-export function faceTexture(name) {
+const hiCache = new Map();
+/** Versão 48x32 da expressão: o desenho 24x16 ampliado com Scale2x (EPX), que arredonda diagonais sem borrar. Usada na cabeça PS1 (chars.js). */
+export function faceCanvasHi(name) {
   const key = typeof name === 'string' ? name : JSON.stringify(name);
+  if (hiCache.has(key)) return hiCache.get(key);
+  const src = faceCanvas(name).getContext('2d').getImageData(0, 0, FW, FH), S = new Uint32Array(src.data.buffer);
+  const c = document.createElement('canvas'); c.width = FW * 2; c.height = FH * 2; const ctx = c.getContext('2d'), out = ctx.createImageData(FW * 2, FH * 2), O = new Uint32Array(out.data.buffer);
+  const at = (x, y) => (x < 0 || y < 0 || x >= FW || y >= FH ? 0 : S[y * FW + x]);
+  for (let y = 0; y < FH; y++) for (let x = 0; x < FW; x++) {
+    const P = at(x, y), A = at(x, y - 1), B = at(x + 1, y), C = at(x - 1, y), D = at(x, y + 1), o = (y * 2) * FW * 2 + x * 2;
+    O[o] = C === A && C !== D && A !== B ? A : P; O[o + 1] = A === B && A !== C && B !== D ? B : P;
+    O[o + FW * 2] = D === C && D !== B && C !== A ? C : P; O[o + FW * 2 + 1] = B === D && B !== A && D !== C ? D : P;
+  }
+  ctx.putImageData(out, 0, 0); hiCache.set(key, c); return c;
+}
+const texCache = new Map();
+/** Nearest-filtered THREE texture for the expression (shared, do not mutate). hi = true usa a versão 48x32. */
+export function faceTexture(name, hi = false) {
+  const key = (typeof name === 'string' ? name : JSON.stringify(name)) + (hi ? '@2' : '');
   if (texCache.has(key)) return texCache.get(key);
-  const t = new THREE.CanvasTexture(faceCanvas(name));
+  const t = new THREE.CanvasTexture(hi ? faceCanvasHi(name) : faceCanvas(name));
   t.magFilter = t.minFilter = THREE.NearestFilter; t.generateMipmaps = false; t.colorSpace = THREE.NoColorSpace; t.needsUpdate = true;
   texCache.set(key, t); return t;
 }

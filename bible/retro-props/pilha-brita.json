@@ -1,0 +1,26 @@
+{
+ "id": "pilha-brita",
+ "name": "Pilha de brita",
+ "description": "Monte cônico de pedra britada.",
+ "palette": {
+  "0": "#a8a29a"
+ },
+ "source": "episodio:processo-do-asfalto",
+ "parts": [
+  {
+   "shape": "cone",
+   "size": [
+    1.6,
+    1.4,
+    7
+   ],
+   "pos": [
+    0,
+    0.7,
+    0
+   ],
+   "color": "#a8a29a",
+   "tex": "rock"
+  }
+ ]
+}

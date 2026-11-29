@@ -1,0 +1,112 @@
+{
+ "id": "telescopio-lia",
+ "name": "Telescópio de tripé",
+ "description": "Luneta branca em tripé de madeira, apontada para o céu.",
+ "palette": {
+  "0": "#e8e8f0",
+  "1": "#2a2a34",
+  "2": "#8a5530",
+  "3": "#8a5530",
+  "4": "#8a5530"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.11,
+    0.08,
+    1.3,
+    10
+   ],
+   "pos": [
+    0,
+    1.55,
+    0.25
+   ],
+   "rot": [
+    -50,
+    0,
+    0
+   ],
+   "color": "#e8e8f0"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.13,
+    0.13,
+    0.1,
+    10
+   ],
+   "pos": [
+    0,
+    2,
+    -0.15
+   ],
+   "rot": [
+    -50,
+    0,
+    0
+   ],
+   "color": "#2a2a34"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    1.4,
+    0.05
+   ],
+   "pos": [
+    0.25,
+    0.68,
+    0.15
+   ],
+   "rot": [
+    8,
+    0,
+    10
+   ],
+   "color": "#8a5530"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    1.4,
+    0.05
+   ],
+   "pos": [
+    -0.25,
+    0.68,
+    0.15
+   ],
+   "rot": [
+    8,
+    0,
+    -10
+   ],
+   "color": "#8a5530"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    1.4,
+    0.05
+   ],
+   "pos": [
+    0,
+    0.68,
+    -0.15
+   ],
+   "rot": [
+    -12,
+    0,
+    0
+   ],
+   "color": "#8a5530"
+  }
+ ]
+}

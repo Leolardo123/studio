@@ -1,0 +1,72 @@
+{
+ "id": "garrafa-gas",
+ "name": "Garrafa de água com gás",
+ "description": "Garrafa PET de 2 litros azul-clara com tampa verde.",
+ "palette": {
+  "0": "#9ad8ff",
+  "1": "#9ad8ff",
+  "2": "#2fb84a",
+  "3": "#2f6ad8"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.08,
+    0.08,
+    0.3,
+    8
+   ],
+   "pos": [
+    0,
+    0.15,
+    0
+   ],
+   "color": "#9ad8ff"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.08,
+    0.12,
+    8
+   ],
+   "pos": [
+    0,
+    0.36,
+    0
+   ],
+   "color": "#9ad8ff"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.025,
+    0.025,
+    0.04,
+    6
+   ],
+   "pos": [
+    0,
+    0.43,
+    0
+   ],
+   "color": "#2fb84a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.165,
+    0.08,
+    0.165
+   ],
+   "pos": [
+    0,
+    0.16,
+    0
+   ],
+   "color": "#2f6ad8"
+  }
+ ]
+}

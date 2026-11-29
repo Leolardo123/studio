@@ -54,5 +54,10 @@
     "enabled": true,
     "wordsPerChunk": 3
   },
-  "progressBar": true
+  "progressBar": true,
+  "music": {
+    "mode": "free",
+    "source": "incompetech",
+    "defaultQuery": "quirky comedic upbeat"
+  }
 }

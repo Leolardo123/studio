@@ -1,0 +1,24 @@
+{
+ "id": "agricultora",
+ "name": "Agricultora",
+ "description": "Personagem low poly do episódio cidade-escondida-amazonia: chapéu/cabelo hair, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#8a5434",
+  "body": "#d8c48a",
+  "legs": "#8a5434",
+  "hair": "#100a08",
+  "accent": "#b8402a"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "def": {
+  "skin": "#8a5434",
+  "outfit": "dress",
+  "body": "#d8c48a",
+  "accent": "#b8402a",
+  "legs": "#8a5434",
+  "build": "average",
+  "hairStyle": "long",
+  "hair": "#100a08",
+  "accessories": []
+ }
+}

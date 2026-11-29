@@ -42,6 +42,17 @@ public/*/
 !/cartoon/kit/
 /retro/*/
 !/retro/kit/
+# roblox-story: o motor (rbx/, tools/, sfx/, assets/) vem da skill via setup.py; venv, renders e vídeos ficam fora
+/roblox-story/.venv/
+/roblox-story/videos/*/
+/roblox-story/config.json
+# doc-parallax: venv, modelo de profundidade (baixado), cache de buscas, estudo da referência, projetos e bundles
+/doc-parallax/.venv/
+/doc-parallax/models/
+/doc-parallax/.cache/
+/doc-parallax/research/
+/doc-parallax/projects/*/
+/doc-parallax/.tmp/
 
 # --- sistema ---
 .DS_Store

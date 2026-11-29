@@ -1,0 +1,33 @@
+{
+ "id": "terra",
+ "name": "Terra",
+ "description": "Planeta Terra com mapa-múndi real em pixel art: oceanos em tons, costas rasas, florestas, desertos, gelo nos polos e nuvens.",
+ "palette": {
+  "0": "#2c66c4",
+  "1": "#4f9a44",
+  "2": "#d6b46a",
+  "3": "#f4f8ff"
+ },
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    2,
+    48,
+    32
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#ffffff",
+   "tex": "earth",
+   "tile": [
+    1,
+    1
+   ]
+  }
+ ]
+}

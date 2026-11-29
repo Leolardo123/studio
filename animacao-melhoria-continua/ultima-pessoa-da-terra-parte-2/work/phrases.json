@@ -1,0 +1,317 @@
+{
+ "duration": 99.66,
+ "fps": 30,
+ "total": 3014,
+ "phrases": [
+  {
+   "text": "Depois de anos sozinho no planeta,",
+   "f0": 0,
+   "f1": 50
+  },
+  {
+   "text": "alguém bate na sua porta.",
+   "f0": 52,
+   "f1": 89
+  },
+  {
+   "text": "Você abre.",
+   "f0": 91,
+   "f1": 111
+  },
+  {
+   "text": "É uma mulher,",
+   "f0": 114,
+   "f1": 132
+  },
+  {
+   "text": "com uma lata de feijão numa mão e um pé de cabra na outra.",
+   "f0": 135,
+   "f1": 220
+  },
+  {
+   "text": "Ela também achava que era a última pessoa da Terra.",
+   "f0": 223,
+   "f1": 295
+  },
+  {
+   "text": "Parabéns:",
+   "f0": 296,
+   "f1": 312
+  },
+  {
+   "text": "a população mundial acabou de dobrar.",
+   "f0": 314,
+   "f1": 369
+  },
+  {
+   "text": "E,",
+   "f0": 370,
+   "f1": 374
+  },
+  {
+   "text": "pela primeira vez em anos,",
+   "f0": 375,
+   "f1": 413
+  },
+  {
+   "text": "você perde uma discussão.",
+   "f0": 414,
+   "f1": 448
+  },
+  {
+   "text": "Só que duas pessoas não salvam a humanidade.",
+   "f0": 450,
+   "f1": 524
+  },
+  {
+   "text": "Com gente de menos,",
+   "f0": 530,
+   "f1": 559
+  },
+  {
+   "text": "os filhos acabam sendo parentes dos parentes,",
+   "f0": 560,
+   "f1": 622
+  },
+  {
+   "text": "e as doenças genéticas se acumulam a cada geração.",
+   "f0": 623,
+   "f1": 703
+  },
+  {
+   "text": "Cientistas já calcularam quantas pessoas uma nave precisaria levar pra recomeçar a humanidade:",
+   "f0": 706,
+   "f1": 866
+  },
+  {
+   "text": "entre uns cem e quarenta e quatro mil.",
+   "f0": 871,
+   "f1": 938
+  },
+  {
+   "text": "Então a missão muda:",
+   "f0": 942,
+   "f1": 977
+  },
+  {
+   "text": "achar mais gente.",
+   "f0": 980,
+   "f1": 1017
+  },
+  {
+   "text": "Mas o celular não dá sinal,",
+   "f0": 1020,
+   "f1": 1063
+  },
+  {
+   "text": "e a internet morreu junto com a energia.",
+   "f0": 1065,
+   "f1": 1132
+  },
+  {
+   "text": "Por sorte,",
+   "f0": 1135,
+   "f1": 1155
+  },
+  {
+   "text": "ninguém mais te liga cobrando.",
+   "f0": 1157,
+   "f1": 1200
+  },
+  {
+   "text": "Por azar,",
+   "f0": 1203,
+   "f1": 1220
+  },
+  {
+   "text": "ninguém mais te liga.",
+   "f0": 1223,
+   "f1": 1254
+  },
+  {
+   "text": "Aí você sobe no telhado,",
+   "f0": 1259,
+   "f1": 1299
+  },
+  {
+   "text": "prende uma antena num cabo de vassoura e liga um rádio num painel solar.",
+   "f0": 1302,
+   "f1": 1409
+  },
+  {
+   "text": "Esse é o rádio amador.",
+   "f0": 1414,
+   "f1": 1453
+  },
+  {
+   "text": "E painel solar perde só uns meio por cento de força por ano.",
+   "f0": 1455,
+   "f1": 1555
+  },
+  {
+   "text": "Ele vai durar mais que a sua geladeira.",
+   "f0": 1561,
+   "f1": 1617
+  },
+  {
+   "text": "À noite,",
+   "f0": 1623,
+   "f1": 1637
+  },
+  {
+   "text": "você vê pontinhos cruzando a Via Láctea.",
+   "f0": 1638,
+   "f1": 1700
+  },
+  {
+   "text": "São satélites.",
+   "f0": 1705,
+   "f1": 1738
+  },
+  {
+   "text": "Mas os mais baixos já estão caindo:",
+   "f0": 1742,
+   "f1": 1803
+  },
+  {
+   "text": "sem ninguém pra corrigir a órbita,",
+   "f0": 1808,
+   "f1": 1856
+  },
+  {
+   "text": "eles voltam pra Terra em poucos anos.",
+   "f0": 1858,
+   "f1": 1912
+  },
+  {
+   "text": "Os mais altos,",
+   "f0": 1916,
+   "f1": 1938
+  },
+  {
+   "text": "como os de GPS,",
+   "f0": 1938,
+   "f1": 1969
+  },
+  {
+   "text": "continuam lá em cima.",
+   "f0": 1971,
+   "f1": 2003
+  },
+  {
+   "text": "Só que,",
+   "f0": 2009,
+   "f1": 2020
+  },
+  {
+   "text": "sem a estação de controle,",
+   "f0": 2021,
+   "f1": 2060
+  },
+  {
+   "text": "o seu GPS vai errando cada vez mais.",
+   "f0": 2062,
+   "f1": 2125
+  },
+  {
+   "text": "Segundo ele,",
+   "f0": 2129,
+   "f1": 2150
+  },
+  {
+   "text": "você agora mora no meio do mar.",
+   "f0": 2151,
+   "f1": 2196
+  },
+  {
+   "text": "Dia após dia,",
+   "f0": 2201,
+   "f1": 2228
+  },
+  {
+   "text": "vocês chamam no rádio.",
+   "f0": 2230,
+   "f1": 2260
+  },
+  {
+   "text": "Ninguém responde.",
+   "f0": 2265,
+   "f1": 2292
+  },
+  {
+   "text": "Então você espera a noite.",
+   "f0": 2297,
+   "f1": 2341
+  },
+  {
+   "text": "As ondas curtas batem numa camada carregada do céu,",
+   "f0": 2364,
+   "f1": 2448
+  },
+  {
+   "text": "voltam pro chão e o rádio passa a alcançar outros continentes.",
+   "f0": 2454,
+   "f1": 2556
+  },
+  {
+   "text": "Essa é a ionosfera.",
+   "f0": 2561,
+   "f1": 2600
+  },
+  {
+   "text": "Até que,",
+   "f0": 2603,
+   "f1": 2618
+  },
+  {
+   "text": "numa madrugada,",
+   "f0": 2620,
+   "f1": 2644
+  },
+  {
+   "text": "o chiado para.",
+   "f0": 2646,
+   "f1": 2673
+  },
+  {
+   "text": "Alguém responde.",
+   "f0": 2677,
+   "f1": 2701
+  },
+  {
+   "text": "Numa língua que nenhum de vocês dois fala.",
+   "f0": 2703,
+   "f1": 2759
+  },
+  {
+   "text": "De onde você acha que veio esse sinal?",
+   "f0": 2762,
+   "f1": 2811
+  },
+  {
+   "text": "Comenta aí:",
+   "f0": 2815,
+   "f1": 2835
+  },
+  {
+   "text": "se der mil comentários,",
+   "f0": 2837,
+   "f1": 2874
+  },
+  {
+   "text": "sai a Parte 3.",
+   "f0": 2877,
+   "f1": 2903
+  },
+  {
+   "text": "Gostou?",
+   "f0": 2905,
+   "f1": 2921
+  },
+  {
+   "text": "Nos siga para mais conteúdos como este.",
+   "f0": 2926,
+   "f1": 2989
+  }
+ ]
+}

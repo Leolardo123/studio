@@ -1,0 +1,164 @@
+{
+ "id": "regua-mare",
+ "name": "Régua de maré",
+ "description": "Poste de régua de maré com faixas vermelhas e brancas a cada metro, de 0 a 8 m.",
+ "palette": {
+  "0": "#f0f0f0",
+  "1": "#d8302a",
+  "2": "#d8302a",
+  "3": "#d8302a",
+  "4": "#d8302a"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.25,
+    8.4,
+    0.12
+   ],
+   "pos": [
+    0,
+    4.2,
+    0
+   ],
+   "color": "#f0f0f0",
+   "emissive": "#808080"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.27,
+    0.5,
+    0.13
+   ],
+   "pos": [
+    0,
+    0.5,
+    0
+   ],
+   "color": "#d8302a",
+   "emissive": "#801810"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.27,
+    0.5,
+    0.13
+   ],
+   "pos": [
+    0,
+    1.5,
+    0
+   ],
+   "color": "#d8302a",
+   "emissive": "#801810"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.27,
+    0.5,
+    0.13
+   ],
+   "pos": [
+    0,
+    2.5,
+    0
+   ],
+   "color": "#d8302a",
+   "emissive": "#801810"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.27,
+    0.5,
+    0.13
+   ],
+   "pos": [
+    0,
+    3.5,
+    0
+   ],
+   "color": "#d8302a",
+   "emissive": "#801810"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.27,
+    0.5,
+    0.13
+   ],
+   "pos": [
+    0,
+    4.5,
+    0
+   ],
+   "color": "#d8302a",
+   "emissive": "#801810"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.27,
+    0.5,
+    0.13
+   ],
+   "pos": [
+    0,
+    5.5,
+    0
+   ],
+   "color": "#d8302a",
+   "emissive": "#801810"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.27,
+    0.5,
+    0.13
+   ],
+   "pos": [
+    0,
+    6.5,
+    0
+   ],
+   "color": "#d8302a",
+   "emissive": "#801810"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.27,
+    0.5,
+    0.13
+   ],
+   "pos": [
+    0,
+    7.5,
+    0
+   ],
+   "color": "#d8302a",
+   "emissive": "#801810"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.12,
+    0.6
+   ],
+   "pos": [
+    0,
+    0.06,
+    0
+   ],
+   "color": "#4a4a52"
+  }
+ ]
+}

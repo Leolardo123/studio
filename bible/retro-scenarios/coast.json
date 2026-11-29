@@ -1,0 +1,11 @@
+{
+ "id": "coast",
+ "name": "Litoral",
+ "description": "Gramado que desce para a praia e o mar animado, com barcos.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "coast"
+ }
+}

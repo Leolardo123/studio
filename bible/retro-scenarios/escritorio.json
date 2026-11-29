@@ -1,0 +1,16 @@
+{
+ "id": "escritorio",
+ "name": "Escritório do governo",
+ "description": "Escritório com mesas e computadores.",
+ "palette": {},
+ "source": "episodio:preparados-para-o-apagao",
+ "env": {
+  "name": "Escritório do governo",
+  "description": "Escritório com mesas e computadores.",
+  "preset": "office",
+  "layout": {
+   "type": "interior",
+   "kind": "office"
+  }
+ }
+}

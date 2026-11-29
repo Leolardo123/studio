@@ -1,0 +1,73 @@
+{
+ "id": "robo-limpeza",
+ "name": "Robô aspirador",
+ "description": "Robô de limpeza redondo, grafite, com para-choque e luz vermelha no topo.",
+ "palette": {
+  "0": "#30343c",
+  "1": "#5a6070",
+  "2": "#1c1c20",
+  "3": "#ff2a2a"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.34,
+    0.36,
+    0.1,
+    16
+   ],
+   "pos": [
+    0,
+    0.07,
+    0
+   ],
+   "color": "#30343c"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.3,
+    0.3,
+    0.03,
+    16
+   ],
+   "pos": [
+    0,
+    0.135,
+    0
+   ],
+   "color": "#5a6070"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.06,
+    0.05
+   ],
+   "pos": [
+    0,
+    0.07,
+    0.33
+   ],
+   "color": "#1c1c20"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.06,
+    8,
+    6
+   ],
+   "pos": [
+    0,
+    0.17,
+    0.12
+   ],
+   "color": "#ff2a2a",
+   "basic": true
+  }
+ ]
+}

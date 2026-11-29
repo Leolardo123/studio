@@ -1,0 +1,55 @@
+{
+ "id": "remedios",
+ "name": "Kit de remédios",
+ "description": "Caixa branca com cruz vermelha.",
+ "palette": {
+  "0": "#f0f0f4",
+  "1": "#d94a3c",
+  "2": "#d94a3c"
+ },
+ "source": "episodio:preparados-para-o-apagao",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.4,
+    0.25,
+    0.25
+   ],
+   "pos": [
+    0,
+    0.125,
+    0
+   ],
+   "color": "#f0f0f4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.2,
+    0.06,
+    0.02
+   ],
+   "pos": [
+    0,
+    0.14,
+    0.13
+   ],
+   "color": "#d94a3c"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.06,
+    0.2,
+    0.02
+   ],
+   "pos": [
+    0,
+    0.14,
+    0.13
+   ],
+   "color": "#d94a3c"
+  }
+ ]
+}

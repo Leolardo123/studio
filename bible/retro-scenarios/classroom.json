@@ -1,0 +1,11 @@
+{
+ "id": "classroom",
+ "name": "Sala de aula",
+ "description": "Sala com quadro-negro e carteiras.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "classroom"
+ }
+}

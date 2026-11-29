@@ -1,0 +1,75 @@
+{
+ "id": "usina",
+ "name": "Usina de asfalto",
+ "description": "Usina com silos, tambor secador e chaminé, no campo.",
+ "palette": {},
+ "source": "episodio:processo-do-asfalto",
+ "env": {
+  "name": "Usina de asfalto",
+  "description": "Usina com silos, tambor secador e chaminé, no campo.",
+  "preset": "farm",
+  "time": "day",
+  "terrain": "plain",
+  "layout": null,
+  "ground": {
+   "tex": "concrete",
+   "tile": 40,
+   "size": 200,
+   "size_px": 32
+  },
+  "backdrop": [
+   "hills",
+   "mountains"
+  ],
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 20,
+    "r0": 22,
+    "r1": 70
+   }
+  ],
+  "props": [
+   {
+    "type": "smokestack",
+    "pos": [
+     -7,
+     0,
+     -12
+    ],
+    "s": 1.2
+   },
+   {
+    "type": "silo",
+    "pos": [
+     6,
+     0,
+     -9
+    ],
+    "s": 1.3
+   },
+   {
+    "type": "silo",
+    "pos": [
+     8.5,
+     0,
+     -10
+    ],
+    "s": 1.3
+   }
+  ],
+  "fx": [
+   {
+    "type": "smoke",
+    "at": [
+     -7,
+     6.8,
+     -12
+    ],
+    "n": 8,
+    "size": 0.7,
+    "rise": 4
+   }
+  ]
+ }
+}

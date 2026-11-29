@@ -1,0 +1,68 @@
+{
+ "id": "rio-bertrand",
+ "name": "Rio Missouri, 1865 (flashback)",
+ "description": "Rio barrento ao entardecer, mata nas margens e um vapor de rio meio afundado.",
+ "palette": {
+  "fog": "#c8a080"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "env": {
+  "name": "Rio Missouri, 1865 (flashback)",
+  "description": "Rio barrento ao entardecer, mata nas margens e um vapor de rio meio afundado.",
+  "preset": "forest",
+  "time": "dusk",
+  "terrain": {
+   "type": "plain",
+   "amp": 0.4
+  },
+  "layout": {
+   "type": "forest",
+   "n": 90,
+   "r0": 12,
+   "r1": 60
+  },
+  "backdrop": [
+   "forest",
+   "hills"
+  ],
+  "fog": [
+   "#c8a080",
+   18,
+   95
+  ],
+  "props": [
+   {
+    "type": "rio-barrento",
+    "pos": [
+     0,
+     0,
+     -6
+    ]
+   },
+   {
+    "type": "vapor-afundado",
+    "pos": [
+     0,
+     -0.45,
+     -6
+    ],
+    "rot": 74
+   }
+  ],
+  "fx": [
+   {
+    "type": "steam",
+    "at": [
+     0,
+     0.3,
+     -6
+    ],
+    "n": 10,
+    "size": 1.2,
+    "spread": 6,
+    "rise": 0.4,
+    "opacity": 0.35
+   }
+  ]
+ }
+}

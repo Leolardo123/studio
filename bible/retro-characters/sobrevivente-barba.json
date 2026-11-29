@@ -1,0 +1,31 @@
+{
+ "id": "sobrevivente-barba",
+ "name": "Sobrevivente, ano 5",
+ "description": "O mesmo sobrevivente anos depois: barba, cabelo comprido, jaqueta gasta e cachecol.",
+ "palette": {
+  "skin": "#e0a880",
+  "body": "#6a4a2a",
+  "legs": "#3a3f5a",
+  "hair": "#2a1a10",
+  "accent": "#8a2a2a"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "def": {
+  "name": "Sobrevivente, ano 5",
+  "description": "O mesmo sobrevivente anos depois: barba, cabelo comprido, jaqueta gasta e cachecol.",
+  "skin": "#e0a880",
+  "body": "#6a4a2a",
+  "legs": "#3a3f5a",
+  "hair": "#2a1a10",
+  "accent": "#8a2a2a",
+  "shoes": "#8a7a6a",
+  "build": "slim",
+  "outfit": "jacket",
+  "hairStyle": "long",
+  "accessories": [
+   "beard",
+   "scarf",
+   "backpack"
+  ]
+ }
+}

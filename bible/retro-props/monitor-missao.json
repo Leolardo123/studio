@@ -1,0 +1,62 @@
+{
+ "id": "monitor-missao",
+ "name": "Telão da missão",
+ "description": "Tela grande mostrando a câmera da sonda.",
+ "palette": {
+  "0": "#1c1c24",
+  "1": "#5a5048",
+  "2": "#9a9488"
+ },
+ "source": "episodio:missao-dart-asteroide",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    3.2,
+    1.9,
+    0.12
+   ],
+   "pos": [
+    0,
+    2.2,
+    0
+   ],
+   "color": "#1c1c24"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.9,
+    1.6,
+    0.02
+   ],
+   "pos": [
+    0,
+    2.2,
+    0.07
+   ],
+   "color": "#5a5048",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.55,
+    10,
+    8
+   ],
+   "pos": [
+    0.1,
+    2.2,
+    0.12
+   ],
+   "scale": [
+    1,
+    1,
+    0.2
+   ],
+   "color": "#9a9488",
+   "basic": true
+  }
+ ]
+}

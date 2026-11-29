@@ -1,0 +1,55 @@
+{
+ "id": "lasanha-congelada",
+ "name": "Lasanha congelada",
+ "description": "Bandeja de alumínio com lasanha e queijo, gelo em cima.",
+ "palette": {
+  "0": "#c8ccd4",
+  "1": "#d8562a",
+  "2": "#ffe07a"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.06,
+    0.24
+   ],
+   "pos": [
+    0,
+    0.03,
+    0
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.3,
+    0.03,
+    0.2
+   ],
+   "pos": [
+    0,
+    0.07,
+    0
+   ],
+   "color": "#d8562a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.2,
+    0.02,
+    0.12
+   ],
+   "pos": [
+    0.03,
+    0.09,
+    0.01
+   ],
+   "color": "#ffe07a"
+  }
+ ]
+}

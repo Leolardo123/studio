@@ -1,0 +1,10 @@
+{
+ "id": "smokestack",
+ "name": "Chaminé",
+ "description": "Chaminé de tijolos com fumaça.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "smokestack",
+ "options": {}
+}

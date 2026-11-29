@@ -1,0 +1,10 @@
+{
+ "id": "pylon",
+ "name": "Torre de energia",
+ "description": "Torre treliçada de alta tensão com isoladores.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "pylon",
+ "options": {}
+}

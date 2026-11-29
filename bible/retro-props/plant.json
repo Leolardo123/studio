@@ -1,0 +1,10 @@
+{
+ "id": "plant",
+ "name": "Planta em vaso",
+ "description": "Vaso de barro com folhas.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "plant",
+ "options": {}
+}

@@ -1,0 +1,19 @@
+{
+ "id": "cofre-banco",
+ "name": "Cofre do banco",
+ "description": "Cofre subterrâneo com prateleiras de barras de ouro.",
+ "palette": {},
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "env": {
+  "name": "Cofre do banco",
+  "description": "Cofre subterrâneo com prateleiras de barras de ouro.",
+  "preset": "office",
+  "time": "night",
+  "layout": {
+   "type": "interior",
+   "kind": "office",
+   "wall": "#3a3440",
+   "floor": "tiles"
+  }
+ }
+}

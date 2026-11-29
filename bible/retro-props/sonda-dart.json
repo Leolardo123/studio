@@ -1,0 +1,132 @@
+{
+ "id": "sonda-dart",
+ "name": "Sonda DART",
+ "description": "Caixa com antena e dois painéis solares longos enrolados.",
+ "palette": {
+  "0": "#e8c87a",
+  "1": "#f0f0f4",
+  "2": "#2a3a8a",
+  "3": "#2a3a8a",
+  "4": "#c8ccd4"
+ },
+ "source": "episodio:missao-dart-asteroide",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#e8c87a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.3,
+    0.05,
+    0.12,
+    12
+   ],
+   "pos": [
+    0,
+    0.34,
+    0
+   ],
+   "color": "#f0f0f4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.6,
+    0.02,
+    0.5
+   ],
+   "pos": [
+    -1.6,
+    0,
+    0
+   ],
+   "color": "#2a3a8a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.6,
+    0.02,
+    0.5
+   ],
+   "pos": [
+    1.6,
+    0,
+    0
+   ],
+   "color": "#2a3a8a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.06,
+    0.06,
+    0.55,
+    6
+   ],
+   "pos": [
+    -2.9,
+    0,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.06,
+    0.06,
+    0.55,
+    6
+   ],
+   "pos": [
+    2.9,
+    0,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.08,
+    0.08,
+    0.12,
+    8
+   ],
+   "pos": [
+    0,
+    0,
+    0.35
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#101014"
+  }
+ ]
+}

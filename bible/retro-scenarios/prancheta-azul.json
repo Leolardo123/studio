@@ -1,0 +1,81 @@
+{
+ "id": "prancheta-azul",
+ "name": "Prancheta azul (blueprint)",
+ "description": "Fundo de planta técnica: chão quadriculado azul, colinas escuras e marcos de grade, para mostrar o robô em corte.",
+ "palette": {
+  "sky": "#061430",
+  "horizon": "#123a6a",
+  "fog": "#0a2248",
+  "light": "#e0f0ff"
+ },
+ "source": "episodio:robo-que-corre-sem-eletronica",
+ "env": {
+  "name": "Prancheta azul (blueprint)",
+  "description": "Fundo de planta técnica: chão quadriculado azul, colinas escuras e marcos de grade, para mostrar o robô em corte.",
+  "preset": "space",
+  "stars": 0.3,
+  "sky": [
+   "#061430",
+   "#123a6a"
+  ],
+  "fog": [
+   "#0a2248",
+   30,
+   120
+  ],
+  "ground": {
+   "tex": "checker",
+   "tile": 60,
+   "size": 160,
+   "color": "#1a4a8a"
+  },
+  "terrain": {
+   "type": "hills",
+   "amp": 1.5,
+   "flat": 20,
+   "mats": [
+    [
+     1,
+     "checker"
+    ]
+   ]
+  },
+  "backdrop": [
+   {
+    "type": "hills",
+    "color": "#0e2a50",
+    "hi": "#1e4a80"
+   }
+  ],
+  "light": {
+   "amb": 1.3,
+   "sun": 1.2,
+   "dir": [
+    3,
+    6,
+    4
+   ],
+   "col": "#e0f0ff"
+  },
+  "sun": false,
+  "scatter": [
+   {
+    "type": "pillar",
+    "n": 14,
+    "r0": 10,
+    "r1": 30,
+    "color": "#2a6ab0"
+   },
+   {
+    "type": "crystal",
+    "n": 10,
+    "r0": 8,
+    "r1": 26,
+    "color": [
+     "#3ff0ff",
+     "#6ab0ff"
+    ]
+   }
+  ]
+ }
+}

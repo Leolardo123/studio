@@ -1,0 +1,27 @@
+{
+ "id": "estrela-verde-ana-branca-astronoma",
+ "name": "Astronoma",
+ "description": "Personagem do episódio estrela-verde-ana-branca.",
+ "palette": {
+  "skin": "#c98a5a",
+  "body": "#e8e8f0",
+  "legs": "#30343c",
+  "hair": "#1a1410",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:estrela-verde-ana-branca",
+ "def": {
+  "skin": "#c98a5a",
+  "outfit": "labcoat",
+  "body": "#e8e8f0",
+  "accent": "#ffd93b",
+  "legs": "#30343c",
+  "hairStyle": "afro",
+  "hair": "#1a1410",
+  "build": "average",
+  "accessories": [
+   "glasses",
+   "badge"
+  ]
+ }
+}

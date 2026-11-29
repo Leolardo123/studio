@@ -1,0 +1,77 @@
+{
+ "id": "cabana-palha",
+ "name": "Cabana de palha",
+ "description": "Casa redonda de madeira com teto cônico de palha e porta escura.",
+ "palette": {
+  "0": "#8a6040",
+  "1": "#d0a850",
+  "2": "#b88a40",
+  "3": "#2a1a10"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    1.2,
+    1.25,
+    1.5,
+    9
+   ],
+   "pos": [
+    0,
+    0.75,
+    0
+   ],
+   "color": "#8a6040",
+   "tex": "wood",
+   "tile": [
+    3,
+    1
+   ]
+  },
+  {
+   "shape": "cone",
+   "size": [
+    1.75,
+    1.5,
+    9
+   ],
+   "pos": [
+    0,
+    2.25,
+    0
+   ],
+   "color": "#d0a850"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    1,
+    0.8,
+    9
+   ],
+   "pos": [
+    0,
+    2.75,
+    0
+   ],
+   "color": "#b88a40"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.55,
+    0.95,
+    0.1
+   ],
+   "pos": [
+    0,
+    0.48,
+    1.2
+   ],
+   "color": "#2a1a10",
+   "basic": true
+  }
+ ]
+}

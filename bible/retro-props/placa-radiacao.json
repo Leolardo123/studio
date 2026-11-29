@@ -1,0 +1,125 @@
+{
+ "id": "placa-radiacao",
+ "name": "Placa de radiação",
+ "description": "Placa amarela com o trevo preto de radiação, num poste.",
+ "palette": {
+  "0": "#5a5e68",
+  "1": "#ffd93b",
+  "2": "#101010",
+  "3": "#101010",
+  "4": "#101010"
+ },
+ "source": "episodio:robo-que-corre-sem-eletronica",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    1.6,
+    0.08
+   ],
+   "pos": [
+    0,
+    0.8,
+    0
+   ],
+   "color": "#5a5e68"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    0.06
+   ],
+   "pos": [
+    0,
+    1.9,
+    0.06
+   ],
+   "color": "#ffd93b",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.08,
+    0.08,
+    0.02,
+    10
+   ],
+   "pos": [
+    0,
+    1.9,
+    0.1
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#101010",
+   "basic": true
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.2,
+    0.34,
+    3
+   ],
+   "pos": [
+    0,
+    2.15,
+    0.1
+   ],
+   "rot": [
+    90,
+    0,
+    180
+   ],
+   "color": "#101010",
+   "basic": true
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.2,
+    0.34,
+    3
+   ],
+   "pos": [
+    -0.22,
+    1.78,
+    0.1
+   ],
+   "rot": [
+    90,
+    0,
+    300
+   ],
+   "color": "#101010",
+   "basic": true
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.2,
+    0.34,
+    3
+   ],
+   "pos": [
+    0.22,
+    1.78,
+    0.1
+   ],
+   "rot": [
+    90,
+    0,
+    420
+   ],
+   "color": "#101010",
+   "basic": true
+  }
+ ]
+}

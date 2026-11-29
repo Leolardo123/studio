@@ -1,0 +1,10 @@
+{
+ "id": "boat",
+ "name": "Barco a vela",
+ "description": "Barco de madeira com mastro e vela, balançando na água.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "boat",
+ "options": {}
+}

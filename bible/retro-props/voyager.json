@@ -1,0 +1,222 @@
+{
+ "id": "voyager",
+ "name": "Sonda Voyager",
+ "description": "Grande antena parabólica branca sobre corpo de dez lados, braço do magnetômetro, braço com geradores nucleares e o disco de ouro na lateral.",
+ "palette": {
+  "0": "#f0f0f4",
+  "1": "#c8ccd4",
+  "2": "#8a8a9a",
+  "3": "#f0c040",
+  "4": "#d8d0b0"
+ },
+ "source": "episodio:voyager-um-dia-luz",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    1.8,
+    0.5,
+    0.45,
+    18
+   ],
+   "pos": [
+    0,
+    0,
+    0.55
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#f0f0f4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.12,
+    0.12,
+    0.5,
+    8
+   ],
+   "pos": [
+    0,
+    0,
+    1
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.9,
+    0.9,
+    0.45,
+    10
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#8a8a9a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.42,
+    0.42,
+    0.03,
+    18
+   ],
+   "pos": [
+    0.95,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ],
+   "color": "#f0c040",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    4.5,
+    0.06,
+    0.06
+   ],
+   "pos": [
+    -2.9,
+    0.2,
+    -0.1
+   ],
+   "color": "#d8d0b0"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.2,
+    0.08,
+    0.08
+   ],
+   "pos": [
+    1.9,
+    -0.45,
+    -0.1
+   ],
+   "rot": [
+    0,
+    0,
+    -15
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.16,
+    0.16,
+    0.42,
+    8
+   ],
+   "pos": [
+    2.4,
+    -0.62,
+    -0.1
+   ],
+   "rot": [
+    0,
+    0,
+    75
+   ],
+   "color": "#5a5f6a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.16,
+    0.16,
+    0.42,
+    8
+   ],
+   "pos": [
+    2.82,
+    -0.73,
+    -0.1
+   ],
+   "rot": [
+    0,
+    0,
+    75
+   ],
+   "color": "#5a5f6a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.16,
+    0.16,
+    0.42,
+    8
+   ],
+   "pos": [
+    3.2399999999999998,
+    -0.84,
+    -0.1
+   ],
+   "rot": [
+    0,
+    0,
+    75
+   ],
+   "color": "#5a5f6a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.6,
+    0.08,
+    0.08
+   ],
+   "pos": [
+    -0.2,
+    -1.1,
+    -0.2
+   ],
+   "rot": [
+    0,
+    0,
+    70
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.35,
+    0.3,
+    0.3
+   ],
+   "pos": [
+    -0.5,
+    -1.75,
+    -0.2
+   ],
+   "color": "#3a3a46"
+  }
+ ]
+}

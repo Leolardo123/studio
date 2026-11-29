@@ -1,0 +1,47 @@
+{
+ "id": "moeda",
+ "name": "Moeda antiga",
+ "description": "Moeda de ouro com marca de leão.",
+ "palette": {
+  "0": "#f2c230",
+  "1": "#a8801a"
+ },
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.3,
+    0.3,
+    0.05,
+    14
+   ],
+   "pos": [
+    0,
+    0.3,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#f2c230",
+   "emissive": "#7a5a00"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.14,
+    0.12,
+    0.02
+   ],
+   "pos": [
+    0,
+    0.3,
+    0.035
+   ],
+   "color": "#a8801a"
+  }
+ ]
+}

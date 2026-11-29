@@ -1,0 +1,30 @@
+{
+ "id": "agua-metro",
+ "name": "Água subindo no metrô",
+ "description": "Lâmina de água azul do tamanho da boca da escada.",
+ "palette": {
+  "0": "#7ab0d8"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    1.76,
+    0.04,
+    3.16
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#7ab0d8",
+   "tex": "water",
+   "tile": [
+    2,
+    3
+   ]
+  }
+ ]
+}

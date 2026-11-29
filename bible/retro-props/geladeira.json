@@ -1,0 +1,86 @@
+{
+ "id": "geladeira",
+ "name": "Geladeira",
+ "description": "Geladeira branca de duas portas com puxadores cromados e um ímã amarelo.",
+ "palette": {
+  "0": "#eef0f0",
+  "1": "#9aa0aa",
+  "2": "#c8ccd4",
+  "3": "#c8ccd4",
+  "4": "#ffd93b"
+ },
+ "source": "episodio:atrasado-para-casa",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.9,
+    1.9,
+    0.75
+   ],
+   "pos": [
+    0,
+    0.95,
+    0
+   ],
+   "color": "#eef0f0"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.92,
+    0.03,
+    0.77
+   ],
+   "pos": [
+    0,
+    1.32,
+    0
+   ],
+   "color": "#9aa0aa"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    0.4,
+    0.06
+   ],
+   "pos": [
+    0.36,
+    1.6,
+    0.4
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    0.6,
+    0.06
+   ],
+   "pos": [
+    0.36,
+    0.9,
+    0.4
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.16,
+    0.16,
+    0.02
+   ],
+   "pos": [
+    -0.15,
+    1.55,
+    0.38
+   ],
+   "color": "#ffd93b",
+   "basic": true
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "obra",
+ "name": "Obra de estrada",
+ "description": "Estrada em construção no campo, com base de brita e máquinas.",
+ "palette": {},
+ "source": "episodio:processo-do-asfalto",
+ "env": {
+  "name": "Obra de estrada",
+  "description": "Estrada em construção no campo, com base de brita e máquinas.",
+  "preset": "farm",
+  "time": "day",
+  "terrain": "plain",
+  "layout": null,
+  "ground": {
+   "tex": "grass",
+   "tile": 40,
+   "size": 200
+  },
+  "backdrop": [
+   "forest",
+   "hills"
+  ],
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 26,
+    "r0": 12,
+    "r1": 70
+   },
+   {
+    "type": "bush",
+    "n": 14,
+    "r0": 7,
+    "r1": 30
+   }
+  ],
+  "props": [
+   {
+    "type": "pole",
+    "pos": [
+     4.2,
+     0,
+     -6
+    ]
+   },
+   {
+    "type": "pole",
+    "pos": [
+     4.2,
+     0,
+     -20
+    ]
+   }
+  ],
+  "fx": [
+   {
+    "type": "leaves",
+    "n": 6
+   }
+  ]
+ }
+}

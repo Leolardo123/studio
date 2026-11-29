@@ -1,0 +1,10 @@
+{
+ "id": "table",
+ "name": "Mesa redonda",
+ "description": "Mesa de madeira de pé central.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "table",
+ "options": {}
+}

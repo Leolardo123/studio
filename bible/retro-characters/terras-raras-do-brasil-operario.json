@@ -1,0 +1,28 @@
+{
+ "id": "terras-raras-do-brasil-operario",
+ "name": "Operario",
+ "description": "Personagem do episódio terras-raras-do-brasil.",
+ "palette": {
+  "skin": "#c98a5a",
+  "body": "#f08a2a",
+  "legs": "#2f3f6a",
+  "hair": "#2a1810",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "def": {
+  "skin": "#c98a5a",
+  "outfit": "overalls",
+  "body": "#f08a2a",
+  "accent": "#ffd93b",
+  "legs": "#2f3f6a",
+  "hat": "hardhat",
+  "hairStyle": "short",
+  "hair": "#2a1810",
+  "build": "strong",
+  "accessories": [
+   "gloves",
+   "boots"
+  ]
+ }
+}

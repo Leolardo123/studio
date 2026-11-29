@@ -1,0 +1,45 @@
+{
+ "id": "voyager-um-dia-luz-espaco-profundo",
+ "name": "Espaço profundo",
+ "description": "Espaço escuro e estrelado, sem chão visível.",
+ "palette": {
+  "sky": "#000006",
+  "horizon": "#05051a",
+  "fog": "#05051a"
+ },
+ "source": "episodio:voyager-um-dia-luz",
+ "env": {
+  "name": "Espaço profundo",
+  "description": "Espaço escuro e estrelado, sem chão visível.",
+  "preset": "space",
+  "terrain": null,
+  "backdrop": null,
+  "sky": [
+   "#000006",
+   "#05051a"
+  ],
+  "fog": [
+   "#05051a",
+   60,
+   300
+  ],
+  "ground": {
+   "tex": "checker",
+   "tile": 40,
+   "size": 160,
+   "color": "#05051a"
+  },
+  "scatter": [
+   {
+    "type": "crystal",
+    "n": 14,
+    "r0": 16,
+    "r1": 55,
+    "color": [
+     "#6a7aff",
+     "#9aa0b0"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "engenheira",
+ "name": "Engenheira",
+ "description": "Personagem low poly do episódio processo-do-asfalto: chapéu/cabelo hardhat, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#f0c8a0",
+  "body": "#e8e23a",
+  "legs": "#30343c",
+  "hair": "#5a3418",
+  "accent": "#f08a2a"
+ },
+ "source": "episodio:processo-do-asfalto",
+ "def": {
+  "skin": "#f0c8a0",
+  "outfit": "vest",
+  "body": "#e8e23a",
+  "accent": "#f08a2a",
+  "legs": "#30343c",
+  "hat": "hardhat",
+  "hairStyle": "pony",
+  "hair": "#5a3418",
+  "build": "slim",
+  "accessories": [
+   "glasses"
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "id": "voyager-um-dia-luz-engenheiro",
+ "name": "Engenheiro",
+ "description": "Personagem do episódio voyager-um-dia-luz.",
+ "palette": {
+  "skin": "#f0c8a0",
+  "body": "#3f6ad8",
+  "legs": "#2a2f3c",
+  "hair": "#5a3418",
+  "accent": "#ffffff"
+ },
+ "source": "episodio:voyager-um-dia-luz",
+ "def": {
+  "skin": "#f0c8a0",
+  "outfit": "shirt",
+  "body": "#3f6ad8",
+  "accent": "#ffffff",
+  "legs": "#2a2f3c",
+  "hairStyle": "short",
+  "hair": "#5a3418",
+  "build": "chubby",
+  "accessories": [
+   "headphones"
+  ]
+ }
+}

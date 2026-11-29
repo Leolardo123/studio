@@ -1,0 +1,75 @@
+{
+ "id": "caixa-ferramentas",
+ "name": "Caixa de ferramentas",
+ "description": "Caixa vermelha aberta com chave inglesa e martelo.",
+ "palette": {
+  "0": "#d8302a",
+  "1": "#2a2a30",
+  "2": "#c8ccd4",
+  "3": "#8a5a2a"
+ },
+ "source": "episodio:atrasado-para-casa",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.28,
+    0.3
+   ],
+   "pos": [
+    0,
+    0.14,
+    0
+   ],
+   "color": "#d8302a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.4,
+    0.04,
+    0.04
+   ],
+   "pos": [
+    0,
+    0.34,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.04,
+    0.3,
+    0.06
+   ],
+   "pos": [
+    -0.12,
+    0.38,
+    0.05
+   ],
+   "rot": [
+    0,
+    0,
+    20
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    0.28,
+    0.05
+   ],
+   "pos": [
+    0.12,
+    0.38,
+    0
+   ],
+   "color": "#8a5a2a"
+  }
+ ]
+}

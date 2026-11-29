@@ -1,0 +1,10 @@
+{
+ "id": "tent",
+ "name": "Barraca",
+ "description": "Barraca de acampamento.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "tent",
+ "options": {}
+}

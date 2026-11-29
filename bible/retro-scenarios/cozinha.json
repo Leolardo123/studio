@@ -1,0 +1,16 @@
+{
+ "id": "cozinha",
+ "name": "Cozinha",
+ "description": "Cozinha de casa com mesa, de dia.",
+ "palette": {},
+ "source": "episodio:preparados-para-o-apagao",
+ "env": {
+  "name": "Cozinha",
+  "description": "Cozinha de casa com mesa, de dia.",
+  "preset": "office",
+  "layout": {
+   "type": "interior",
+   "kind": "home"
+  }
+ }
+}

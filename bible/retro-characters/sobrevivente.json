@@ -1,0 +1,29 @@
+{
+ "id": "sobrevivente",
+ "name": "Sobrevivente",
+ "description": "A última pessoa da Terra: moletom verde-oliva, jeans, tênis, mochila.",
+ "palette": {
+  "skin": "#e8b48a",
+  "body": "#5a6a3a",
+  "legs": "#2f3f6f",
+  "hair": "#2a1a10",
+  "accent": "#e8c83a"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "def": {
+  "name": "Sobrevivente",
+  "description": "A última pessoa da Terra: moletom verde-oliva, jeans, tênis, mochila.",
+  "skin": "#e8b48a",
+  "body": "#5a6a3a",
+  "legs": "#2f3f6f",
+  "hair": "#2a1a10",
+  "accent": "#e8c83a",
+  "shoes": "#d8d4c8",
+  "build": "average",
+  "outfit": "hoodie",
+  "hairStyle": "short",
+  "accessories": [
+   "backpack"
+  ]
+ }
+}

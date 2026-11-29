@@ -1,0 +1,13 @@
+{
+ "id": "voyager-um-dia-luz-base-lancamento",
+ "name": "Base de lançamento",
+ "description": "Litoral com plataforma de foguete ao entardecer.",
+ "palette": {},
+ "source": "episodio:voyager-um-dia-luz",
+ "env": {
+  "name": "Base de lançamento",
+  "description": "Litoral com plataforma de foguete ao entardecer.",
+  "preset": "coast",
+  "time": "dusk"
+ }
+}

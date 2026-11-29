@@ -1,0 +1,11 @@
+{
+ "id": "forest",
+ "name": "Floresta",
+ "description": "Clareira cercada de árvores e pinheiros densos, com folhas caindo.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "forest"
+ }
+}

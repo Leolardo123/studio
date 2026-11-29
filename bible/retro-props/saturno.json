@@ -1,0 +1,88 @@
+{
+ "id": "saturno",
+ "name": "Saturno",
+ "description": "Planeta amarelado com anéis largos.",
+ "palette": {
+  "0": "#e8d090",
+  "1": "#c8b080",
+  "2": "#a89060",
+  "3": "#e8d8a8"
+ },
+ "source": "episodio:voyager-um-dia-luz",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    2,
+    20,
+    14
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#e8d090"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    4,
+    4,
+    0.03,
+    40
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    12,
+    0,
+    8
+   ],
+   "color": "#c8b080"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    3.2,
+    3.2,
+    0.035,
+    40
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    12,
+    0,
+    8
+   ],
+   "color": "#a89060"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    2.6,
+    2.6,
+    0.04,
+    40
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    12,
+    0,
+    8
+   ],
+   "color": "#e8d8a8"
+  }
+ ]
+}

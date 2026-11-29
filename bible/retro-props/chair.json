@@ -1,0 +1,10 @@
+{
+ "id": "chair",
+ "name": "Cadeira",
+ "description": "Cadeira de madeira.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "chair",
+ "options": {}
+}

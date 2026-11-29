@@ -1,0 +1,381 @@
+{
+ "id": "coluna-separacao",
+ "name": "Bateria de separação (extração por solvente)",
+ "description": "Cinco colunas de vidro com líquidos coloridos em camadas, ligadas por canos, sobre um rack metálico.",
+ "palette": {
+  "0": "#5a6270",
+  "1": "#c8e8f0",
+  "2": "#ff7ab8",
+  "3": "#ffc8e0",
+  "4": "#3a4250"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    3.6,
+    0.15,
+    0.8
+   ],
+   "pos": [
+    0,
+    0.9,
+    0
+   ],
+   "color": "#5a6270"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.22,
+    0.22,
+    1.8,
+    10
+   ],
+   "pos": [
+    -1.4,
+    1.9,
+    0
+   ],
+   "color": "#c8e8f0"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.2,
+    0.2,
+    0.6,
+    10
+   ],
+   "pos": [
+    -1.4,
+    1.35,
+    0
+   ],
+   "color": "#ff7ab8",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.2,
+    0.2,
+    0.5,
+    10
+   ],
+   "pos": [
+    -1.4,
+    1.95,
+    0
+   ],
+   "color": "#ffc8e0",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.25,
+    0.25,
+    0.1,
+    10
+   ],
+   "pos": [
+    -1.4,
+    2.85,
+    0
+   ],
+   "color": "#3a4250"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.22,
+    0.22,
+    1.8,
+    10
+   ],
+   "pos": [
+    -0.7,
+    1.9,
+    0
+   ],
+   "color": "#c8e8f0"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.2,
+    0.2,
+    0.6,
+    10
+   ],
+   "pos": [
+    -0.7,
+    1.35,
+    0
+   ],
+   "color": "#7ae87a",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.2,
+    0.2,
+    0.5,
+    10
+   ],
+   "pos": [
+    -0.7,
+    1.95,
+    0
+   ],
+   "color": "#c8ffc0",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.25,
+    0.25,
+    0.1,
+    10
+   ],
+   "pos": [
+    -0.7,
+    2.85,
+    0
+   ],
+   "color": "#3a4250"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.22,
+    0.22,
+    1.8,
+    10
+   ],
+   "pos": [
+    0,
+    1.9,
+    0
+   ],
+   "color": "#c8e8f0"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.2,
+    0.2,
+    0.6,
+    10
+   ],
+   "pos": [
+    0,
+    1.35,
+    0
+   ],
+   "color": "#ffd93b",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.2,
+    0.2,
+    0.5,
+    10
+   ],
+   "pos": [
+    0,
+    1.95,
+    0
+   ],
+   "color": "#fff0a0",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.25,
+    0.25,
+    0.1,
+    10
+   ],
+   "pos": [
+    0,
+    2.85,
+    0
+   ],
+   "color": "#3a4250"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.22,
+    0.22,
+    1.8,
+    10
+   ],
+   "pos": [
+    0.7,
+    1.9,
+    0
+   ],
+   "color": "#c8e8f0"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.2,
+    0.2,
+    0.6,
+    10
+   ],
+   "pos": [
+    0.7,
+    1.35,
+    0
+   ],
+   "color": "#b88aff",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.2,
+    0.2,
+    0.5,
+    10
+   ],
+   "pos": [
+    0.7,
+    1.95,
+    0
+   ],
+   "color": "#e0d0ff",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.25,
+    0.25,
+    0.1,
+    10
+   ],
+   "pos": [
+    0.7,
+    2.85,
+    0
+   ],
+   "color": "#3a4250"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.22,
+    0.22,
+    1.8,
+    10
+   ],
+   "pos": [
+    1.4,
+    1.9,
+    0
+   ],
+   "color": "#c8e8f0"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.2,
+    0.2,
+    0.6,
+    10
+   ],
+   "pos": [
+    1.4,
+    1.35,
+    0
+   ],
+   "color": "#ff9a5a",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.2,
+    0.2,
+    0.5,
+    10
+   ],
+   "pos": [
+    1.4,
+    1.95,
+    0
+   ],
+   "color": "#ffd0b0",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.25,
+    0.25,
+    0.1,
+    10
+   ],
+   "pos": [
+    1.4,
+    2.85,
+    0
+   ],
+   "color": "#3a4250"
+  },
+  {
+   "shape": "box",
+   "size": [
+    3,
+    0.08,
+    0.08
+   ],
+   "pos": [
+    0,
+    2.6,
+    0.2
+   ],
+   "color": "#8a9098"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    0.9,
+    0.1
+   ],
+   "pos": [
+    -1.6,
+    0.45,
+    0
+   ],
+   "color": "#5a6270"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    0.9,
+    0.1
+   ],
+   "pos": [
+    1.6,
+    0.45,
+    0
+   ],
+   "color": "#5a6270"
+  }
+ ]
+}

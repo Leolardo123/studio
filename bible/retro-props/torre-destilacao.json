@@ -1,0 +1,165 @@
+{
+ "id": "torre-destilacao",
+ "name": "Torre de destilação",
+ "description": "Coluna alta com anéis, plataformas, tubos e tocha no topo.",
+ "palette": {
+  "0": "#c8ccd4",
+  "1": "#ffd93b",
+  "2": "#ffd93b",
+  "3": "#ffd93b",
+  "4": "#ffd93b"
+ },
+ "source": "episodio:processo-do-asfalto",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.7,
+    0.8,
+    9,
+    10
+   ],
+   "pos": [
+    0,
+    4.5,
+    0
+   ],
+   "color": "#c8ccd4",
+   "tex": "metal"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.95,
+    0.95,
+    0.12,
+    10
+   ],
+   "pos": [
+    0,
+    1.5,
+    0
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.95,
+    0.95,
+    0.12,
+    10
+   ],
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.95,
+    0.95,
+    0.12,
+    10
+   ],
+   "pos": [
+    0,
+    4.5,
+    0
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.95,
+    0.95,
+    0.12,
+    10
+   ],
+   "pos": [
+    0,
+    6,
+    0
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.95,
+    0.95,
+    0.12,
+    10
+   ],
+   "pos": [
+    0,
+    7.5,
+    0
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.1,
+    0.1,
+    9,
+    6
+   ],
+   "pos": [
+    1,
+    4.5,
+    0
+   ],
+   "color": "#8a8f9c"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.1,
+    0.1,
+    6,
+    6
+   ],
+   "pos": [
+    -1,
+    3,
+    0.2
+   ],
+   "color": "#8a8f9c"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.25,
+    0.25,
+    0.8,
+    8
+   ],
+   "pos": [
+    0,
+    9.4,
+    0
+   ],
+   "color": "#3a3f4a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.2,
+    0.5,
+    1.2
+   ],
+   "pos": [
+    0,
+    0.25,
+    0
+   ],
+   "color": "#5a5f6a"
+  }
+ ]
+}

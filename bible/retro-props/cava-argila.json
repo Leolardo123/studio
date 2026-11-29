@@ -1,0 +1,199 @@
+{
+ "id": "cava-argila",
+ "name": "Cava de argila em bancadas",
+ "description": "Encosta de mina a céu aberto cortada em bancadas de argila vermelha e laranja, como a de terras raras em Minaçu (GO).",
+ "palette": {
+  "0": "#c0582e",
+  "1": "#d8743a",
+  "2": "#a84a28",
+  "3": "#d06a34",
+  "4": "#b85a2e"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    40,
+    1.6,
+    5
+   ],
+   "pos": [
+    0,
+    0.8,
+    0
+   ],
+   "color": "#c0582e",
+   "tex": "dirt",
+   "tile": [
+    10,
+    1
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    40,
+    1.6,
+    5
+   ],
+   "pos": [
+    0,
+    2.4000000000000004,
+    -4.2
+   ],
+   "color": "#d8743a",
+   "tex": "dirt",
+   "tile": [
+    10,
+    1
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    40,
+    1.6,
+    5
+   ],
+   "pos": [
+    0,
+    4,
+    -8.4
+   ],
+   "color": "#a84a28",
+   "tex": "dirt",
+   "tile": [
+    10,
+    1
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    40,
+    1.6,
+    5
+   ],
+   "pos": [
+    0,
+    5.6000000000000005,
+    -12.600000000000001
+   ],
+   "color": "#d06a34",
+   "tex": "dirt",
+   "tile": [
+    10,
+    1
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    40,
+    1.6,
+    5
+   ],
+   "pos": [
+    0,
+    7.2,
+    -16.8
+   ],
+   "color": "#b85a2e",
+   "tex": "dirt",
+   "tile": [
+    10,
+    1
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    40,
+    0.12,
+    0.9
+   ],
+   "pos": [
+    0,
+    1.62,
+    2.05
+   ],
+   "color": "#f0c890"
+  },
+  {
+   "shape": "box",
+   "size": [
+    40,
+    0.12,
+    0.9
+   ],
+   "pos": [
+    0,
+    3.22,
+    -2.1500000000000004
+   ],
+   "color": "#f0c890"
+  },
+  {
+   "shape": "box",
+   "size": [
+    40,
+    0.12,
+    0.9
+   ],
+   "pos": [
+    0,
+    4.82,
+    -6.3500000000000005
+   ],
+   "color": "#f0c890"
+  },
+  {
+   "shape": "box",
+   "size": [
+    40,
+    0.12,
+    0.9
+   ],
+   "pos": [
+    0,
+    6.420000000000001,
+    -10.55
+   ],
+   "color": "#f0c890"
+  },
+  {
+   "shape": "box",
+   "size": [
+    40,
+    0.12,
+    0.9
+   ],
+   "pos": [
+    0,
+    8.02,
+    -14.75
+   ],
+   "color": "#f0c890"
+  },
+  {
+   "shape": "box",
+   "size": [
+    40,
+    1.2,
+    8
+   ],
+   "pos": [
+    0,
+    8.6,
+    -21
+   ],
+   "color": "#5a8a3a",
+   "tex": "grass",
+   "tile": [
+    10,
+    2
+   ]
+  }
+ ]
+}

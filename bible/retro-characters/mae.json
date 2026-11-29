@@ -1,0 +1,29 @@
+{
+ "id": "mae",
+ "name": "Mãe no sofá",
+ "description": "Senhora de suéter vinho, coque grisalho, óculos e avental.",
+ "palette": {
+  "skin": "#e0a880",
+  "body": "#c84a6a",
+  "legs": "#5a4a6a",
+  "hair": "#9a9a9a",
+  "accent": "#f4e0c0"
+ },
+ "source": "episodio:atrasado-para-casa",
+ "def": {
+  "name": "Mãe no sofá",
+  "description": "Senhora de suéter vinho, coque grisalho, óculos e avental.",
+  "skin": "#e0a880",
+  "outfit": "sweater",
+  "body": "#c84a6a",
+  "accent": "#f4e0c0",
+  "legs": "#5a4a6a",
+  "hairStyle": "bun",
+  "hair": "#9a9a9a",
+  "build": "chubby",
+  "accessories": [
+   "glasses",
+   "apron"
+  ]
+ }
+}

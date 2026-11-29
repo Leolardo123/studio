@@ -1,0 +1,85 @@
+{
+ "id": "relogio-24h",
+ "name": "Relógio de parede",
+ "description": "Relógio redondo branco de moldura vermelha.",
+ "palette": {
+  "0": "#d83a2a",
+  "1": "#f6f2e8",
+  "2": "#1c1c24",
+  "3": "#1c1c24"
+ },
+ "source": "episodio:voyager-um-dia-luz",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.6,
+    0.6,
+    0.1,
+    24
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#d83a2a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.52,
+    0.52,
+    0.11,
+    24
+   ],
+   "pos": [
+    0,
+    0,
+    0.005
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#f6f2e8",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.04,
+    0.38,
+    0.02
+   ],
+   "pos": [
+    0,
+    0.17,
+    0.07
+   ],
+   "color": "#1c1c24",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.28,
+    0.05,
+    0.02
+   ],
+   "pos": [
+    0.12,
+    0,
+    0.07
+   ],
+   "color": "#1c1c24",
+   "basic": true
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "banheira",
+ "name": "Banheira gigante",
+ "description": "Banheira branca com pés dourados, cheia de água azul até a borda.",
+ "palette": {
+  "0": "#f4f4f8",
+  "1": "#ffffff",
+  "2": "#3f8fe6",
+  "3": "#ffd93b",
+  "4": "#ffd93b"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    4.4,
+    1.4,
+    2.4
+   ],
+   "pos": [
+    0,
+    0.95,
+    0
+   ],
+   "color": "#f4f4f8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    4.4,
+    0.12,
+    0.2
+   ],
+   "pos": [
+    0,
+    1.7,
+    1.1
+   ],
+   "color": "#ffffff"
+  },
+  {
+   "shape": "box",
+   "size": [
+    4,
+    0.05,
+    2
+   ],
+   "pos": [
+    0,
+    1.67,
+    0
+   ],
+   "color": "#3f8fe6",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.22,
+    6,
+    5
+   ],
+   "pos": [
+    -1.9,
+    0.15,
+    -1
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.22,
+    6,
+    5
+   ],
+   "pos": [
+    1.9,
+    0.15,
+    -1
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.22,
+    6,
+    5
+   ],
+   "pos": [
+    -1.9,
+    0.15,
+    1
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.22,
+    6,
+    5
+   ],
+   "pos": [
+    1.9,
+    0.15,
+    1
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.08,
+    0.08,
+    0.6,
+    8
+   ],
+   "pos": [
+    -2,
+    2.05,
+    0
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.1,
+    0.1
+   ],
+   "pos": [
+    -1.8,
+    2.35,
+    0
+   ],
+   "color": "#c8ccd4"
+  }
+ ]
+}

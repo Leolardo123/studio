@@ -1,0 +1,25 @@
+{
+ "id": "faixa-ligacao",
+ "name": "Faixa com pintura de ligação",
+ "description": "Base com emulsão escura recém-aplicada.",
+ "palette": {
+  "0": "#4a3a30"
+ },
+ "source": "episodio:processo-do-asfalto",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    5,
+    0.21,
+    10
+   ],
+   "pos": [
+    0,
+    0.105,
+    0
+   ],
+   "color": "#4a3a30"
+  }
+ ]
+}

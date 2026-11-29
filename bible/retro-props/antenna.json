@@ -1,0 +1,10 @@
+{
+ "id": "antenna",
+ "name": "Antena",
+ "description": "Torre de antena com prato e luz vermelha que pisca.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "antenna",
+ "options": {}
+}

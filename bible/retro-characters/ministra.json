@@ -1,0 +1,26 @@
+{
+ "id": "ministra",
+ "name": "Ministra",
+ "description": "Personagem low poly do episódio preparados-para-o-apagao: chapéu/cabelo hair, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#f0c8a0",
+  "body": "#2a3f6a",
+  "legs": "#2a2f3c",
+  "hair": "#c8a060",
+  "accent": "#d94a3c"
+ },
+ "source": "episodio:preparados-para-o-apagao",
+ "def": {
+  "skin": "#f0c8a0",
+  "outfit": "suit",
+  "body": "#2a3f6a",
+  "accent": "#d94a3c",
+  "legs": "#2a2f3c",
+  "hairStyle": "bob",
+  "hair": "#c8a060",
+  "accessories": [
+   "glasses",
+   "badge"
+  ]
+ }
+}

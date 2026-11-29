@@ -1,0 +1,42 @@
+{
+ "id": "ana-branca",
+ "name": "Anã branca",
+ "description": "Núcleo estelar pequeno, branco-azulado.",
+ "palette": {
+  "0": "#cfe0ff",
+  "1": "#ffffff"
+ },
+ "source": "episodio:estrela-verde-ana-branca",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    1,
+    20,
+    14
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#cfe0ff",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.75,
+    16,
+    12
+   ],
+   "pos": [
+    0,
+    0,
+    0.3
+   ],
+   "color": "#ffffff",
+   "basic": true
+  }
+ ]
+}

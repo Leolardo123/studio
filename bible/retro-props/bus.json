@@ -1,0 +1,10 @@
+{
+ "id": "bus",
+ "name": "Ônibus",
+ "description": "Ônibus urbano com janelas.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "bus",
+ "options": {}
+}

@@ -1,0 +1,229 @@
+{
+ "id": "aviao-lidar",
+ "name": "Avião de levantamento LiDAR",
+ "description": "Bimotor branco de asa alta com faixa azul e o sensor LiDAR (casulo escuro de lente vermelha) embaixo da fuselagem.",
+ "palette": {
+  "0": "#f0f0f4",
+  "1": "#f0f0f4",
+  "2": "#2a5ad8",
+  "3": "#f0f0f4",
+  "4": "#c8ccd4"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.36,
+    0.3,
+    4.2,
+    8
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ],
+   "color": "#f0f0f4"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.36,
+    0.7,
+    8
+   ],
+   "pos": [
+    2.45,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    -90
+   ],
+   "color": "#f0f0f4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.37,
+    0.37,
+    2.6,
+    8
+   ],
+   "pos": [
+    0.2,
+    -0.05,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ],
+   "color": "#2a5ad8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.7,
+    0.08,
+    6.4
+   ],
+   "pos": [
+    0.4,
+    0.34,
+    0
+   ],
+   "color": "#f0f0f4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.2,
+    0.2,
+    1,
+    8
+   ],
+   "pos": [
+    0.75,
+    0.2,
+    -1.5
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.2,
+    0.2,
+    1,
+    8
+   ],
+   "pos": [
+    0.75,
+    0.2,
+    1.5
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.04,
+    0.9,
+    0.12
+   ],
+   "pos": [
+    1.27,
+    0.2,
+    -1.5
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.04,
+    0.9,
+    0.12
+   ],
+   "pos": [
+    1.27,
+    0.2,
+    1.5
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.7,
+    0.9,
+    0.08
+   ],
+   "pos": [
+    -1.9,
+    0.5,
+    0
+   ],
+   "color": "#2a5ad8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.06,
+    2
+   ],
+   "pos": [
+    -1.95,
+    0.12,
+    0
+   ],
+   "color": "#f0f0f4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.15,
+    0.35
+   ],
+   "pos": [
+    1.6,
+    0.22,
+    0
+   ],
+   "color": "#5a8ad8",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.26,
+    0.26,
+    0.36,
+    10
+   ],
+   "pos": [
+    0.2,
+    -0.42,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.15,
+    8,
+    6
+   ],
+   "pos": [
+    0.2,
+    -0.62,
+    0
+   ],
+   "color": "#ff3a3a",
+   "basic": true
+  }
+ ]
+}

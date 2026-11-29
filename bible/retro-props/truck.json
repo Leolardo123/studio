@@ -1,0 +1,10 @@
+{
+ "id": "truck",
+ "name": "Caminhão",
+ "description": "Caminhão baú de seis rodas.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "truck",
+ "options": {}
+}

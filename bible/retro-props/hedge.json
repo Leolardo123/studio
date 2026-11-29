@@ -1,0 +1,10 @@
+{
+ "id": "hedge",
+ "name": "Cerca viva",
+ "description": "Sebe aparada de folhas.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "hedge",
+ "options": {}
+}

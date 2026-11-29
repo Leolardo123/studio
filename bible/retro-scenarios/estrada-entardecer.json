@@ -1,0 +1,105 @@
+{
+ "id": "estrada-entardecer",
+ "name": "Estrada vazia ao entardecer",
+ "description": "Rodovia de asfalto entre morros e campos, postes de fios, placa verde \"Casa\" e sol baixo laranja; montanhas ao fundo.",
+ "palette": {},
+ "source": "episodio:atrasado-para-casa",
+ "env": {
+  "name": "Estrada vazia ao entardecer",
+  "description": "Rodovia de asfalto entre morros e campos, postes de fios, placa verde \"Casa\" e sol baixo laranja; montanhas ao fundo.",
+  "preset": "meadow",
+  "time": "dusk",
+  "terrain": {
+   "type": "hills",
+   "flat": 70
+  },
+  "layout": {
+   "type": "road",
+   "cars": 0,
+   "len": 240
+  },
+  "backdrop": [
+   "hills",
+   "mountains"
+  ],
+  "clouds": true,
+  "sun": {
+   "az": -8,
+   "el": 7,
+   "color": "#ffb060",
+   "size": 80
+  },
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 34,
+    "r0": 12,
+    "r1": 70
+   },
+   {
+    "type": "bush",
+    "n": 26,
+    "r0": 6,
+    "r1": 40
+   },
+   {
+    "type": "rock",
+    "n": 10,
+    "r0": 8,
+    "r1": 45
+   }
+  ],
+  "props": [
+   {
+    "type": "placa-casa",
+    "pos": [
+     3.9,
+     0,
+     -3.5
+    ],
+    "rot": -15
+   },
+   {
+    "type": "fence",
+    "pos": [
+     5.8,
+     0,
+     -12
+    ],
+    "rot": 90
+   },
+   {
+    "type": "fence",
+    "pos": [
+     5.8,
+     0,
+     -28
+    ],
+    "rot": 90
+   },
+   {
+    "type": "fence",
+    "pos": [
+     5.8,
+     0,
+     -44
+    ],
+    "rot": 90
+   },
+   {
+    "type": "caixa-ferramentas",
+    "pos": [
+     4.6,
+     0,
+     -14.6
+    ]
+   }
+  ],
+  "fx": [
+   {
+    "type": "leaves",
+    "n": 5
+   }
+  ]
+ }
+}

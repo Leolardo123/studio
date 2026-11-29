@@ -1,0 +1,10 @@
+{
+ "id": "silo",
+ "name": "Silo",
+ "description": "Silo metálico com cúpula.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "silo",
+ "options": {}
+}

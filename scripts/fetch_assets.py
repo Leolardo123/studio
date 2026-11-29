@@ -320,6 +320,9 @@ def cmd_episode(slug, args):
     lines = [f"# Créditos das imagens: {ep.get('title', slug)}", ""]
     for aid, m in meta.items():
         lines.append(f"- **{aid}**: {m.get('credit') or '(sem crédito)'}" + (f" ({m['source']})" if str(m.get("source", "")).startswith("http") else ""))
+    mc = (load_episode(slug).get("musicCredit") or {}).get("credit")      # seção de música (fetch_music.py) sobrevive à regravação
+    if mc:
+        lines += ["", "## Música", f"- {mc}"]
     (out_dir(slug) / "credits.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"assets.json e out/{slug}/credits.md escritos." + (f" {failed} falha(s)." if failed else ""))
     sys.exit(1 if failed else 0)

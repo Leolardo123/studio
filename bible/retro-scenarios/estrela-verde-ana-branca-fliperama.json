@@ -1,0 +1,13 @@
+{
+ "id": "estrela-verde-ana-branca-fliperama",
+ "name": "Fliperama sem sol",
+ "description": "Grade neon do fliperama, sem o sol atrás do personagem.",
+ "palette": {},
+ "source": "episodio:estrela-verde-ana-branca",
+ "env": {
+  "name": "Fliperama sem sol",
+  "description": "Grade neon do fliperama, sem o sol atrás do personagem.",
+  "preset": "arcade",
+  "sun": false
+ }
+}

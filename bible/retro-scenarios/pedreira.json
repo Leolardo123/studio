@@ -1,0 +1,51 @@
+{
+ "id": "pedreira",
+ "name": "Pedreira",
+ "description": "Cava de rocha em degraus, pilhas de brita e poeira.",
+ "palette": {},
+ "source": "episodio:processo-do-asfalto",
+ "env": {
+  "name": "Pedreira",
+  "description": "Cava de rocha em degraus, pilhas de brita e poeira.",
+  "preset": "canyon",
+  "time": "day",
+  "terrain": {
+   "type": "canyon",
+   "corridor": 11,
+   "amp": 12,
+   "mats": [
+    [
+     1,
+     "strata"
+    ]
+   ],
+   "steep": "strata"
+  },
+  "ground": {
+   "tex": "rock",
+   "tile": 40,
+   "size": 160
+  },
+  "backdrop": [
+   "mesas"
+  ],
+  "scatter": [
+   {
+    "type": "rock",
+    "n": 30,
+    "r0": 4,
+    "r1": 40,
+    "color": "#a8a098"
+   }
+  ],
+  "fx": [
+   {
+    "type": "dust",
+    "n": 10,
+    "spread": 14,
+    "rise": 2,
+    "size": 0.6
+   }
+  ]
+ }
+}

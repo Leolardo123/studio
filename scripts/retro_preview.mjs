@@ -26,19 +26,22 @@ for (const [kind, dir] of Object.entries(DIRS)) {
     if (wanted) jobs.push({ kind, id, out });
   }
 }
-console.log(`preview total ${jobs.length}`);
-if (!jobs.length) process.exit(0);
-fs.mkdirSync(OUT, { recursive: true });
+// --build-only <dir>: só monta a página (a janela de prévia do app usa para girar os modelos ao vivo) e sai
+const bo = process.argv.indexOf("--build-only"), buildOnly = bo > 0 ? path.resolve(process.argv[bo + 1] || path.join(ROOT, "out", ".retro-viewer", "web")) : "";
+if (!buildOnly) console.log(`preview total ${jobs.length}`);
+if (!buildOnly && !jobs.length) process.exit(0);
+if (!buildOnly) fs.mkdirSync(OUT, { recursive: true });
 
 // projeto temporário só para a página de foto: motor do kit + bible completa + um story.js mínimo
-const tmp = path.join(ROOT, "out", ".retro-preview", "web");
-fs.rmSync(path.join(ROOT, "out", ".retro-preview"), { recursive: true, force: true }); fs.mkdirSync(path.join(tmp, "lib"), { recursive: true });
+const tmp = buildOnly || path.join(ROOT, "out", ".retro-preview", "web");
+fs.rmSync(buildOnly || path.join(ROOT, "out", ".retro-preview"), { recursive: true, force: true }); fs.mkdirSync(path.join(tmp, "lib"), { recursive: true });
 for (const f of fs.readdirSync(path.join(ROOT, "retro/kit/engine"))) fs.copyFileSync(path.join(ROOT, "retro/kit/engine", f), path.join(tmp, f));
 fs.copyFileSync(path.join(ROOT, "retro/kit/vendor/three.module.js"), path.join(tmp, "lib/three.module.js"));
 fs.writeFileSync(path.join(tmp, "story.js"), `export const FPS=30, TOTAL=30, PIX=3; export const SHOTS=[{id:'p',a:0,b:29,env:'meadow'}]; export const camAt=()=>({pos:[0,2,8],look:[0,1,0],fov:40}); export const actorsAt=()=>[]; export const CHARS={};`);
 spawnSync(process.execPath, [path.join(ROOT, "scripts/retro_bible.mjs"), "build"], { stdio: "ignore" });
 const bj = spawnSync(process.execPath, ["-e", `import('${path.join(ROOT, "scripts/retro_bible.mjs").replace(/\\/g, "/")}').then(m=>m.writeBibleJs(${JSON.stringify(tmp)}))`], { stdio: "inherit" });
 if (bj.status) process.exit(1);
+if (buildOnly) { console.log("retro viewer ok " + tmp); process.exit(0); }
 
 const srv = http.createServer((q, s) => {
   const p = path.join(tmp, decodeURIComponent(q.url.split("?")[0]));

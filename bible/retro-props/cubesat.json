@@ -1,0 +1,55 @@
+{
+ "id": "cubesat",
+ "name": "Cubesat LICIACube",
+ "description": "Satélite pequeno em caixa com painéis.",
+ "palette": {
+  "0": "#c8ccd4",
+  "1": "#2a3a8a",
+  "2": "#2a3a8a"
+ },
+ "source": "episodio:missao-dart-asteroide",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.3,
+    0.3,
+    0.45
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#c8ccd4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.02,
+    0.3
+   ],
+   "pos": [
+    -0.45,
+    0,
+    0
+   ],
+   "color": "#2a3a8a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.02,
+    0.3
+   ],
+   "pos": [
+    0.45,
+    0,
+    0
+   ],
+   "color": "#2a3a8a"
+  }
+ ]
+}

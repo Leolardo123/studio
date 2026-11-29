@@ -1,0 +1,58 @@
+{
+ "id": "superficie-lunar",
+ "name": "Superfície da Lua",
+ "description": "Chão cinza com crateras e pedras, céu preto estrelado e a Terra no horizonte.",
+ "palette": {},
+ "source": "episodio:lego-poeira-da-lua",
+ "env": {
+  "name": "Superfície da Lua",
+  "description": "Chão cinza com crateras e pedras, céu preto estrelado e a Terra no horizonte.",
+  "preset": "space",
+  "ground": {
+   "tex": "concrete",
+   "tile": 40,
+   "size": 160,
+   "color": "#a8a8b0"
+  },
+  "terrain": {
+   "type": "hills",
+   "amp": 1.6,
+   "mats": [
+    [
+     1,
+     "concrete"
+    ]
+   ]
+  },
+  "backdrop": [
+   {
+    "type": "hills",
+    "color": "#7a7a84",
+    "hi": "#a8a8b4"
+   }
+  ],
+  "scatter": [
+   {
+    "type": "rock",
+    "n": 26,
+    "r0": 5,
+    "r1": 40,
+    "color": [
+     "#8a8a92",
+     "#6a6a72"
+    ]
+   }
+  ],
+  "props": [
+   {
+    "type": "terra",
+    "pos": [
+     -14,
+     16,
+     -70
+    ],
+    "s": 2.4
+   }
+  ]
+ }
+}

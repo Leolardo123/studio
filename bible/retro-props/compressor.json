@@ -1,0 +1,164 @@
+{
+ "id": "compressor",
+ "name": "Compressor de ar",
+ "description": "Compressor de oficina vermelho: tanque horizontal sobre rodas, motor, manômetro e saída da mangueira.",
+ "palette": {
+  "0": "#d8302a",
+  "1": "#2a2f3a",
+  "2": "#f4f4f0",
+  "3": "#ff4a3a",
+  "4": "#1a1a20"
+ },
+ "source": "episodio:robo-que-corre-sem-eletronica",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.36,
+    0.36,
+    1.3,
+    10
+   ],
+   "pos": [
+    0,
+    0.5,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ],
+   "color": "#d8302a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.36,
+    0.4
+   ],
+   "pos": [
+    -0.1,
+    0.98,
+    0
+   ],
+   "color": "#2a2f3a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.18,
+    0.18,
+    0.06,
+    10
+   ],
+   "pos": [
+    0.3,
+    1,
+    0.22
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#f4f4f0",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.02,
+    0.13,
+    0.02
+   ],
+   "pos": [
+    0.33,
+    1.03,
+    0.26
+   ],
+   "rot": [
+    0,
+    0,
+    -40
+   ],
+   "color": "#ff4a3a",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.14,
+    0.14,
+    0.08,
+    8
+   ],
+   "pos": [
+    -0.5,
+    0.14,
+    0.32
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1a1a20"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.14,
+    0.14,
+    0.08,
+    8
+   ],
+   "pos": [
+    -0.5,
+    0.14,
+    -0.32
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1a1a20"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.3,
+    0.08
+   ],
+   "pos": [
+    0.55,
+    0.12,
+    0
+   ],
+   "color": "#2a2f3a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.05,
+    0.05,
+    0.12,
+    6
+   ],
+   "pos": [
+    0.7,
+    0.5,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ],
+   "color": "#ffc21a"
+  }
+ ]
+}

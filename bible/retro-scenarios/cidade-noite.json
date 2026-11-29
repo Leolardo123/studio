@@ -1,0 +1,12 @@
+{
+ "id": "cidade-noite",
+ "name": "Cidade moderna à noite",
+ "description": "Avenida com prédios de janelas acesas.",
+ "palette": {},
+ "source": "episodio:falha-de-san-andreas-v2",
+ "env": {
+  "name": "Cidade moderna à noite",
+  "description": "Avenida com prédios de janelas acesas.",
+  "preset": "night"
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "id": "io",
+ "name": "Io",
+ "description": "Lua amarela de Júpiter com manchas laranja, pretas e brancas de vulcões.",
+ "palette": {
+  "0": "#e8d44a",
+  "1": "#c86a1a",
+  "2": "#c86a1a",
+  "3": "#c86a1a",
+  "4": "#c86a1a"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    1,
+    18,
+    12
+   ],
+   "color": "#e8d44a",
+   "emissive": "#a89a30"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.16,
+    6,
+    5
+   ],
+   "pos": [
+    -0.64,
+    -0.66,
+    -0.23
+   ],
+   "color": "#c86a1a",
+   "emissive": "#c86a1a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.21000000000000002,
+    6,
+    5
+   ],
+   "pos": [
+    0.83,
+    0.3,
+    -0.34
+   ],
+   "color": "#c86a1a",
+   "emissive": "#c86a1a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.26,
+    6,
+    5
+   ],
+   "pos": [
+    -0.31,
+    0.6,
+    0.67
+   ],
+   "color": "#c86a1a",
+   "emissive": "#c86a1a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.16,
+    6,
+    5
+   ],
+   "pos": [
+    -0.25,
+    -0.46,
+    -0.8
+   ],
+   "color": "#c86a1a",
+   "emissive": "#c86a1a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.21000000000000002,
+    6,
+    5
+   ],
+   "pos": [
+    0.7,
+    -0.5,
+    0.4
+   ],
+   "color": "#c86a1a",
+   "emissive": "#c86a1a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.26,
+    6,
+    5
+   ],
+   "pos": [
+    -0.74,
+    0.57,
+    0.16
+   ],
+   "color": "#c86a1a",
+   "emissive": "#c86a1a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.16,
+    6,
+    5
+   ],
+   "pos": [
+    -0.46,
+    -0.21,
+    -0.8
+   ],
+   "color": "#2a2010",
+   "emissive": "#2a2010"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.21000000000000002,
+    6,
+    5
+   ],
+   "pos": [
+    0.64,
+    0.68,
+    0.2
+   ],
+   "color": "#2a2010",
+   "emissive": "#2a2010"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.26,
+    6,
+    5
+   ],
+   "pos": [
+    -0.86,
+    0.02,
+    0.4
+   ],
+   "color": "#2a2010",
+   "emissive": "#2a2010"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.16,
+    6,
+    5
+   ],
+   "pos": [
+    0.25,
+    -0.68,
+    -0.61
+   ],
+   "color": "#2a2010",
+   "emissive": "#2a2010"
+  }
+ ]
+}

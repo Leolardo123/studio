@@ -1,0 +1,29 @@
+{
+ "id": "operador",
+ "name": "Operador de radar",
+ "description": "Militar de farda verde-oliva, boné e fones de ouvido.",
+ "palette": {
+  "skin": "#c98a5a",
+  "body": "#5a6a3a",
+  "legs": "#4a5a32",
+  "hair": "#1a1a12",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:atrasado-para-casa",
+ "def": {
+  "name": "Operador de radar",
+  "description": "Militar de farda verde-oliva, boné e fones de ouvido.",
+  "skin": "#c98a5a",
+  "outfit": "uniform",
+  "body": "#5a6a3a",
+  "accent": "#ffd93b",
+  "legs": "#4a5a32",
+  "hat": "cap",
+  "hairStyle": "short",
+  "hair": "#1a1a12",
+  "build": "strong",
+  "accessories": [
+   "headphones"
+  ]
+ }
+}

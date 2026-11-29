@@ -1,0 +1,23 @@
+{
+ "id": "tempestade",
+ "name": "Tempestade",
+ "description": "Campo com torres sob tempestade com raios.",
+ "palette": {},
+ "source": "episodio:preparados-para-o-apagao",
+ "env": {
+  "name": "Tempestade",
+  "description": "Campo com torres sob tempestade com raios.",
+  "preset": "farm",
+  "weather": "storm",
+  "layout": null,
+  "terrain": "hills",
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 20,
+    "r0": 12,
+    "r1": 60
+   }
+  ]
+ }
+}

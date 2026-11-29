@@ -1,0 +1,10 @@
+{
+ "id": "trafficlight",
+ "name": "Semáforo",
+ "description": "Semáforo que troca de cor.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "trafficlight",
+ "options": {}
+}

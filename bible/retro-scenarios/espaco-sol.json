@@ -1,0 +1,12 @@
+{
+ "id": "espaco-sol",
+ "name": "Espaço com o Sol",
+ "description": "Espaço escuro com o Sol brilhante e a Terra.",
+ "palette": {},
+ "source": "episodio:preparados-para-o-apagao",
+ "env": {
+  "name": "Espaço com o Sol",
+  "description": "Espaço escuro com o Sol brilhante e a Terra.",
+  "preset": "space"
+ }
+}

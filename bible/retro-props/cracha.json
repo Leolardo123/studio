@@ -1,0 +1,58 @@
+{
+ "id": "cracha",
+ "name": "Crachá de funcionário",
+ "description": "Crachá branco com faixa vermelha e foto.",
+ "palette": {
+  "0": "#ffffff",
+  "1": "#d8362a",
+  "2": "#e8a830"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.12,
+    0.08,
+    0.02
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#ffffff",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.12,
+    0.02,
+    0.022
+   ],
+   "pos": [
+    0,
+    0.03,
+    0
+   ],
+   "color": "#d8362a",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.03,
+    0.035,
+    0.024
+   ],
+   "pos": [
+    -0.035,
+    -0.008,
+    0
+   ],
+   "color": "#e8a830",
+   "basic": true
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "pacote-fralda",
+ "name": "Pacote de fraldas",
+ "description": "Pacote grande de fraldas azul-claro com faixa amarela.",
+ "palette": {
+  "0": "#8ad0ff",
+  "1": "#f2f2f2",
+  "2": "#ffd23a"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.5,
+    0.36
+   ],
+   "pos": [
+    0,
+    0.25,
+    0
+   ],
+   "color": "#8ad0ff"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.4,
+    0.3,
+    0.02
+   ],
+   "pos": [
+    0,
+    0.27,
+    0.19
+   ],
+   "color": "#f2f2f2"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.06,
+    0.37
+   ],
+   "pos": [
+    0,
+    0.08,
+    0
+   ],
+   "color": "#ffd23a"
+  }
+ ]
+}

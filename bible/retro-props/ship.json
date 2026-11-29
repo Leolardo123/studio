@@ -1,0 +1,10 @@
+{
+ "id": "ship",
+ "name": "Navio cargueiro",
+ "description": "Navio com contêineres, ponte de comando e chaminé com fumaça.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "ship",
+ "options": {}
+}

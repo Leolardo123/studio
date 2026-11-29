@@ -1,6 +1,7 @@
 // Procedural pixel-art textures: tiny canvases (16/32 px), hand-picked palettes, ordered dithering, drawn with fillRect so
 // nothing is ever blurred. Textures use NearestFilter + RepeatWrapping.
 import * as THREE from './lib/three.module.js';
+import { EARTH } from './earthmap.js';
 
 const rngOf = (seed) => { let s = seed >>> 0; return () => { s = (s + 0x6d2b79f5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; };
 const B4 = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
@@ -14,6 +15,9 @@ export const PAL = {
   night: ['#0a0a1e', '#14143a', '#1f1f5c', '#3a3a8a'], leaf: ['#1e4d2b', '#2f7a3a', '#48a84a', '#8ee06a'],
   roof: ['#4a1620', '#7a2230', '#a83a3a', '#d4604a'], cloud: ['#b8c8e8', '#d8e4f6', '#f0f5ff', '#ffffff'],
   checker: ['#202030', '#3a3a58', '#6a6a98', '#a8a8d8'], neon: ['#2a0a3a', '#7a1fa8', '#ff3fa0', '#3ff0ff'],
+  rock: ['#4a4038', '#6a5a4c', '#8a7a68', '#a89a86'], strata: ['#6a3a2a', '#8f5236', '#b8744a', '#d8a070'], basalt: ['#17151a', '#26232b', '#3a353f', '#57505c'],
+  asphalt: ['#25262c', '#2f3038', '#3a3b44', '#4a4b55'], pave: ['#6a6a70', '#85858c', '#9c9ca4', '#b8b8c0'], concrete: ['#6e6e72', '#85858a', '#9a9aa0', '#b4b4ba'],
+  plowed: ['#3a2416', '#553420', '#70482c', '#8a5e3a'], tiles: ['#aab0bc', '#c4cad6', '#dde2ea', '#f2f5fa'], cobble: ['#3c3a40', '#56535a', '#737078', '#93909a'],
 };
 
 function canvas(n) { const c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d'); x.imageSmoothingEnabled = false; return [c, x]; }
@@ -45,7 +49,21 @@ export const GEN = {
   neon(n, seed, p = PAL.neon) { const [c, x] = canvas(n); fill(x, p[0], 0, 0, n, n); for (let i = 0; i < n; i += 8) { fill(x, p[1], i, 0, 1, n); fill(x, p[1], 0, i, n, 1); } fill(x, p[2], 0, 0, n, 1); fill(x, p[3], 0, 0, 1, n); return c; },
   cloud(n, seed, p = PAL.cloud) { const [c, x] = canvas(n), r = rngOf(seed), f = smoothNoise(r, n, 5); for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) fill(x, p[dith(f(i, j), i, j)], i, j); return c; },
   stars(n, seed, p = PAL.night) { const [c, x] = canvas(n), r = rngOf(seed); fill(x, p[0], 0, 0, n, n); for (let k = 0; k < n / 2; k++) fill(x, k % 5 ? p[3] : '#ffffff', (r() * n) | 0, (r() * n) | 0); return c; },
+  // ---- cenários vastos (world.js / places.js)
+  rock(n, seed, p = PAL.rock) { const [c, x] = canvas(n), r = rngOf(seed), f = smoothNoise(r, n, 5); for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) fill(x, p[dith(f(i, j) * 0.75 + r() * 0.25, i, j)], i, j); for (let k = 0; k < n / 3; k++) { let i = (r() * n) | 0, j = (r() * n) | 0; for (let q = 0; q < 5; q++) { fill(x, p[0], i % n, j % n); i += 1; j += r() > 0.5 ? 1 : 0; } } return c; },
+  strata(n, seed, p = PAL.strata) { const [c, x] = canvas(n), r = rngOf(seed), f = smoothNoise(r, n, 8); for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const b = Math.floor((j + f(i, j) * 3) / (n / 6)); fill(x, p[(b * 3 + (r() < 0.12 ? 1 : 0)) % 4], i, j); } return c; },
+  basalt(n, seed, p = PAL.basalt) { const [c, x] = canvas(n), r = rngOf(seed), f = smoothNoise(r, n, 4); for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) fill(x, p[dith(f(i, j) * 0.8 + r() * 0.2, i, j)], i, j); return c; },
+  asphalt(n, seed, p = PAL.asphalt) { const [c, x] = canvas(n), r = rngOf(seed); for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) fill(x, p[r() < 0.08 ? 3 : r() < 0.3 ? 2 : 1], i, j); for (let k = 0; k < 3; k++) { let i = (r() * n) | 0, j = (r() * n) | 0; for (let q = 0; q < 6; q++) { fill(x, p[0], i % n, j % n); i += r() > 0.5 ? 1 : 0; j += 1; } } return c; },
+  pave(n, seed, p = PAL.pave) { const [c, x] = canvas(n), r = rngOf(seed), s = n / 2; for (let b = 0; b < 4; b++) { const i0 = (b % 2) * s, j0 = (b >> 1) * s; fill(x, p[1 + ((r() * 2) | 0)], i0, j0, s, s); for (let k = 0; k < s; k++) if (r() < 0.3) fill(x, p[3], i0 + ((r() * s) | 0), j0 + ((r() * s) | 0)); fill(x, p[0], i0, j0, s, 1); fill(x, p[0], i0, j0, 1, s); } return c; },
+  concrete(n, seed, p = PAL.concrete) { const [c, x] = canvas(n), r = rngOf(seed), f = smoothNoise(r, n, 7); for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) fill(x, p[1 + dith(f(i, j) * 0.7 + r() * 0.3, i, j, 3)], i, j); fill(x, p[0], 0, 0, n, 1); return c; },
+  plowed(n, seed, p = PAL.plowed) { const [c, x] = canvas(n), r = rngOf(seed); for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) fill(x, p[(i % 4 < 2 ? 2 : 1) + (r() < 0.15 ? 1 : 0) - (i % 4 === 3 ? 1 : 0)], i, j); return c; },
+  tiles(n, seed, p = PAL.tiles) { const [c, x] = canvas(n), s = n / 2; for (let b = 0; b < 4; b++) { const i0 = (b % 2) * s, j0 = (b >> 1) * s; fill(x, p[(b % 2) ^ (b >> 1) ? 2 : 3], i0, j0, s, s); fill(x, p[0], i0, j0, s, 1); fill(x, p[0], i0, j0, 1, s); fill(x, p[1], i0 + 1, j0 + s - 1, s - 1, 1); } return c; },
+  cobble(n, seed, p = PAL.cobble) { const [c, x] = canvas(n), r = rngOf(seed); fill(x, p[0], 0, 0, n, n); const s = n / 4; for (let row = 0; row < 4; row++) for (let col = -1; col < 4; col++) { const x0 = col * s + (row % 2 ? s / 2 : 0); fill(x, p[1 + ((r() * 3) | 0)], x0 + 1, row * s + 1, s - 1, s - 1); fill(x, p[3], x0 + 1, row * s + 1, s - 2, 1); } return c; },
 };
+// mapa-múndi real em pixel art (Natural Earth, gerado por tools/make_earth_tex.py): use tex: 'earth' numa esfera
+GEN.earth = () => { const c = document.createElement('canvas'); c.width = EARTH.w; c.height = EARTH.h; const x = c.getContext('2d'), img = x.createImageData(EARTH.w, EARTH.h), b = atob(EARTH.b64), rgb = EARTH.pal.map((h) => [1, 3, 5].map((k) => parseInt(h.slice(k, k + 2), 16)));
+  for (let i = 0; i < b.length; i++) { const v = b.charCodeAt(i); for (const [k, idx] of [[0, v >> 4], [1, v & 15]]) { const o = (i * 2 + k) * 4, q = rgb[idx]; img.data[o] = q[0]; img.data[o + 1] = q[1]; img.data[o + 2] = q[2]; img.data[o + 3] = 255; } }
+  x.putImageData(img, 0, 0); return c; };
 export const TEX_NAMES = Object.keys(GEN);
 
 const cache = new Map();

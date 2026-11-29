@@ -1,0 +1,11 @@
+{
+ "id": "city",
+ "name": "Cidade",
+ "description": "Rua principal com quarteirões, prédios variados, lojas, postes, carros, semáforos e figurantes; skyline ao fundo.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "city"
+ }
+}

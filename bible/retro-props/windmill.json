@@ -1,0 +1,10 @@
+{
+ "id": "windmill",
+ "name": "Moinho de vento",
+ "description": "Moinho de pedra com pás que giram.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "windmill",
+ "options": {}
+}

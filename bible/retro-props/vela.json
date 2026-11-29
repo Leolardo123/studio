@@ -1,0 +1,58 @@
+{
+ "id": "vela",
+ "name": "Vela acesa",
+ "description": "Vela branca num pires de latão com chama amarela.",
+ "palette": {
+  "0": "#a8843a",
+  "1": "#f2ead8",
+  "2": "#ffd23a"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.08,
+    0.09,
+    0.03,
+    8
+   ],
+   "pos": [
+    0,
+    0.015,
+    0
+   ],
+   "color": "#a8843a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.04,
+    0.04,
+    0.22,
+    8
+   ],
+   "pos": [
+    0,
+    0.14,
+    0
+   ],
+   "color": "#f2ead8"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.025,
+    0.08,
+    5
+   ],
+   "pos": [
+    0,
+    0.3,
+    0
+   ],
+   "color": "#ffd23a",
+   "basic": true
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "rio-barrento",
+ "name": "Rio barrento",
+ "description": "Faixa larga de rio cor de barro.",
+ "palette": {
+  "0": "#b89a60"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    90,
+    0.1,
+    16
+   ],
+   "pos": [
+    0,
+    0.02,
+    0
+   ],
+   "color": "#b89a60",
+   "tex": "water",
+   "tile": [
+    20,
+    4
+   ]
+  }
+ ]
+}

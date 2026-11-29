@@ -1,0 +1,10 @@
+{
+ "id": "barn",
+ "name": "Celeiro",
+ "description": "Celeiro vermelho de tábuas.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "barn",
+ "options": {}
+}

@@ -1,0 +1,10 @@
+{
+ "id": "bridge",
+ "name": "Ponte",
+ "description": "Ponte de concreto com pilares e guarda-corpo (len = comprimento).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "bridge",
+ "options": {}
+}

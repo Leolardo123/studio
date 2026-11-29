@@ -1,0 +1,53 @@
+{
+ "id": "casa-vazia",
+ "name": "Sala vazia de dia",
+ "description": "Sala de apartamento sem ninguém, luz fria pela janela, geladeira aberta no canto.",
+ "palette": {
+  "light": "#d8e0f0"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "env": {
+  "name": "Sala vazia de dia",
+  "description": "Sala de apartamento sem ninguém, luz fria pela janela, geladeira aberta no canto.",
+  "preset": "office",
+  "layout": {
+   "type": "interior",
+   "kind": "home"
+  },
+  "light": {
+   "amb": 0.9,
+   "sun": 0.7,
+   "dir": [
+    2,
+    6,
+    5
+   ],
+   "col": "#d8e0f0"
+  },
+  "props": [
+   {
+    "type": "geladeira-podre",
+    "pos": [
+     -4.3,
+     0,
+     -5.3
+    ]
+   }
+  ],
+  "fx": [
+   {
+    "type": "dust",
+    "at": [
+     -1,
+     1.6,
+     -1
+    ],
+    "n": 14,
+    "size": 0.04,
+    "spread": 2.5,
+    "rise": 0.2,
+    "opacity": 0.5
+   }
+  ]
+ }
+}

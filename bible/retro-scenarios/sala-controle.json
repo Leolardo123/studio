@@ -1,0 +1,13 @@
+{
+ "id": "sala-controle",
+ "name": "Sala de controle",
+ "description": "Sala de controle da missão com telas.",
+ "palette": {},
+ "source": "episodio:missao-dart-asteroide",
+ "env": {
+  "name": "Sala de controle",
+  "description": "Sala de controle da missão com telas.",
+  "preset": "lab",
+  "time": "night"
+ }
+}

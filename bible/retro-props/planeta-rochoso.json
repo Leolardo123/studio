@@ -1,0 +1,52 @@
+{
+ "id": "planeta-rochoso",
+ "name": "Planeta rochoso",
+ "description": "Planeta pequeno, marrom e craterado.",
+ "palette": {
+  "0": "#9a6a4a",
+  "1": "#7a5038",
+  "2": "#6a4430"
+ },
+ "source": "episodio:estrela-verde-ana-branca",
+ "parts": [
+  {
+   "shape": "ico",
+   "size": [
+    1,
+    1
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#9a6a4a"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.25,
+    0
+   ],
+   "pos": [
+    0.6,
+    0.5,
+    0.6
+   ],
+   "color": "#7a5038"
+  },
+  {
+   "shape": "ico",
+   "size": [
+    0.2,
+    0
+   ],
+   "pos": [
+    -0.5,
+    -0.4,
+    0.7
+   ],
+   "color": "#6a4430"
+  }
+ ]
+}

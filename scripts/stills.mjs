@@ -25,6 +25,7 @@ if (epJson.engine === "cartoon" || epJson.engine === "retro") {  // motor de car
   const r = spawnSync("node", [path.join(ROOT, "scripts/cartoon_render.mjs"), slug, ...a, "--out", outDir, "--q", "0.85"], { stdio: "inherit", cwd: ROOT });
   if (!r.status) spawnSync("node", [path.join(ROOT, "scripts/scenes_index.mjs"), slug], { stdio: "ignore", cwd: ROOT });
   if (!r.status && epJson.engine === "retro") spawnSync("node", [path.join(ROOT, "scripts/retro_bible.mjs"), "save", slug], { stdio: "inherit", cwd: ROOT });   // modelos do episódio -> aba Assets
+  if (!r.status && epJson.engine === "retro") spawnSync("node", [path.join(ROOT, "scripts/retro_lint.mjs"), slug], { stdio: "inherit", cwd: ROOT });   // avisos de cena rasa (não bloqueia)
   process.exit(r.status ?? 1);
 }
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, "src/generated/data.json"), "utf8"));

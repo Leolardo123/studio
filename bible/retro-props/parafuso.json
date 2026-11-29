@@ -1,0 +1,42 @@
+{
+ "id": "parafuso",
+ "name": "Parafuso",
+ "description": "Parafuso de aço com cabeça sextavada.",
+ "palette": {
+  "0": "#9aa0a8",
+  "1": "#b8bcc4"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.035,
+    0.035,
+    0.3,
+    6
+   ],
+   "pos": [
+    0,
+    0.15,
+    0
+   ],
+   "color": "#9aa0a8"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.08,
+    0.08,
+    0.06,
+    6
+   ],
+   "pos": [
+    0,
+    0.31,
+    0
+   ],
+   "color": "#b8bcc4"
+  }
+ ]
+}

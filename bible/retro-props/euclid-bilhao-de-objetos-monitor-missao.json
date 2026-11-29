@@ -1,0 +1,164 @@
+{
+ "id": "euclid-bilhao-de-objetos-monitor-missao",
+ "name": "Telão da missão",
+ "description": "Tela grande mostrando um campo de galáxias.",
+ "palette": {
+  "0": "#1c1c24",
+  "1": "#0a0c24",
+  "2": "#ffd080",
+  "3": "#8ab0ff",
+  "4": "#ffd080"
+ },
+ "source": "episodio:euclid-bilhao-de-objetos",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    3.2,
+    1.9,
+    0.12
+   ],
+   "pos": [
+    0,
+    2.2,
+    0
+   ],
+   "color": "#1c1c24"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.9,
+    1.6,
+    0.02
+   ],
+   "pos": [
+    0,
+    2.2,
+    0.07
+   ],
+   "color": "#0a0c24",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.09,
+    6,
+    4
+   ],
+   "pos": [
+    -0.9,
+    2.6,
+    0.1
+   ],
+   "scale": [
+    1.4,
+    0.7,
+    0.3
+   ],
+   "color": "#ffd080",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.13,
+    6,
+    4
+   ],
+   "pos": [
+    0.4,
+    2.5,
+    0.1
+   ],
+   "scale": [
+    1.4,
+    0.7,
+    0.3
+   ],
+   "color": "#8ab0ff",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.16999999999999998,
+    6,
+    4
+   ],
+   "pos": [
+    1,
+    1.9,
+    0.1
+   ],
+   "scale": [
+    1.4,
+    0.7,
+    0.3
+   ],
+   "color": "#ffd080",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.09,
+    6,
+    4
+   ],
+   "pos": [
+    -0.3,
+    1.8,
+    0.1
+   ],
+   "scale": [
+    1.4,
+    0.7,
+    0.3
+   ],
+   "color": "#8ab0ff",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.13,
+    6,
+    4
+   ],
+   "pos": [
+    -1.1,
+    1.7,
+    0.1
+   ],
+   "scale": [
+    1.4,
+    0.7,
+    0.3
+   ],
+   "color": "#ffd080",
+   "basic": true
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.16999999999999998,
+    6,
+    4
+   ],
+   "pos": [
+    0.9,
+    2.8,
+    0.1
+   ],
+   "scale": [
+    1.4,
+    0.7,
+    0.3
+   ],
+   "color": "#8ab0ff",
+   "basic": true
+  }
+ ]
+}

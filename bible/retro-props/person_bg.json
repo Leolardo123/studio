@@ -1,0 +1,10 @@
+{
+ "id": "person_bg",
+ "name": "Figurante",
+ "description": "Pessoa em pixel art (sprite) para encher ruas e praças ao fundo.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "person_bg",
+ "options": {}
+}

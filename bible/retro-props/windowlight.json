@@ -1,0 +1,10 @@
+{
+ "id": "windowlight",
+ "name": "Janela",
+ "description": "Janela com céu (dia ou noite).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "windowlight",
+ "options": {}
+}

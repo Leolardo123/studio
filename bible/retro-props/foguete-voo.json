@@ -1,0 +1,165 @@
+{
+ "id": "foguete-voo",
+ "name": "Foguete Titan-Centaur",
+ "description": "Foguete branco com faixa escura, ogiva e quatro aletas na base, sem a torre (que fica no chão).",
+ "palette": {
+  "0": "#f0f0f4",
+  "1": "#f0f0f4",
+  "2": "#f0f0f4",
+  "3": "#2a2a30",
+  "4": "#3a3a44"
+ },
+ "source": "episodio:voyager-um-dia-luz",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.55,
+    0.55,
+    9,
+    12
+   ],
+   "pos": [
+    0,
+    4.5,
+    0
+   ],
+   "color": "#f0f0f4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.56,
+    0.56,
+    1.2,
+    12
+   ],
+   "pos": [
+    0,
+    9.6,
+    0
+   ],
+   "color": "#f0f0f4"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.56,
+    1.2,
+    12
+   ],
+   "pos": [
+    0,
+    10.8,
+    0
+   ],
+   "color": "#f0f0f4"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.57,
+    0.57,
+    0.3,
+    12
+   ],
+   "pos": [
+    0,
+    6,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.3,
+    0.42,
+    0.35,
+    10
+   ],
+   "pos": [
+    0,
+    -0.15,
+    0
+   ],
+   "color": "#3a3a44"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    1,
+    0.6
+   ],
+   "pos": [
+    0.6,
+    0.5,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    1,
+    0.6
+   ],
+   "pos": [
+    0,
+    0.5,
+    -0.6
+   ],
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    1,
+    0.6
+   ],
+   "pos": [
+    -0.6,
+    0.5,
+    0
+   ],
+   "rot": [
+    0,
+    180,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    1,
+    0.6
+   ],
+   "pos": [
+    0,
+    0.5,
+    0.6
+   ],
+   "rot": [
+    0,
+    270,
+    0
+   ],
+   "color": "#2a2a30"
+  }
+ ]
+}

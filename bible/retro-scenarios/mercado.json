@@ -1,0 +1,16 @@
+{
+ "id": "mercado",
+ "name": "Mercado",
+ "description": "Corredor de loja com prateleiras, de dia.",
+ "palette": {},
+ "source": "episodio:preparados-para-o-apagao",
+ "env": {
+  "name": "Mercado",
+  "description": "Corredor de loja com prateleiras, de dia.",
+  "preset": "office",
+  "layout": {
+   "type": "interior",
+   "kind": "office"
+  }
+ }
+}

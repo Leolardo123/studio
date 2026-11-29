@@ -1,0 +1,40 @@
+{
+ "id": "falha-de-san-andreas-v2-sf-1906",
+ "name": "San Francisco, 1906",
+ "description": "Rua de paralelepípedo com sobrados de tijolo, poeira no ar.",
+ "palette": {
+  "sky": "#7a6a6a",
+  "horizon": "#d8a878",
+  "fog": "#d8a878"
+ },
+ "source": "episodio:falha-de-san-andreas-v2",
+ "env": {
+  "name": "San Francisco, 1906",
+  "description": "Rua de paralelepípedo com sobrados de tijolo, poeira no ar.",
+  "preset": "oldtown",
+  "sky": [
+   "#7a6a6a",
+   "#d8a878"
+  ],
+  "fog": [
+   "#d8a878",
+   18,
+   80
+  ],
+  "fx": [
+   {
+    "type": "dust",
+    "at": [
+     0,
+     0,
+     -6
+    ],
+    "n": 14,
+    "spread": 7,
+    "size": 1.2,
+    "rise": 1.4,
+    "color": "#b8a088"
+   }
+  ]
+ }
+}

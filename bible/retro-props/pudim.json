@@ -1,0 +1,74 @@
+{
+ "id": "pudim",
+ "name": "Pudim",
+ "description": "Pudim de leite com calda escura num prato branco.",
+ "palette": {
+  "0": "#f8f8f8",
+  "1": "#f2c46a",
+  "2": "#8a4a1a",
+  "3": "#5a2a0a"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.22,
+    0.22,
+    0.02,
+    12
+   ],
+   "pos": [
+    0,
+    0.01,
+    0
+   ],
+   "color": "#f8f8f8"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.11,
+    0.15,
+    0.13,
+    12
+   ],
+   "pos": [
+    0,
+    0.085,
+    0
+   ],
+   "color": "#f2c46a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.112,
+    0.112,
+    0.025,
+    12
+   ],
+   "pos": [
+    0,
+    0.155,
+    0
+   ],
+   "color": "#8a4a1a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.04,
+    0.04,
+    0.03,
+    8
+   ],
+   "pos": [
+    0,
+    0.17,
+    0
+   ],
+   "color": "#5a2a0a"
+  }
+ ]
+}

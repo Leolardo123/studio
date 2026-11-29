@@ -1,0 +1,83 @@
+{
+ "id": "maquininha",
+ "name": "Maquininha de cartão",
+ "description": "Maquininha com tela apagada e X.",
+ "palette": {
+  "0": "#3a3f4a",
+  "1": "#101014",
+  "2": "#ff4a3a",
+  "3": "#ff4a3a"
+ },
+ "source": "episodio:preparados-para-o-apagao",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.22,
+    0.06,
+    0.36
+   ],
+   "pos": [
+    0,
+    0.03,
+    0
+   ],
+   "color": "#3a3f4a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.16,
+    0.01,
+    0.12
+   ],
+   "pos": [
+    0,
+    0.065,
+    -0.08
+   ],
+   "color": "#101014",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.16,
+    0.012,
+    0.03
+   ],
+   "pos": [
+    0,
+    0.066,
+    -0.08
+   ],
+   "rot": [
+    0,
+    45,
+    0
+   ],
+   "color": "#ff4a3a",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.16,
+    0.012,
+    0.03
+   ],
+   "pos": [
+    0,
+    0.066,
+    -0.08
+   ],
+   "rot": [
+    0,
+    -45,
+    0
+   ],
+   "color": "#ff4a3a",
+   "basic": true
+  }
+ ]
+}

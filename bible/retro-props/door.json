@@ -1,0 +1,10 @@
+{
+ "id": "door",
+ "name": "Porta",
+ "description": "Porta de madeira com maçaneta.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "door",
+ "options": {}
+}

@@ -1,0 +1,21 @@
+{
+ "id": "ultima-pessoa-da-terra-mapa-mesa",
+ "name": "Mesa de mapa",
+ "description": "Fundo escuro para mapas reais.",
+ "palette": {},
+ "source": "episodio:ultima-pessoa-da-terra",
+ "env": {
+  "name": "Mesa de mapa",
+  "description": "Fundo escuro para mapas reais.",
+  "preset": "space",
+  "terrain": null,
+  "backdrop": null,
+  "ground": {
+   "tex": "checker",
+   "tile": 40,
+   "size": 160,
+   "color": "#10241a"
+  },
+  "scatter": []
+ }
+}

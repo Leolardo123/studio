@@ -1,0 +1,66 @@
+{
+ "id": "plataforma-terra",
+ "name": "Plataforma de terra",
+ "description": "Plataforma retangular de terra batida com topo gramado e rampa, como as do vale do Upano.",
+ "palette": {
+  "0": "#8a5a32",
+  "1": "#6a9a3a",
+  "2": "#8a5a32"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    4,
+    0.9,
+    2.4
+   ],
+   "pos": [
+    0,
+    0.45,
+    0
+   ],
+   "color": "#8a5a32",
+   "tex": "dirt",
+   "tile": [
+    2,
+    1
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    3.5,
+    0.14,
+    1.95
+   ],
+   "pos": [
+    0,
+    0.96,
+    0
+   ],
+   "color": "#6a9a3a",
+   "tex": "grass",
+   "tile": [
+    2,
+    1
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.9,
+    0.5,
+    0.6
+   ],
+   "pos": [
+    0,
+    0.2,
+    1.45
+   ],
+   "color": "#8a5a32",
+   "tex": "dirt"
+  }
+ ]
+}

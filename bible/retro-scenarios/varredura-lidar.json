@@ -1,0 +1,227 @@
+{
+ "id": "varredura-lidar",
+ "name": "Varredura LiDAR",
+ "description": "Modelo digital do terreno sem árvores, em verde fósforo: plataformas, calçadas e pirâmide aparecem.",
+ "palette": {
+  "sky": "#000a04",
+  "horizon": "#03260f",
+  "fog": "#03200e",
+  "light": "#8aff9a"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "env": {
+  "name": "Varredura LiDAR",
+  "description": "Modelo digital do terreno sem árvores, em verde fósforo: plataformas, calçadas e pirâmide aparecem.",
+  "preset": "meadow",
+  "terrain": null,
+  "ground": {
+   "tex": "checker",
+   "tile": 70,
+   "size": 240,
+   "color": "#0c3a1c"
+  },
+  "sky": [
+   "#000a04",
+   "#03260f"
+  ],
+  "fog": [
+   "#03200e",
+   24,
+   120
+  ],
+  "light": {
+   "amb": 0.85,
+   "sun": 1.25,
+   "dir": [
+    3,
+    6,
+    2
+   ],
+   "col": "#8aff9a"
+  },
+  "backdrop": [
+   {
+    "type": "hills",
+    "color": "#0a4a20",
+    "hi": "#3aff7a"
+   }
+  ],
+  "sun": false,
+  "clouds": false,
+  "stars": 0.25,
+  "scatter": [],
+  "props": [
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     -5,
+     0,
+     -4
+    ],
+    "rot": 0
+   },
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     5,
+     0,
+     -4
+    ],
+    "rot": 0
+   },
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     -5,
+     0,
+     -10
+    ],
+    "rot": 0
+   },
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     5,
+     0,
+     -10
+    ],
+    "rot": 0
+   },
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     0,
+     0,
+     -15
+    ],
+    "rot": 90
+   },
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     -11,
+     0,
+     -7
+    ],
+    "rot": 90
+   },
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     11,
+     0,
+     -7
+    ],
+    "rot": 90
+   },
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     -15,
+     0,
+     -22
+    ],
+    "rot": 20
+   },
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     16,
+     0,
+     -25
+    ],
+    "rot": -15
+   },
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     -22,
+     0,
+     -40
+    ],
+    "rot": 0
+   },
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     20,
+     0,
+     -44
+    ],
+    "rot": 30
+   },
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     -9,
+     0,
+     -30
+    ],
+    "rot": 90
+   },
+   {
+    "type": "plataforma-scan",
+    "pos": [
+     9,
+     0,
+     -32
+    ],
+    "rot": 90
+   },
+   {
+    "id": "pyr",
+    "type": "piramide-scan",
+    "pos": [
+     0,
+     0,
+     -52
+    ]
+   },
+   {
+    "type": "calcada-scan",
+    "pos": [
+     0,
+     0,
+     -18
+    ],
+    "rot": 0
+   },
+   {
+    "type": "calcada-scan",
+    "pos": [
+     0,
+     0,
+     -52
+    ],
+    "rot": 72
+   },
+   {
+    "type": "calcada-scan",
+    "pos": [
+     0,
+     0,
+     -52
+    ],
+    "rot": 144
+   },
+   {
+    "type": "calcada-scan",
+    "pos": [
+     0,
+     0,
+     -52
+    ],
+    "rot": 216
+   },
+   {
+    "type": "calcada-scan",
+    "pos": [
+     0,
+     0,
+     -52
+    ],
+    "rot": 288
+   }
+  ]
+ }
+}

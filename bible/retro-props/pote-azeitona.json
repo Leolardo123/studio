@@ -1,0 +1,129 @@
+{
+ "id": "pote-azeitona",
+ "name": "Pote gigante de azeitona",
+ "description": "Pote de vidro esverdeado cheio de azeitonas, tampa amarela.",
+ "palette": {
+  "0": "#a8d8a0",
+  "1": "#ffd23a",
+  "2": "#4a7a2a",
+  "3": "#4a7a2a",
+  "4": "#4a7a2a"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    0.13,
+    0.13,
+    0.3,
+    10
+   ],
+   "pos": [
+    0,
+    0.15,
+    0
+   ],
+   "color": "#a8d8a0"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.11,
+    0.11,
+    0.05,
+    10
+   ],
+   "pos": [
+    0,
+    0.32,
+    0
+   ],
+   "color": "#ffd23a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.045,
+    6,
+    4
+   ],
+   "pos": [
+    0.075,
+    0.06,
+    0.03
+   ],
+   "color": "#4a7a2a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.045,
+    6,
+    4
+   ],
+   "pos": [
+    0.03731782859187952,
+    0.14,
+    0.09505674191955127
+   ],
+   "color": "#4a7a2a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.045,
+    6,
+    4
+   ],
+   "pos": [
+    -0.03786345784498932,
+    0.22,
+    0.09474070249866552
+   ],
+   "color": "#4a7a2a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.045,
+    6,
+    4
+   ],
+   "pos": [
+    -0.07499734938535065,
+    0.06,
+    0.029369456447463818
+   ],
+   "color": "#4a7a2a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.045,
+    6,
+    4
+   ],
+   "pos": [
+    -0.036769561600552454,
+    0.14,
+    -0.03536818293101911
+   ],
+   "color": "#4a7a2a"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.045,
+    6,
+    4
+   ],
+   "pos": [
+    0.03840641079313805,
+    0.22,
+    -0.03442008700699439
+   ],
+   "color": "#4a7a2a"
+  }
+ ]
+}

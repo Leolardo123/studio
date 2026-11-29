@@ -1,0 +1,137 @@
+{
+ "id": "saturno-aneis",
+ "name": "Saturno com anéis",
+ "description": "Saturno amarelo-claro com faixas e anéis largos inclinados (raio do planeta 1, anéis até 2,35).",
+ "palette": {
+  "0": "#e8d090",
+  "1": "#d8b870",
+  "2": "#c8a868",
+  "3": "#f0dca8",
+  "4": "#c8b080"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    1,
+    24,
+    16
+   ],
+   "color": "#e8d090",
+   "emissive": "#a89058"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.949,
+    0.949,
+    0.13,
+    24
+   ],
+   "pos": [
+    0,
+    0.35,
+    0
+   ],
+   "color": "#d8b870",
+   "emissive": "#d8b870"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.966,
+    0.966,
+    0.13,
+    24
+   ],
+   "pos": [
+    0,
+    -0.3,
+    0
+   ],
+   "color": "#c8a868",
+   "emissive": "#c8a868"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.726,
+    0.726,
+    0.13,
+    24
+   ],
+   "pos": [
+    0,
+    0.7,
+    0
+   ],
+   "color": "#f0dca8",
+   "emissive": "#f0dca8"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    2.35,
+    2.35,
+    0.02,
+    48
+   ],
+   "rot": [
+    18,
+    0,
+    6
+   ],
+   "color": "#c8b080",
+   "emissive": "#887050"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    2,
+    2,
+    0.025,
+    48
+   ],
+   "rot": [
+    18,
+    0,
+    6
+   ],
+   "color": "#8a7650",
+   "emissive": "#5a4a30"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    1.85,
+    1.85,
+    0.03,
+    48
+   ],
+   "rot": [
+    18,
+    0,
+    6
+   ],
+   "color": "#eadcb0",
+   "emissive": "#a89a70"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    1.3,
+    1.3,
+    0.035,
+    40
+   ],
+   "rot": [
+    18,
+    0,
+    6
+   ],
+   "color": "#3a3428",
+   "emissive": "#1a1810"
+  }
+ ]
+}

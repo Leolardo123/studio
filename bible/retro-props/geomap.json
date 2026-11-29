@@ -1,0 +1,10 @@
+{
+ "id": "geomap",
+ "name": "Mapa real",
+ "description": "Mapa em pixel art gerado do Natural Earth por scripts/retro_map.py (map: id). Opções: w, stand, style (atlas, dark, paper), cities:false.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "geomap",
+ "options": {}
+}

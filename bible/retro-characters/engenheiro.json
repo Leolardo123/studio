@@ -1,0 +1,26 @@
+{
+ "id": "engenheiro",
+ "name": "Engenheiro",
+ "description": "Personagem low poly do episódio missao-dart-asteroide: chapéu/cabelo hair, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#f0c8a0",
+  "body": "#3f6ad8",
+  "legs": "#2a2f3c",
+  "hair": "#5a3418",
+  "accent": "#ffffff"
+ },
+ "source": "episodio:missao-dart-asteroide",
+ "def": {
+  "skin": "#f0c8a0",
+  "outfit": "shirt",
+  "body": "#3f6ad8",
+  "accent": "#ffffff",
+  "legs": "#2a2f3c",
+  "hairStyle": "short",
+  "hair": "#5a3418",
+  "build": "chubby",
+  "accessories": [
+   "headphones"
+  ]
+ }
+}

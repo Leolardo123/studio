@@ -1,0 +1,24 @@
+{
+ "id": "banqueiro",
+ "name": "Banqueiro",
+ "description": "Personagem low poly do episódio por-que-o-ouro-vale-tanto: chapéu/cabelo tophat, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#f0c8a0",
+  "body": "#2a2f3c",
+  "legs": "#2a2f3c",
+  "hair": "#8a8a90",
+  "accent": "#d94a3c"
+ },
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "def": {
+  "skin": "#f0c8a0",
+  "outfit": "suit",
+  "body": "#2a2f3c",
+  "accent": "#d94a3c",
+  "legs": "#2a2f3c",
+  "hairStyle": "short",
+  "hair": "#8a8a90",
+  "hat": "tophat",
+  "build": "chubby"
+ }
+}

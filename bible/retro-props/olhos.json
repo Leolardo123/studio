@@ -1,0 +1,42 @@
+{
+ "id": "olhos",
+ "name": "Olhos no escuro",
+ "description": "Par de olhos amarelos brilhando.",
+ "palette": {
+  "0": "#ffe23a",
+  "1": "#ffe23a"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.045,
+    0.02
+   ],
+   "pos": [
+    -0.09,
+    0,
+    0
+   ],
+   "color": "#ffe23a",
+   "basic": true
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.045,
+    0.02
+   ],
+   "pos": [
+    0.09,
+    0,
+    0
+   ],
+   "color": "#ffe23a",
+   "basic": true
+  }
+ ]
+}

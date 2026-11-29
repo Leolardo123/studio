@@ -1,0 +1,57 @@
+{
+ "id": "cidade-apagada",
+ "name": "Cidade apagada sob a Via Láctea",
+ "description": "A mesma cidade na primeira noite sem energia: janelas e postes apagados, céu cheio de estrelas e a Via Láctea.",
+ "palette": {
+  "sky": "#02030c",
+  "horizon": "#0e1030",
+  "fog": "#06071a",
+  "light": "#9aaaff"
+ },
+ "source": "episodio:ultima-pessoa-da-terra",
+ "env": {
+  "name": "Cidade apagada sob a Via Láctea",
+  "description": "A mesma cidade na primeira noite sem energia: janelas e postes apagados, céu cheio de estrelas e a Via Láctea.",
+  "preset": "city",
+  "time": "night",
+  "night": false,
+  "sky": [
+   "#02030c",
+   "#0e1030"
+  ],
+  "stars": 0,
+  "moon": false,
+  "clouds": false,
+  "fog": [
+   "#06071a",
+   45,
+   520
+  ],
+  "light": {
+   "amb": 0.85,
+   "sun": 0.7,
+   "dir": [
+    -3,
+    6,
+    2
+   ],
+   "col": "#9aaaff"
+  },
+  "layout": {
+   "type": "city",
+   "people": false,
+   "signals": false,
+   "lampColor": "#2a2c38"
+  },
+  "props": [
+   {
+    "type": "via-lactea",
+    "pos": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ }
+}

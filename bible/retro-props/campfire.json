@@ -1,0 +1,10 @@
+{
+ "id": "campfire",
+ "name": "Fogueira",
+ "description": "Fogueira com lenha e pedras; fogo, fumaça e brasas em sprites 2D.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "campfire",
+ "options": {}
+}

@@ -1,0 +1,11 @@
+{
+ "id": "canyon",
+ "name": "Cânion",
+ "description": "Corredor de areia entre paredões de rocha estratificada.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "canyon"
+ }
+}

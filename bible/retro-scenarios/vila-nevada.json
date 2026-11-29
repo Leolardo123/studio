@@ -1,0 +1,14 @@
+{
+ "id": "vila-nevada",
+ "name": "Vila nevada",
+ "description": "Vila de casas de madeira sob neve, estilo escandinavo.",
+ "palette": {},
+ "source": "episodio:preparados-para-o-apagao",
+ "env": {
+  "name": "Vila nevada",
+  "description": "Vila de casas de madeira sob neve, estilo escandinavo.",
+  "preset": "village",
+  "weather": "snow",
+  "time": "day"
+ }
+}

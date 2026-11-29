@@ -1,0 +1,171 @@
+{
+ "id": "praia-noite",
+ "name": "Praia à noite",
+ "description": "Praia de areia à noite com coqueiros, farol, casas, barcos e o mar aberto; céu estrelado sem lua (o objeto do céu entra como ator).",
+ "palette": {
+  "fog": "#1c1c52",
+  "light": "#a8b8ff"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "env": {
+  "name": "Praia à noite",
+  "description": "Praia de areia à noite com coqueiros, farol, casas, barcos e o mar aberto; céu estrelado sem lua (o objeto do céu entra como ator).",
+  "preset": "coast",
+  "time": "night",
+  "moon": false,
+  "light": {
+   "amb": 0.95,
+   "sun": 0.8,
+   "dir": [
+    -3,
+    6,
+    4
+   ],
+   "col": "#a8b8ff"
+  },
+  "fog": [
+   "#1c1c52",
+   45,
+   480
+  ],
+  "clouds": {
+   "n": 8,
+   "color": "#5a6aa8",
+   "y": [
+    70,
+    120
+   ]
+  },
+  "backdrop": [
+   {
+    "type": "town",
+    "color": "#2a2a4a"
+   },
+   {
+    "type": "hills",
+    "color": "#1a1a3a",
+    "hi": "#2a2a5a"
+   }
+  ],
+  "props": [
+   {
+    "type": "palmeira",
+    "pos": [
+     -5.8,
+     0,
+     -3.5
+    ],
+    "s": 0.9,
+    "rot": 20
+   },
+   {
+    "type": "palmeira",
+    "pos": [
+     4.6,
+     0,
+     -3.2
+    ],
+    "s": 1.1,
+    "rot": 80
+   },
+   {
+    "type": "palmeira",
+    "pos": [
+     -7.5,
+     0,
+     -6
+    ],
+    "s": 1,
+    "rot": 140
+   },
+   {
+    "type": "lighthouse",
+    "pos": [
+     11,
+     0,
+     -13
+    ],
+    "s": 1.3
+   },
+   {
+    "type": "house",
+    "pos": [
+     -10,
+     0,
+     -9
+    ],
+    "s": 1,
+    "rot": 30
+   },
+   {
+    "type": "house",
+    "pos": [
+     8.5,
+     0,
+     -6.5
+    ],
+    "s": 0.9,
+    "rot": -25
+   },
+   {
+    "type": "bench",
+    "pos": [
+     -2.2,
+     0,
+     1.2
+    ],
+    "s": 1,
+    "rot": 10
+   },
+   {
+    "type": "lamp",
+    "pos": [
+     2.8,
+     0,
+     1.6
+    ],
+    "s": 1
+   },
+   {
+    "type": "rock",
+    "pos": [
+     -1.6,
+     0,
+     -6
+    ],
+    "s": 0.8
+   },
+   {
+    "type": "rock",
+    "pos": [
+     3.2,
+     0,
+     -8
+    ],
+    "s": 1.1
+   },
+   {
+    "type": "boat",
+    "pos": [
+     -6,
+     0,
+     -26
+    ],
+    "s": 1.2,
+    "rot": 60,
+    "water": true
+   },
+   {
+    "type": "boat",
+    "pos": [
+     7,
+     0,
+     -34
+    ],
+    "s": 1.4,
+    "rot": -30,
+    "water": true
+   }
+  ]
+ }
+}

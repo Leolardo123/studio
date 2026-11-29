@@ -166,6 +166,12 @@ def build_cartoon(slug, draft, raw, kind="cartoon"):
         sys.exit("Sem voz: rode python scripts/voice.py " + slug)
     if kind == "retro":   # personagens, cenários e modelos do story.js vão para a bible (aba Assets)
         subprocess.run(["node", "scripts/retro_bible.mjs", "save", slug], cwd=ROOT, capture_output=True, timeout=120)
+        try:   # avisos de cena rasa (cenário vazio, câmera tremendo, texto fora da área segura); não bloqueia o render
+            lint = subprocess.run(["node", "scripts/retro_lint.mjs", slug], cwd=ROOT, capture_output=True, text=True, timeout=120)
+            if lint.stdout.strip():
+                print(lint.stdout.strip(), flush=True)
+        except Exception:
+            pass
     write_progress(slug, stage="audio", label="Montando o áudio (música e SFX a 50% da voz)", pct=0, state="running", draft=draft)
     # áudio em 3 camadas (narração / música / efeitos): stems em out/<slug>/audio e mix.json aplicado por scripts/audio_mix.py
     run([sys.executable, "scripts/audio_mix.py", slug] + (["--remix"] if os.environ.get("REMIX_ONLY") else []))
@@ -204,21 +210,36 @@ def build_cartoon(slug, draft, raw, kind="cartoon"):
         shutil.rmtree(frames, ignore_errors=True)
 
 
-def build_ps2(slug, draft, raw):
-    """Motor ps2 (ps2/<slug>): áudio -> quadros (scripts/ps2_render.mjs) -> encode -> raw.mp4 / draft.mp4. Independente de cartoon/retro/lowpoly."""
-    proj = ROOT / "ps2" / slug
+BUILTIN_ENGINES = {"lowpoly", "explainer", "cartoon", "cartoon70", "retro", "imported"}
+
+
+def custom_engine(e):
+    return bool(e) and e not in BUILTIN_ENGINES and (ROOT / e / "kit").is_dir()
+
+
+def build_ps2(slug, draft, raw, engine="ps2"):
+    """Motor próprio (<engine>/<slug>; ps2 e os criados pela engenharia reversa): áudio -> quadros -> encode -> raw.mp4 / draft.mp4. Independente de cartoon/retro/lowpoly."""
+    proj = ROOT / engine / slug
     if not (proj / "web" / "story.js").exists():
-        sys.exit(f"Sem ps2/{slug}/web/story.js: rode python scripts/ps2_new.py {slug}")
+        sys.exit(f"Sem {engine}/{slug}/web/story.js: rode python scripts/engine_new.py {engine} {slug}")
     timing = json.loads((proj / "timing.json").read_text())
     total, fps = timing["total"], timing["fps"]
     if not (ROOT / "public" / slug / "voice.wav").exists():
         sys.exit("Sem voz: rode python scripts/voice.py " + slug)
+    lint_js = ROOT / engine / "kit" / "tools" / "lint.mjs"
+    if lint_js.exists():   # verificação própria do motor (colisões, boneco de costas…); só imprime, não bloqueia
+        try:
+            r = subprocess.run(["node", str(lint_js), slug], cwd=ROOT, capture_output=True, text=True, timeout=900)
+            if r.stdout.strip():
+                print(r.stdout.strip(), flush=True)
+        except Exception:
+            pass
     write_progress(slug, stage="audio", label="Montando o áudio (música e SFX a 50% da voz)", pct=0, state="running", draft=draft)
     run([sys.executable, "scripts/audio_mix.py", slug] + (["--remix"] if os.environ.get("REMIX_ONLY") else []))
     frames = out_dir(slug) / ("frames-draft" if draft else "frames")
     shutil.rmtree(frames, ignore_errors=True)
     frames.mkdir(parents=True, exist_ok=True)
-    run_render(["node", "scripts/ps2_render.mjs", slug, "frames", f"0-{total - 1}", "--out", str(frames), "--q", "0.8" if draft else "0.95"], slug, draft)
+    run_render(["node", "scripts/engine_render.mjs", engine, slug, "frames", f"0-{total - 1}", "--out", str(frames), "--q", "0.8" if draft else "0.95"], slug, draft)
     write_progress(slug, stage="encode", label="Codificando o vídeo", pct=100, state="running", draft=draft)
     vf = ["-vf", "scale=540:-2"] if draft else []
     run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", str(frames / "f%05d.jpg"), "-i", str(proj / "mix_raw.wav"),
@@ -242,16 +263,20 @@ def main():
     if "--full" in sys.argv:
         os.environ["FULL_RENDER"] = "1"
     cfg, ep = load_config(), load_episode(slug)
+    if "--no-music-fetch" not in sys.argv:      # trilha de uso livre (fetch_music.py): baixa uma faixa se o episódio não tiver e o modo for "free"
+        from fetch_music import ensure as ensure_music
+        ensure_music(slug); ep = load_episode(slug)
     out = out_dir(slug)
-    ps2 = ep.get("engine") == "ps2"
-    cartoon = ep.get("engine") in ("cartoon", "retro") or ps2
+    eng = ep.get("engine")
+    ps2 = custom_engine(eng)     # motores próprios (ps2 e os de skills reversas) usam o mesmo ramo, cada um na sua pasta
+    cartoon = eng in ("cartoon", "retro") or ps2
     if not cartoon:
         run(["node", "scripts/sync.mjs"])
     gl = pick_gl()
     print("modo gl:", gl)
     raw = out / ("draft.mp4" if draft else "raw.mp4")
     if ps2:
-        build_ps2(slug, draft, raw)
+        build_ps2(slug, draft, raw, eng)
     elif cartoon:
         build_cartoon(slug, draft, raw, ep.get("engine"))
     else:
@@ -260,7 +285,7 @@ def main():
             cmd += ["--concurrency", os.environ["REMOTION_CONCURRENCY"]]
         if draft:
             cmd += ["--scale", "0.5"]
-        use_stems = (episode_dir(slug) / "mix.json").exists()   # o usuário mexeu nas 3 camadas: renderiza sem áudio e mixa por fora (senão o Remotion segue mixando sozinho)
+        use_stems = (episode_dir(slug) / "mix.json").exists() or bool(ep.get("music"))   # 3 camadas ou trilha: renderiza sem áudio e mixa por fora (música -15 dB vs narração)
         if use_stems:
             run([sys.executable, "scripts/audio_mix.py", slug])
             silent = out / "video_silent.mp4"
@@ -294,8 +319,20 @@ def main():
         "elevenlabs_credits": json.loads(costs.read_text())["total_credits"] if costs.exists() else 0,
     }
     report["raw_removed"] = drop_raw(raw, final)
+    # validação global quadro a quadro (todas as skills): saltos, piscas, tremor, congelado, preto -> out/<slug>/validacao/
+    # só mede e imprime; o veredito é do agente validador (references/validador.md)
+    refresh_scenes(slug)   # antes da medição: ela usa os limites de cena de scenes.json (se ficar velho, todo corte vira "salto")
+    try:
+        write_progress(slug, stage="validate", label="Validando o vídeo quadro a quadro", pct=100, state="running", draft=False)
+        v = subprocess.run([sys.executable, "scripts/validate_video.py", slug], cwd=ROOT, capture_output=True, text=True, timeout=1800)
+        line = (v.stdout.strip().splitlines() or [""])[-1]
+        if line:
+            print(line, flush=True)
+        vr = json.loads((out / "validacao" / "report.json").read_text())
+        report["validacao"] = {"ocorrencias": len(vr["ocorrencias"]), "bloqueia": vr["bloqueia"], "relatorio": f"out/{slug}/validacao/report.md"}
+    except Exception as e:
+        print("aviso: validação quadro a quadro falhou:", e, flush=True)
     (out / "report.json").write_text(json.dumps(report, indent=2))
-    refresh_scenes(slug)
     write_progress(slug, stage="done", label="Vídeo final pronto", pct=100, state="done", draft=False, file=str(final))
     print(json.dumps(report, indent=2))
 

@@ -1,0 +1,10 @@
+{
+ "id": "factory",
+ "name": "Fábrica",
+ "description": "Galpão de tijolos com telhado em dente de serra e duas chaminés fumegando.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "factory",
+ "options": {}
+}

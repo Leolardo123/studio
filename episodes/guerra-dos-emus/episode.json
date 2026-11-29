@@ -7,32 +7,96 @@
  "format": "vertical",
  "title": "A guerra que o exército australiano não ganhou contra as emas",
  "hook": "Em 1932, o exército australiano entrou em guerra contra pássaros. E não venceu.",
- "voice": { "id": "pNInz6obpgDQGcFmaJgB" },
+ "voice": {
+  "id": "pNInz6obpgDQGcFmaJgB"
+ },
  "thumbnail": {
   "text": "EXÉRCITO *VS* EMAS",
-  "badge": { "value": "986", "label": "emas segundo o major" }
+  "badge": {
+   "value": "986",
+   "label": "emas segundo o major"
+  }
  },
  "script": [
-  { "beat": "gancho", "text": "Em mil novecentos e trinta e dois, o exército australiano entrou em guerra contra pássaros. E não venceu." },
-  { "beat": "promessa", "text": "No final, você vai entender por que quase dez mil balas não bastaram." },
-  { "beat": "cenario", "text": "Austrália Ocidental. Os fazendeiros eram veteranos da Primeira Guerra, e plantavam trigo." },
-  { "beat": "problema", "text": "Então chegaram cerca de vinte mil emas, e pisotearam as plantações." },
-  { "beat": "minigancho", "text": "Os fazendeiros pediram ajuda ao governo. E o governo mandou o exército." },
-  { "beat": "cenario", "text": "O major Meredith chegou com dois soldados, duas metralhadoras Lewis e dez mil balas." },
-  { "beat": "virada", "text": "Parecia fácil. Mas as emas fizeram algo que ninguém esperava: elas se dividiram." },
-  { "beat": "dado", "text": "Em vez de um bando para atirar, eram dezenas de grupinhos, correndo em todas as direções." },
-  { "beat": "contraste", "text": "Os caminhões não conseguiam alcançá-las. E uma das metralhadoras emperrou." },
-  { "beat": "regancho", "text": "Em seis dias, o exército recuou. Mas a história não acabou ali." },
-  { "beat": "cenario", "text": "Os fazendeiros reclamaram, e o governo mandou os soldados de volta." },
-  { "beat": "dado", "text": "No relatório oficial, o major contou novecentas e oitenta e seis emas, para quase dez mil balas. Cerca de dez balas por ema." },
-  { "beat": "explicacao", "text": "Em dezembro, ele foi chamado de volta. A tropa não teve nenhuma baixa. E as emas continuaram comendo o trigo." },
-  { "beat": "honesto", "text": "Só que esses números vêm do relatório dele. Outras estimativas dizem que morreram bem menos." },
-  { "beat": "fecho", "text": "Então me diz: quem ganhou essa guerra?" }
+  {
+   "beat": "gancho",
+   "text": "Em mil novecentos e trinta e dois, o exército australiano entrou em guerra contra pássaros. E não venceu."
+  },
+  {
+   "beat": "promessa",
+   "text": "No final, você vai entender por que quase dez mil balas não bastaram."
+  },
+  {
+   "beat": "cenario",
+   "text": "Austrália Ocidental. Os fazendeiros eram veteranos da Primeira Guerra, e plantavam trigo."
+  },
+  {
+   "beat": "problema",
+   "text": "Então chegaram cerca de vinte mil emas, e pisotearam as plantações."
+  },
+  {
+   "beat": "minigancho",
+   "text": "Os fazendeiros pediram ajuda ao governo. E o governo mandou o exército."
+  },
+  {
+   "beat": "cenario",
+   "text": "O major Meredith chegou com dois soldados, duas metralhadoras Lewis e dez mil balas."
+  },
+  {
+   "beat": "virada",
+   "text": "Parecia fácil. Mas as emas fizeram algo que ninguém esperava: elas se dividiram."
+  },
+  {
+   "beat": "dado",
+   "text": "Em vez de um bando para atirar, eram dezenas de grupinhos, correndo em todas as direções."
+  },
+  {
+   "beat": "contraste",
+   "text": "Os caminhões não conseguiam alcançá-las. E uma das metralhadoras emperrou."
+  },
+  {
+   "beat": "regancho",
+   "text": "Em seis dias, o exército recuou. Mas a história não acabou ali."
+  },
+  {
+   "beat": "cenario",
+   "text": "Os fazendeiros reclamaram, e o governo mandou os soldados de volta."
+  },
+  {
+   "beat": "dado",
+   "text": "No relatório oficial, o major contou novecentas e oitenta e seis emas, para quase dez mil balas. Cerca de dez balas por ema."
+  },
+  {
+   "beat": "explicacao",
+   "text": "Em dezembro, ele foi chamado de volta. A tropa não teve nenhuma baixa. E as emas continuaram comendo o trigo."
+  },
+  {
+   "beat": "honesto",
+   "text": "Só que esses números vêm do relatório dele. Outras estimativas dizem que morreram bem menos."
+  },
+  {
+   "beat": "fecho",
+   "text": "Então me diz: quem ganhou essa guerra?"
+  }
  ],
  "science": [
-  { "claim": "A operação (Emu War) ocorreu na Austrália Ocidental em 1932; o major G.P.W. Meredith, da Artilharia Real Australiana, foi com dois soldados, duas metralhadoras Lewis e 10.000 cartuchos; o primeiro confronto foi em 2 de novembro, perto de Campion.", "source": "Wikipedia, 'Emu War'; Pickering Brook Heritage Group, 'The Emu War'" },
-  { "claim": "Fazendeiros, muitos veteranos da Primeira Guerra, tinham as plantações de trigo invadidas por cerca de 20.000 emas.", "source": "Wikipedia, 'Emu War'; Australian Geographic, 'Looking back: Australia's Emu Wars' (2016)", "note": "O número de emas é estimativa." },
-  { "claim": "Os grupos de emas se dividiam em bandos pequenos, uma metralhadora emperrou, e as tropas foram retiradas em 8 de novembro; depois a operação foi retomada e Meredith foi chamado de volta em 10 de dezembro.", "source": "Mental Floss, 'When Australia Went to War With Its Emus'; Pickering Brook Heritage Group" },
-  { "claim": "O relatório de Meredith afirma 986 emas mortas com 9.860 cartuchos, e nenhuma baixa entre os soldados.", "source": "ScienceABC, 'What was the Emu War'; Pickering Brook Heritage Group", "note": "Número do próprio relatório; outras estimativas (200 a 500 na primeira fase, segundo a Wikipedia) são bem menores." }
+  {
+   "claim": "A operação (Emu War) ocorreu na Austrália Ocidental em 1932; o major G.P.W. Meredith, da Artilharia Real Australiana, foi com dois soldados, duas metralhadoras Lewis e 10.000 cartuchos; o primeiro confronto foi em 2 de novembro, perto de Campion.",
+   "source": "Wikipedia, 'Emu War'; Pickering Brook Heritage Group, 'The Emu War'"
+  },
+  {
+   "claim": "Fazendeiros, muitos veteranos da Primeira Guerra, tinham as plantações de trigo invadidas por cerca de 20.000 emas.",
+   "source": "Wikipedia, 'Emu War'; Australian Geographic, 'Looking back: Australia's Emu Wars' (2016)",
+   "note": "O número de emas é estimativa."
+  },
+  {
+   "claim": "Os grupos de emas se dividiam em bandos pequenos, uma metralhadora emperrou, e as tropas foram retiradas em 8 de novembro; depois a operação foi retomada e Meredith foi chamado de volta em 10 de dezembro.",
+   "source": "Mental Floss, 'When Australia Went to War With Its Emus'; Pickering Brook Heritage Group"
+  },
+  {
+   "claim": "O relatório de Meredith afirma 986 emas mortas com 9.860 cartuchos, e nenhuma baixa entre os soldados.",
+   "source": "ScienceABC, 'What was the Emu War'; Pickering Brook Heritage Group",
+   "note": "Número do próprio relatório; outras estimativas (200 a 500 na primeira fase, segundo a Wikipedia) são bem menores."
+  }
  ]
 }

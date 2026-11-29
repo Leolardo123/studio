@@ -1,0 +1,11 @@
+{
+ "id": "harbor",
+ "name": "Porto",
+ "description": "Píer de tábuas, barcos, navio cargueiro, farol, caixas e armazém.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "harbor"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "id": "museu",
+ "name": "Museu",
+ "description": "Sala de museu com vitrines e piso de tacos.",
+ "palette": {},
+ "source": "episodio:por-que-o-ouro-vale-tanto",
+ "env": {
+  "name": "Museu",
+  "description": "Sala de museu com vitrines e piso de tacos.",
+  "preset": "classroom",
+  "layout": {
+   "type": "interior",
+   "kind": "class"
+  }
+ }
+}

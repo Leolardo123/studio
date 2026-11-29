@@ -1,0 +1,174 @@
+{
+ "id": "tanque-lixiviacao",
+ "name": "Tanque de troca iônica",
+ "description": "Tanque metálico agitado com solução salina azul, motor do agitador no topo e escada lateral.",
+ "palette": {
+  "0": "#a8b0b8",
+  "1": "#3ab8e8",
+  "2": "#5a6270",
+  "3": "#ffd93b",
+  "4": "#3a7ad8"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "cyl",
+   "size": [
+    1.5,
+    1.5,
+    2,
+    12
+   ],
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "color": "#a8b0b8"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    1.42,
+    1.42,
+    0.04,
+    12
+   ],
+   "pos": [
+    0,
+    1.96,
+    0
+   ],
+   "color": "#3ab8e8",
+   "basic": true
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    1.55,
+    1.55,
+    0.12,
+    12
+   ],
+   "pos": [
+    0,
+    2.02,
+    0
+   ],
+   "color": "#5a6270"
+  },
+  {
+   "shape": "box",
+   "size": [
+    3.2,
+    0.12,
+    0.3
+   ],
+   "pos": [
+    0,
+    2.35,
+    0
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.45,
+    0.5
+   ],
+   "pos": [
+    0,
+    2.6,
+    0
+   ],
+   "color": "#3a7ad8"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.06,
+    0.06,
+    1.2,
+    6
+   ],
+   "pos": [
+    0,
+    1.9,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.05,
+    0.08
+   ],
+   "pos": [
+    1.62,
+    0.3,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.05,
+    0.08
+   ],
+   "pos": [
+    1.62,
+    0.7,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.05,
+    0.08
+   ],
+   "pos": [
+    1.62,
+    1.1,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.05,
+    0.08
+   ],
+   "pos": [
+    1.62,
+    1.5000000000000002,
+    0
+   ],
+   "color": "#2a2a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.5,
+    0.05,
+    0.08
+   ],
+   "pos": [
+    1.62,
+    1.9000000000000001,
+    0
+   ],
+   "color": "#2a2a30"
+  }
+ ]
+}

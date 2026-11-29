@@ -1,0 +1,26 @@
+{
+ "id": "motorista",
+ "name": "Motorista",
+ "description": "Personagem low poly do episódio terras-raras-do-brasil: chapéu/cabelo hair, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#8a5434",
+  "body": "#3a6ad8",
+  "legs": "#2a2f3c",
+  "hair": "#100a08",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "def": {
+  "skin": "#8a5434",
+  "outfit": "hoodie",
+  "body": "#3a6ad8",
+  "accent": "#ffd93b",
+  "legs": "#2a2f3c",
+  "hairStyle": "spiky",
+  "hair": "#100a08",
+  "build": "slim",
+  "accessories": [
+   "headphones"
+  ]
+ }
+}

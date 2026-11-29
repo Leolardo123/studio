@@ -1,0 +1,12 @@
+{
+ "id": "sala-preparo",
+ "name": "Sala de casa",
+ "description": "Sala com mesa, estante e janela.",
+ "palette": {},
+ "source": "episodio:falha-de-san-andreas-v2",
+ "env": {
+  "name": "Sala de casa",
+  "description": "Sala com mesa, estante e janela.",
+  "preset": "office"
+ }
+}

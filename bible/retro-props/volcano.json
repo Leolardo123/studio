@@ -1,0 +1,10 @@
+{
+ "id": "volcano",
+ "name": "Vulcão",
+ "description": "Cone de basalto com cratera de lava, rios de lava, fumaça, brasas e brilho.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "volcano",
+ "options": {}
+}

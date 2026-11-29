@@ -1,0 +1,10 @@
+{
+ "id": "shelf",
+ "name": "Estante",
+ "description": "Estante com livros coloridos.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "shelf",
+ "options": {}
+}

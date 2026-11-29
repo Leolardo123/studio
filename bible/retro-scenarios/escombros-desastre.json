@@ -1,0 +1,87 @@
+{
+ "id": "escombros-desastre",
+ "name": "Escombros de desastre",
+ "description": "Rua de cidade destruída ao entardecer: prédios, entulho, fogo, fumaça e placa de radiação.",
+ "palette": {},
+ "source": "episodio:robo-que-corre-sem-eletronica",
+ "env": {
+  "name": "Escombros de desastre",
+  "description": "Rua de cidade destruída ao entardecer: prédios, entulho, fogo, fumaça e placa de radiação.",
+  "preset": "city",
+  "time": "dusk",
+  "layout": {
+   "type": "city",
+   "cars": 2,
+   "people": 0
+  },
+  "props": [
+   {
+    "type": "entulho",
+    "pos": [
+     0,
+     0,
+     -1.5
+    ]
+   },
+   {
+    "type": "entulho",
+    "pos": [
+     -3.2,
+     0,
+     -4
+    ],
+    "rot": 60,
+    "s": 1.3
+   },
+   {
+    "type": "entulho",
+    "pos": [
+     3,
+     0,
+     -5
+    ],
+    "rot": -40
+   },
+   {
+    "type": "placa-radiacao",
+    "pos": [
+     -2.2,
+     0,
+     0.6
+    ],
+    "rot": 20
+   },
+   {
+    "type": "crate",
+    "pos": [
+     2.4,
+     0,
+     1.2
+    ],
+    "s": 0.7
+   }
+  ],
+  "fx": [
+   {
+    "type": "smoke",
+    "at": [
+     3,
+     1.5,
+     -5
+    ],
+    "n": 10,
+    "size": 1.2,
+    "rise": 4
+   },
+   {
+    "type": "fire",
+    "at": [
+     -3.2,
+     0.8,
+     -4
+    ],
+    "size": 1
+   }
+  ]
+ }
+}

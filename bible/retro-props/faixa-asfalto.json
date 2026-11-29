@@ -1,0 +1,30 @@
+{
+ "id": "faixa-asfalto",
+ "name": "Faixa de asfalto novo",
+ "description": "Trecho de 10 m de asfalto novo, preto.",
+ "palette": {
+  "0": "#2a2a30"
+ },
+ "source": "episodio:processo-do-asfalto",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    5,
+    0.26,
+    10
+   ],
+   "pos": [
+    0,
+    0.13,
+    0
+   ],
+   "color": "#2a2a30",
+   "tex": "asphalt",
+   "tile": [
+    3,
+    6
+   ]
+  }
+ ]
+}

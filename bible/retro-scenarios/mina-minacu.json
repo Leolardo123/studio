@@ -1,0 +1,170 @@
+{
+ "id": "mina-minacu",
+ "name": "Mina de argila em Minaçu (GO)",
+ "description": "Mina a céu aberto de argila vermelha no cerrado goiano: bancadas, pilhas de argila, tanques de troca iônica, caminhão e serras ao fundo.",
+ "palette": {
+  "sky": "#3f8ee0",
+  "horizon": "#d8ecf8",
+  "fog": "#ead8c0"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "env": {
+  "name": "Mina de argila em Minaçu (GO)",
+  "description": "Mina a céu aberto de argila vermelha no cerrado goiano: bancadas, pilhas de argila, tanques de troca iônica, caminhão e serras ao fundo.",
+  "preset": "meadow",
+  "terrain": {
+   "type": "hills",
+   "amp": 2.4,
+   "flat": 16
+  },
+  "ground": {
+   "tex": "dirt",
+   "tile": 40,
+   "size": 160,
+   "color": "#c46a3a"
+  },
+  "sky": [
+   "#3f8ee0",
+   "#d8ecf8"
+  ],
+  "fog": [
+   "#ead8c0",
+   34,
+   150
+  ],
+  "backdrop": [
+   "hills",
+   "mesas"
+  ],
+  "clouds": true,
+  "sun": {
+   "az": 25,
+   "el": 40
+  },
+  "scatter": [
+   {
+    "type": "tree",
+    "n": 36,
+    "r0": 22,
+    "r1": 80,
+    "s": [
+     0.7,
+     1.1
+    ]
+   },
+   {
+    "type": "bush",
+    "n": 30,
+    "r0": 10,
+    "r1": 50,
+    "color": "#7a8a3a"
+   },
+   {
+    "type": "rock",
+    "n": 14,
+    "r0": 6,
+    "r1": 40,
+    "color": "#c0603a"
+   }
+  ],
+  "props": [
+   {
+    "type": "cava-argila",
+    "pos": [
+     0,
+     0,
+     -16
+    ]
+   },
+   {
+    "id": "tq1",
+    "type": "tanque-lixiviacao",
+    "pos": [
+     6.5,
+     0,
+     -4
+    ]
+   },
+   {
+    "id": "tq2",
+    "type": "tanque-lixiviacao",
+    "pos": [
+     10,
+     0,
+     -6.5
+    ]
+   },
+   {
+    "type": "basculante",
+    "pos": [
+     -1.5,
+     0,
+     -10
+    ],
+    "rot": 35
+   },
+   {
+    "type": "fence",
+    "pos": [
+     3.4,
+     0,
+     2.5
+    ],
+    "rot": 0
+   },
+   {
+    "type": "fence",
+    "pos": [
+     5.8,
+     0,
+     2.5
+    ],
+    "rot": 0
+   },
+   {
+    "type": "pole",
+    "pos": [
+     8.5,
+     0,
+     0.5
+    ]
+   },
+   {
+    "type": "crate",
+    "pos": [
+     4.2,
+     0,
+     -1.6
+    ],
+    "s": 0.8
+   }
+  ],
+  "fx": [
+   {
+    "type": "dust",
+    "at": [
+     0,
+     0.5,
+     -10
+    ],
+    "n": 10,
+    "size": 1.6,
+    "spread": 22,
+    "rise": 0.4,
+    "color": "#d88a5a"
+   },
+   {
+    "type": "steam",
+    "at": [
+     6.5,
+     2.2,
+     -4
+    ],
+    "n": 5,
+    "size": 0.8,
+    "rise": 0.8,
+    "opacity": 0.35
+   }
+  ]
+ }
+}

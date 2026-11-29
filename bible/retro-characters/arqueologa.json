@@ -1,0 +1,29 @@
+{
+ "id": "arqueologa",
+ "name": "Arqueologa",
+ "description": "Personagem low poly do episódio cidade-escondida-amazonia: chapéu/cabelo cap, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#9a6440",
+  "body": "#c8a060",
+  "legs": "#4a4a3a",
+  "hair": "#1a1008",
+  "accent": "#5a3a1a"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "def": {
+  "skin": "#9a6440",
+  "outfit": "vest",
+  "body": "#c8a060",
+  "accent": "#5a3a1a",
+  "legs": "#4a4a3a",
+  "shoes": "#3a2a1a",
+  "build": "slim",
+  "hairStyle": "pony",
+  "hair": "#1a1008",
+  "hat": "cap",
+  "accessories": [
+   "backpack",
+   "boots"
+  ]
+ }
+}

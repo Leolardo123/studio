@@ -8,6 +8,8 @@ API = os.environ.get("ELEVENLABS_API_BASE", "https://api.elevenlabs.io")
 
 def classify(status, body):
     low = (body or "").lower()
+    if "paid_plan_required" in low or "cannot use library voices" in low:   # voz da Voice Library: a API só libera em plano pago
+        return "plan"
     if "quota_exceeded" in low or "exceeds your quota" in low or "credits" in low and status in (401, 402, 403):
         return "quota"
     if status in (401, 403) or "invalid_api_key" in low:

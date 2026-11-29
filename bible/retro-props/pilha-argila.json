@@ -1,0 +1,46 @@
+{
+ "id": "pilha-argila",
+ "name": "Pilha de argila vermelha",
+ "description": "Monte de argila iônica vermelha recém-escavada.",
+ "palette": {
+  "0": "#c8602e",
+  "1": "#b4522a"
+ },
+ "source": "episodio:terras-raras-do-brasil",
+ "parts": [
+  {
+   "shape": "cone",
+   "size": [
+    2.4,
+    1.9,
+    8
+   ],
+   "pos": [
+    0,
+    0.95,
+    0
+   ],
+   "color": "#c8602e",
+   "tex": "dirt",
+   "tile": [
+    2,
+    2
+   ]
+  },
+  {
+   "shape": "cone",
+   "size": [
+    1.3,
+    1,
+    7
+   ],
+   "pos": [
+    1.8,
+    0.5,
+    0.8
+   ],
+   "color": "#b4522a",
+   "tex": "dirt"
+  }
+ ]
+}

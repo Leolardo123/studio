@@ -1,0 +1,10 @@
+{
+ "id": "haybale",
+ "name": "Fardo de feno",
+ "description": "Rolo de feno.",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "haybale",
+ "options": {}
+}

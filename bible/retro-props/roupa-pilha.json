@@ -1,0 +1,110 @@
+{
+ "id": "roupa-pilha",
+ "name": "Pilha de roupa",
+ "description": "Montinho de roupas coloridas jogadas no chão (camiseta, calça, meia).",
+ "palette": {
+  "0": "#d84a3a",
+  "1": "#2a4a9a",
+  "2": "#ffd93b",
+  "3": "#f0f0f0",
+  "4": "#3aa86a"
+ },
+ "source": "episodio:cidade-escondida-amazonia",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.9,
+    0.12,
+    0.7
+   ],
+   "pos": [
+    0,
+    0.06,
+    0
+   ],
+   "rot": [
+    0,
+    12,
+    0
+   ],
+   "color": "#d84a3a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.4,
+    0.12,
+    1.1
+   ],
+   "pos": [
+    0.2,
+    0.15,
+    0.1
+   ],
+   "rot": [
+    0,
+    -30,
+    0
+   ],
+   "color": "#2a4a9a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.7,
+    0.1,
+    0.6
+   ],
+   "pos": [
+    -0.15,
+    0.24,
+    -0.05
+   ],
+   "rot": [
+    0,
+    50,
+    0
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.18,
+    0.1,
+    0.45
+   ],
+   "pos": [
+    0.45,
+    0.05,
+    -0.35
+   ],
+   "rot": [
+    0,
+    70,
+    0
+   ],
+   "color": "#f0f0f0"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.1,
+    0.5
+   ],
+   "pos": [
+    0.05,
+    0.32,
+    0.05
+   ],
+   "rot": [
+    0,
+    -15,
+    0
+   ],
+   "color": "#3aa86a"
+  }
+ ]
+}

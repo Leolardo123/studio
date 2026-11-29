@@ -1,0 +1,137 @@
+{
+ "id": "plataforma-escada",
+ "name": "Plataforma com escada",
+ "description": "Plataforma de concreto de 1,2 m com escada de cinco degraus descendo para o chão.",
+ "palette": {
+  "0": "#bcb8b0",
+  "1": "#b4b0a8",
+  "2": "#c8c4bc",
+  "3": "#b4b0a8",
+  "4": "#c8c4bc"
+ },
+ "source": "episodio:robo-que-corre-sem-eletronica",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    5,
+    1.2,
+    2.4
+   ],
+   "pos": [
+    -2.5,
+    0.6,
+    0
+   ],
+   "color": "#bcb8b0",
+   "tex": "concrete",
+   "tile": [
+    4,
+    1
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.42,
+    1.2,
+    2
+   ],
+   "pos": [
+    0.21,
+    0.6,
+    0
+   ],
+   "color": "#b4b0a8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.42,
+    0.96,
+    2
+   ],
+   "pos": [
+    0.63,
+    0.48,
+    0
+   ],
+   "color": "#c8c4bc"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.42,
+    0.72,
+    2
+   ],
+   "pos": [
+    1.05,
+    0.36,
+    0
+   ],
+   "color": "#b4b0a8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.42,
+    0.48,
+    2
+   ],
+   "pos": [
+    1.47,
+    0.24,
+    0
+   ],
+   "color": "#c8c4bc"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.42,
+    0.24,
+    2
+   ],
+   "pos": [
+    1.89,
+    0.12,
+    0
+   ],
+   "color": "#b4b0a8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.06,
+    0.9,
+    0.06
+   ],
+   "pos": [
+    0,
+    1.65,
+    1.05
+   ],
+   "color": "#ffd93b"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.2,
+    0.06,
+    0.06
+   ],
+   "pos": [
+    1.05,
+    1.1,
+    1.05
+   ],
+   "rot": [
+    0,
+    0,
+    -29
+   ],
+   "color": "#ffd93b"
+  }
+ ]
+}

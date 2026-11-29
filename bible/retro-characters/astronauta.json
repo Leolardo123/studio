@@ -1,0 +1,24 @@
+{
+ "id": "astronauta",
+ "name": "Astronauta",
+ "description": "Personagem low poly do episódio lego-poeira-da-lua: chapéu/cabelo helmet, cabeça round, corpo box. Usa as 60 expressões 2D e as 15 poses do kit.",
+ "palette": {
+  "skin": "#f0c8a0",
+  "body": "#e8e8f0",
+  "legs": "#d8d8e0",
+  "accent": "#d8302a"
+ },
+ "source": "episodio:lego-poeira-da-lua",
+ "def": {
+  "skin": "#f0c8a0",
+  "outfit": "overalls",
+  "body": "#e8e8f0",
+  "accent": "#d8302a",
+  "legs": "#d8d8e0",
+  "hat": "helmet",
+  "build": "average",
+  "accessories": [
+   "badge"
+  ]
+ }
+}

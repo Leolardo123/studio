@@ -1,0 +1,189 @@
+{
+ "id": "mercurio",
+ "name": "Mercúrio",
+ "description": "Planeta cinza-amarronzado coberto de crateras.",
+ "palette": {
+  "0": "#9a8c80",
+  "1": "#6a5e54",
+  "2": "#6a5e54",
+  "3": "#6a5e54",
+  "4": "#6a5e54"
+ },
+ "source": "episodio:lua-trocada-sistema-solar",
+ "parts": [
+  {
+   "shape": "ico",
+   "size": [
+    1,
+    2
+   ],
+   "color": "#9a8c80",
+   "emissive": "#6a5c50"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.16,
+    6,
+    5
+   ],
+   "pos": [
+    -0.47,
+    0.11,
+    0.82
+   ],
+   "color": "#6a5e54",
+   "emissive": "#6a5e54"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.21000000000000002,
+    6,
+    5
+   ],
+   "pos": [
+    -0.14,
+    -0.68,
+    -0.65
+   ],
+   "color": "#6a5e54",
+   "emissive": "#6a5e54"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.26,
+    6,
+    5
+   ],
+   "pos": [
+    0.77,
+    0.09,
+    0.54
+   ],
+   "color": "#6a5e54",
+   "emissive": "#6a5e54"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.16,
+    6,
+    5
+   ],
+   "pos": [
+    -0.67,
+    0.67,
+    0.09
+   ],
+   "color": "#6a5e54",
+   "emissive": "#6a5e54"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.21000000000000002,
+    6,
+    5
+   ],
+   "pos": [
+    0.58,
+    -0.27,
+    -0.7
+   ],
+   "color": "#6a5e54",
+   "emissive": "#6a5e54"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.26,
+    6,
+    5
+   ],
+   "pos": [
+    0.03,
+    -0.61,
+    0.73
+   ],
+   "color": "#6a5e54",
+   "emissive": "#6a5e54"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.16,
+    6,
+    5
+   ],
+   "pos": [
+    -0.6,
+    0.43,
+    -0.6
+   ],
+   "color": "#6a5e54",
+   "emissive": "#6a5e54"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.21000000000000002,
+    6,
+    5
+   ],
+   "pos": [
+    0.79,
+    0.52,
+    0.03
+   ],
+   "color": "#6a5e54",
+   "emissive": "#6a5e54"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.26,
+    6,
+    5
+   ],
+   "pos": [
+    -0.59,
+    -0.55,
+    0.5
+   ],
+   "color": "#6a5e54",
+   "emissive": "#6a5e54"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.16,
+    6,
+    5
+   ],
+   "pos": [
+    0.11,
+    -0.39,
+    -0.86
+   ],
+   "color": "#6a5e54",
+   "emissive": "#6a5e54"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.21000000000000002,
+    6,
+    5
+   ],
+   "pos": [
+    0.41,
+    0.63,
+    0.58
+   ],
+   "color": "#6a5e54",
+   "emissive": "#6a5e54"
+  }
+ ]
+}

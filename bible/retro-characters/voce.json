@@ -1,0 +1,26 @@
+{
+ "id": "voce",
+ "name": "Você (preso no mercado)",
+ "description": "Protagonista: moletom laranja, jeans, tênis branco.",
+ "palette": {
+  "skin": "#f0c39a",
+  "body": "#e8742a",
+  "legs": "#2f3f8f",
+  "hair": "#3a2418",
+  "accent": "#ffd93b"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "def": {
+  "name": "Você (preso no mercado)",
+  "description": "Protagonista: moletom laranja, jeans, tênis branco.",
+  "skin": "#f0c39a",
+  "body": "#e8742a",
+  "legs": "#2f3f8f",
+  "hair": "#3a2418",
+  "accent": "#ffd93b",
+  "shoes": "#f2f2f2",
+  "build": "average",
+  "outfit": "hoodie",
+  "hairStyle": "short"
+ }
+}

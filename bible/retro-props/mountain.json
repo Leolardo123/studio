@@ -1,0 +1,10 @@
+{
+ "id": "mountain",
+ "name": "Montanha",
+ "description": "Pico rochoso com capa de neve (h, snow:false).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "type": "mountain",
+ "options": {}
+}

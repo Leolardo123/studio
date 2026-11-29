@@ -1,0 +1,117 @@
+{
+ "id": "refinaria",
+ "name": "Refinaria ao entardecer",
+ "description": "Pátio de concreto com torres, chaminés e tanques sob céu alaranjado.",
+ "palette": {},
+ "source": "episodio:processo-do-asfalto",
+ "env": {
+  "name": "Refinaria ao entardecer",
+  "description": "Pátio de concreto com torres, chaminés e tanques sob céu alaranjado.",
+  "preset": "farm",
+  "time": "dusk",
+  "terrain": "plain",
+  "layout": null,
+  "ground": {
+   "tex": "concrete",
+   "tile": 40,
+   "size": 200,
+   "size_px": 32
+  },
+  "backdrop": [
+   "city",
+   "hills"
+  ],
+  "scatter": [
+   {
+    "type": "crate",
+    "n": 10,
+    "r0": 5,
+    "r1": 22
+   },
+   {
+    "type": "lamp",
+    "n": 8,
+    "r0": 6,
+    "r1": 26
+   },
+   {
+    "type": "silo",
+    "n": 6,
+    "r0": 14,
+    "r1": 30
+   }
+  ],
+  "props": [
+   {
+    "type": "smokestack",
+    "pos": [
+     -9,
+     0,
+     -18
+    ],
+    "s": 1.6
+   },
+   {
+    "type": "smokestack",
+    "pos": [
+     10,
+     0,
+     -22
+    ],
+    "s": 1.8
+   },
+   {
+    "type": "silo",
+    "pos": [
+     -6,
+     0,
+     -9
+    ],
+    "s": 1.4
+   },
+   {
+    "type": "silo",
+    "pos": [
+     -3.4,
+     0,
+     -10
+    ],
+    "s": 1.4
+   },
+   {
+    "type": "factory",
+    "pos": [
+     9,
+     0,
+     -10
+    ],
+    "s": 1.2,
+    "rot": -20
+   }
+  ],
+  "fx": [
+   {
+    "type": "smoke",
+    "at": [
+     -9,
+     9.5,
+     -18
+    ],
+    "n": 10,
+    "size": 0.8,
+    "rise": 5
+   },
+   {
+    "type": "smoke",
+    "at": [
+     10,
+     10.5,
+     -22
+    ],
+    "n": 10,
+    "size": 0.8,
+    "rise": 5
+   }
+  ]
+ }
+}

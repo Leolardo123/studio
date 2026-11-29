@@ -1,0 +1,11 @@
+{
+ "id": "oldtown",
+ "name": "Cidade antiga",
+ "description": "Rua de paralelepípedo com sobrados de tijolo e telhado de duas águas (bom para 1800–1930).",
+ "palette": {},
+ "source": "kit",
+ "builtin": true,
+ "env": {
+  "preset": "oldtown"
+ }
+}

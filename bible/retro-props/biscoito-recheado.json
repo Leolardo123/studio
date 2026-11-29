@@ -1,0 +1,103 @@
+{
+ "id": "biscoito-recheado",
+ "name": "Pacote de biscoito recheado",
+ "description": "Pacote azul aberto com biscoitos marrons de recheio branco.",
+ "palette": {
+  "0": "#2f6ad8",
+  "1": "#ffd23a",
+  "2": "#5a3418",
+  "3": "#f2f2f2",
+  "4": "#5a3418"
+ },
+ "source": "episodio:preso-no-supermercado-30-dias",
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.24,
+    0.07,
+    0.11
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": "#2f6ad8"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    0.075,
+    0.115
+   ],
+   "pos": [
+    0.1,
+    0,
+    0
+   ],
+   "color": "#ffd23a"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.045,
+    0.045,
+    0.025,
+    8
+   ],
+   "pos": [
+    -0.16,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ],
+   "color": "#5a3418"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.045,
+    0.045,
+    0.025,
+    8
+   ],
+   "pos": [
+    -0.19,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ],
+   "color": "#f2f2f2"
+  },
+  {
+   "shape": "cyl",
+   "size": [
+    0.045,
+    0.045,
+    0.025,
+    8
+   ],
+   "pos": [
+    -0.22,
+    0,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ],
+   "color": "#5a3418"
+  }
+ ]
+}
